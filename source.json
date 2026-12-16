@@ -1,0 +1,20 @@
+{
+  "name": "添い寝ツール",
+  "id": "jp.unisakistudio.sleeptogether",
+  "url": "https://UnisakiStudio.github.io/SleepTogether/index.json",
+  "author": {
+    "email": "unisaki.studio@gmail.com",
+    "name": "UnisakiStudio",
+    "url": "https://yunisaki.booth.pm/"
+  },
+  "description": "添い寝ツールをゆにさきポーズシステムで使うためのパッケージです。",
+  "infoLink": {
+    "url": "https://github.com/UnisakiStudio/SleepTogether",
+    "text": "View on GitHub"
+  },
+  "githubRepos": [
+    "UnisakiStudio/SleepTogether",
+    "UnisakiStudio/PosingSystem"
+  ],
+  "bannerUrl": "banner.png"
+}

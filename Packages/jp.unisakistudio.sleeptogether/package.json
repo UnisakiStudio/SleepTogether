@@ -1,0 +1,24 @@
+{
+  "name": "jp.unisakistudio.sleeptogether",
+  "version": "3.0.0",
+  "displayName": "添い寝ツール",
+  "description": "添い寝ツールをゆにさきポーズシステムで使うためのパッケージです。",
+  "author": {
+    "name": "UnisakiStudio",
+    "email": "unisaki.studio@gmail.com",
+    "url": "https://yunisaki.booth.pm/"
+  },
+  "unity": "2022.3",
+  "documentationUrl": "https://yunisaki.booth.pm/items/3670993",
+  "keywords": [
+    "VRChat"
+  ],
+  "url": "https://github.com/UnisakiStudio/SleepTogether/releases/download/3.0.0/jp.unisakistudio.sleeptogether-3.0.0.zip",
+  "repo": "https://github.com/UnisakiStudio/SleepTogether",
+  "dependencies": {
+    "jp.unisakistudio.posingsystem": "3.3.4"
+  },
+  "vpmDependencies": {
+    "jp.unisakistudio.posingsystem": "^3.3.4"
+  }
+}

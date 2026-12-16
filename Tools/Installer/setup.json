@@ -1,0 +1,15 @@
+{
+  "product": "SleepTogether",
+  "displayName": "添い寝ツール",
+  "config": {
+    "vpmDependencies": {
+      "jp.unisakistudio.sleeptogether": "3.x.x",
+      "jp.unisakistudio.posingsystem": "^3.3.4"
+    },
+    "vpmRepositories": [
+      "https://UnisakiStudio.github.io/SleepTogether/index.json",
+      "https://vpm.nadena.dev/vpm.json"
+    ],
+    "includePrerelease": false
+  }
+}

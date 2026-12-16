@@ -1,0 +1,5287 @@
+{
+  "product": "jp.unisakistudio.sleeptogether",
+  "displayNames": [
+    "[右寝]抱きつき",
+    "[右寝]猫丸まり",
+    "[右寝]胸枕",
+    "[右隣寝]仰向け",
+    "[右隣寝]抱きつき",
+    "[右隣寝]猫丸まり",
+    "[右隣寝]王様寝",
+    "[右隣寝]胸枕",
+    "[左寝]抱きつき",
+    "[左寝]猫丸まり",
+    "[左寝]胸枕",
+    "[左隣寝]仰向け",
+    "[左隣寝]抱きつき",
+    "[左隣寝]猫丸まり",
+    "[左隣寝]王様寝",
+    "[左隣寝]胸枕",
+    "[真ん中]仰向け",
+    "[真ん中]王様寝",
+    "[真ん中]胸枕",
+    "右で寝る時用",
+    "右隣の人の姿勢",
+    "固定系メニューアイテム（添い寝専用）",
+    "姿勢設定",
+    "左で寝る時用",
+    "左隣の人の姿勢",
+    "添い寝",
+    "添い寝ON/OFF",
+    "添い寝用姿勢",
+    "真ん中で寝る時用",
+    "自分の寝る高さ",
+    "隣の寝る高さ"
+  ],
+  "languages": [
+    {
+      "code": "ar",
+      "entries": [
+        {
+          "key": "[右寝]抱きつき",
+          "value": "[اليمين] عناق"
+        },
+        {
+          "key": "[右寝]猫丸まり",
+          "value": "[اليمين] قطة متكوّرة"
+        },
+        {
+          "key": "[右寝]胸枕",
+          "value": "[اليمين] وسادة الصدر"
+        },
+        {
+          "key": "[右隣寝]仰向け",
+          "value": "[الضيف يمينًا] على الظهر"
+        },
+        {
+          "key": "[右隣寝]抱きつき",
+          "value": "[الضيف يمينًا] عناق"
+        },
+        {
+          "key": "[右隣寝]猫丸まり",
+          "value": "[الضيف يمينًا] قطة متكوّرة"
+        },
+        {
+          "key": "[右隣寝]王様寝",
+          "value": "[الضيف يمينًا] نوم الملوك"
+        },
+        {
+          "key": "[右隣寝]胸枕",
+          "value": "[الضيف يمينًا] وسادة الصدر"
+        },
+        {
+          "key": "[左寝]抱きつき",
+          "value": "[اليسار] عناق"
+        },
+        {
+          "key": "[左寝]猫丸まり",
+          "value": "[اليسار] قطة متكوّرة"
+        },
+        {
+          "key": "[左寝]胸枕",
+          "value": "[اليسار] وسادة الصدر"
+        },
+        {
+          "key": "[左隣寝]仰向け",
+          "value": "[الضيف يسارًا] على الظهر"
+        },
+        {
+          "key": "[左隣寝]抱きつき",
+          "value": "[الضيف يسارًا] عناق"
+        },
+        {
+          "key": "[左隣寝]猫丸まり",
+          "value": "[الضيف يسارًا] قطة متكوّرة"
+        },
+        {
+          "key": "[左隣寝]王様寝",
+          "value": "[الضيف يسارًا] نوم الملوك"
+        },
+        {
+          "key": "[左隣寝]胸枕",
+          "value": "[الضيف يسارًا] وسادة الصدر"
+        },
+        {
+          "key": "[真ん中]仰向け",
+          "value": "[الوسط] على الظهر"
+        },
+        {
+          "key": "[真ん中]王様寝",
+          "value": "[الوسط] نوم الملوك"
+        },
+        {
+          "key": "[真ん中]胸枕",
+          "value": "[الوسط] وسادة الصدر"
+        },
+        {
+          "key": "このユーザーの添い寝ツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
+          "value": "لم يُعثر على ترخيص Sleep Together لمستخدم نظام التشغيل هذا. استورد المثبّت من تنزيل الشراء الرسمي إلى مشروع Unity هذا. ثبّت الترخيص مرة لكل مستخدم نظام تشغيل على كل حاسوب."
+        },
+        {
+          "key": "右で寝る時用",
+          "value": "اليمين"
+        },
+        {
+          "key": "右隣の人の姿勢",
+          "value": "الضيف يمينًا"
+        },
+        {
+          "key": "固定系メニューアイテム（添い寝専用）",
+          "value": "أقفال النوم معًا"
+        },
+        {
+          "key": "姿勢設定",
+          "value": "إعدادات الوضعية"
+        },
+        {
+          "key": "左で寝る時用",
+          "value": "اليسار"
+        },
+        {
+          "key": "左隣の人の姿勢",
+          "value": "الضيف يسارًا"
+        },
+        {
+          "key": "添い寝",
+          "value": "Sleep Together"
+        },
+        {
+          "key": "添い寝ON/OFF",
+          "value": "تفعيل النوم معًا"
+        },
+        {
+          "key": "添い寝ツール",
+          "value": "Sleep Together"
+        },
+        {
+          "key": "添い寝ツール(BOOTH)",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝ツール(Booth)",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝ツールのライセンスはインストールされていません。",
+          "value": "Sleep Together غير مرخص على هذا الحاسوب."
+        },
+        {
+          "key": "添い寝ツールのライセンスを削除しました。",
+          "value": "أُزيل ترخيص Sleep Together."
+        },
+        {
+          "key": "添い寝ツールのライセンスを削除しますか？",
+          "value": "إزالة ترخيص Sleep Together؟"
+        },
+        {
+          "key": "添い寝ツールライセンスインストール",
+          "value": "تثبيت ترخيص Sleep Together"
+        },
+        {
+          "key": "添い寝ツールライセンス削除",
+          "value": "إزالة ترخيص Sleep Together"
+        },
+        {
+          "key": "添い寝ツールライセンス状態確認",
+          "value": "حالة ترخيص Sleep Together"
+        },
+        {
+          "key": "添い寝ツール設定",
+          "value": "إعدادات Sleep Together"
+        },
+        {
+          "key": "添い寝ツール追加",
+          "value": "إضافة Sleep Together"
+        },
+        {
+          "key": "添い寝ツール（BOOTH）",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝用姿勢",
+          "value": "وضعيات النوم معًا"
+        },
+        {
+          "key": "真ん中で寝る時用",
+          "value": "الوسط"
+        },
+        {
+          "key": "自分の寝る高さ",
+          "value": "ارتفاع نومي"
+        },
+        {
+          "key": "隣の寝る高さ",
+          "value": "ارتفاع نوم الضيف"
+        }
+      ]
+    },
+    {
+      "code": "bn",
+      "entries": [
+        {
+          "key": "[右寝]抱きつき",
+          "value": "[ডানে] আলিঙ্গন"
+        },
+        {
+          "key": "[右寝]猫丸まり",
+          "value": "[ডানে] গুটিয়ে থাকা বিড়াল"
+        },
+        {
+          "key": "[右寝]胸枕",
+          "value": "[ডানে] বুকে মাথা"
+        },
+        {
+          "key": "[右隣寝]仰向け",
+          "value": "[ডানের সঙ্গী] চিত হয়ে"
+        },
+        {
+          "key": "[右隣寝]抱きつき",
+          "value": "[ডানের সঙ্গী] আলিঙ্গন"
+        },
+        {
+          "key": "[右隣寝]猫丸まり",
+          "value": "[ডানের সঙ্গী] গুটিয়ে থাকা বিড়াল"
+        },
+        {
+          "key": "[右隣寝]王様寝",
+          "value": "[ডানের সঙ্গী] রাজার ঘুম"
+        },
+        {
+          "key": "[右隣寝]胸枕",
+          "value": "[ডানের সঙ্গী] বুকে মাথা"
+        },
+        {
+          "key": "[左寝]抱きつき",
+          "value": "[বাঁয়ে] আলিঙ্গন"
+        },
+        {
+          "key": "[左寝]猫丸まり",
+          "value": "[বাঁয়ে] গুটিয়ে থাকা বিড়াল"
+        },
+        {
+          "key": "[左寝]胸枕",
+          "value": "[বাঁয়ে] বুকে মাথা"
+        },
+        {
+          "key": "[左隣寝]仰向け",
+          "value": "[বাঁয়ের সঙ্গী] চিত হয়ে"
+        },
+        {
+          "key": "[左隣寝]抱きつき",
+          "value": "[বাঁয়ের সঙ্গী] আলিঙ্গন"
+        },
+        {
+          "key": "[左隣寝]猫丸まり",
+          "value": "[বাঁয়ের সঙ্গী] গুটিয়ে থাকা বিড়াল"
+        },
+        {
+          "key": "[左隣寝]王様寝",
+          "value": "[বাঁয়ের সঙ্গী] রাজার ঘুম"
+        },
+        {
+          "key": "[左隣寝]胸枕",
+          "value": "[বাঁয়ের সঙ্গী] বুকে মাথা"
+        },
+        {
+          "key": "[真ん中]仰向け",
+          "value": "[মাঝে] চিত হয়ে"
+        },
+        {
+          "key": "[真ん中]王様寝",
+          "value": "[মাঝে] রাজার ঘুম"
+        },
+        {
+          "key": "[真ん中]胸枕",
+          "value": "[মাঝে] বুকে মাথা"
+        },
+        {
+          "key": "このユーザーの添い寝ツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
+          "value": "এই OS ব্যবহারকারীর Sleep Together লাইসেন্স পাওয়া যায়নি। অফিশিয়াল ক্রয়ের ডাউনলোডের ইনস্টলার এই Unity প্রজেক্টে আমদানি করুন। প্রতি কম্পিউটারের প্রতিটি OS ব্যবহারকারীর জন্য একবার লাইসেন্স ইনস্টল করুন।"
+        },
+        {
+          "key": "右で寝る時用",
+          "value": "ডানে"
+        },
+        {
+          "key": "右隣の人の姿勢",
+          "value": "ডানের সঙ্গী"
+        },
+        {
+          "key": "固定系メニューアイテム（添い寝専用）",
+          "value": "একসঙ্গে ঘুমের লক"
+        },
+        {
+          "key": "姿勢設定",
+          "value": "ভঙ্গির সেটিংস"
+        },
+        {
+          "key": "左で寝る時用",
+          "value": "বাঁয়ে"
+        },
+        {
+          "key": "左隣の人の姿勢",
+          "value": "বাঁয়ের সঙ্গী"
+        },
+        {
+          "key": "添い寝",
+          "value": "Sleep Together"
+        },
+        {
+          "key": "添い寝ON/OFF",
+          "value": "একসঙ্গে ঘুম চালু/বন্ধ"
+        },
+        {
+          "key": "添い寝ツール",
+          "value": "Sleep Together"
+        },
+        {
+          "key": "添い寝ツール(BOOTH)",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝ツール(Booth)",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝ツールのライセンスはインストールされていません。",
+          "value": "এই কম্পিউটারে Sleep Together-এর লাইসেন্স নেই।"
+        },
+        {
+          "key": "添い寝ツールのライセンスを削除しました。",
+          "value": "Sleep Together-এর লাইসেন্স সরানো হয়েছে।"
+        },
+        {
+          "key": "添い寝ツールのライセンスを削除しますか？",
+          "value": "Sleep Together-এর লাইসেন্স সরাবেন?"
+        },
+        {
+          "key": "添い寝ツールライセンスインストール",
+          "value": "Sleep Together লাইসেন্স ইনস্টল করুন"
+        },
+        {
+          "key": "添い寝ツールライセンス削除",
+          "value": "Sleep Together লাইসেন্স সরান"
+        },
+        {
+          "key": "添い寝ツールライセンス状態確認",
+          "value": "Sleep Together লাইসেন্সের অবস্থা"
+        },
+        {
+          "key": "添い寝ツール設定",
+          "value": "Sleep Together সেটিংস"
+        },
+        {
+          "key": "添い寝ツール追加",
+          "value": "Sleep Together যোগ করুন"
+        },
+        {
+          "key": "添い寝ツール（BOOTH）",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝用姿勢",
+          "value": "একসঙ্গে ঘুমের ভঙ্গি"
+        },
+        {
+          "key": "真ん中で寝る時用",
+          "value": "মাঝে"
+        },
+        {
+          "key": "自分の寝る高さ",
+          "value": "আমার শোয়ার উচ্চতা"
+        },
+        {
+          "key": "隣の寝る高さ",
+          "value": "সঙ্গীর শোয়ার উচ্চতা"
+        }
+      ]
+    },
+    {
+      "code": "cs",
+      "entries": [
+        {
+          "key": "[右寝]抱きつき",
+          "value": "[Vpravo] Objetí"
+        },
+        {
+          "key": "[右寝]猫丸まり",
+          "value": "[Vpravo] Kočka v klubíčku"
+        },
+        {
+          "key": "[右寝]胸枕",
+          "value": "[Vpravo] Na hrudi"
+        },
+        {
+          "key": "[右隣寝]仰向け",
+          "value": "[Host vpravo] Na zádech"
+        },
+        {
+          "key": "[右隣寝]抱きつき",
+          "value": "[Host vpravo] Objetí"
+        },
+        {
+          "key": "[右隣寝]猫丸まり",
+          "value": "[Host vpravo] Kočka v klubíčku"
+        },
+        {
+          "key": "[右隣寝]王様寝",
+          "value": "[Host vpravo] Královský spánek"
+        },
+        {
+          "key": "[右隣寝]胸枕",
+          "value": "[Host vpravo] Na hrudi"
+        },
+        {
+          "key": "[左寝]抱きつき",
+          "value": "[Vlevo] Objetí"
+        },
+        {
+          "key": "[左寝]猫丸まり",
+          "value": "[Vlevo] Kočka v klubíčku"
+        },
+        {
+          "key": "[左寝]胸枕",
+          "value": "[Vlevo] Na hrudi"
+        },
+        {
+          "key": "[左隣寝]仰向け",
+          "value": "[Host vlevo] Na zádech"
+        },
+        {
+          "key": "[左隣寝]抱きつき",
+          "value": "[Host vlevo] Objetí"
+        },
+        {
+          "key": "[左隣寝]猫丸まり",
+          "value": "[Host vlevo] Kočka v klubíčku"
+        },
+        {
+          "key": "[左隣寝]王様寝",
+          "value": "[Host vlevo] Královský spánek"
+        },
+        {
+          "key": "[左隣寝]胸枕",
+          "value": "[Host vlevo] Na hrudi"
+        },
+        {
+          "key": "[真ん中]仰向け",
+          "value": "[Uprostřed] Na zádech"
+        },
+        {
+          "key": "[真ん中]王様寝",
+          "value": "[Uprostřed] Královský spánek"
+        },
+        {
+          "key": "[真ん中]胸枕",
+          "value": "[Uprostřed] Na hrudi"
+        },
+        {
+          "key": "このユーザーの添い寝ツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
+          "value": "Pro tohoto uživatele OS nebyla nalezena licence Sleep Together. Importujte do projektu Unity instalátor z oficiálního nákupu. Licenci instalujte jednou pro každého uživatele OS na každém počítači."
+        },
+        {
+          "key": "右で寝る時用",
+          "value": "Vpravo"
+        },
+        {
+          "key": "右隣の人の姿勢",
+          "value": "Host vpravo"
+        },
+        {
+          "key": "固定系メニューアイテム（添い寝専用）",
+          "value": "Zámky Sleep Together"
+        },
+        {
+          "key": "姿勢設定",
+          "value": "Nastavení póz"
+        },
+        {
+          "key": "左で寝る時用",
+          "value": "Vlevo"
+        },
+        {
+          "key": "左隣の人の姿勢",
+          "value": "Host vlevo"
+        },
+        {
+          "key": "添い寝",
+          "value": "Sleep Together"
+        },
+        {
+          "key": "添い寝ON/OFF",
+          "value": "Zap./vyp. Sleep Together"
+        },
+        {
+          "key": "添い寝ツール",
+          "value": "Sleep Together"
+        },
+        {
+          "key": "添い寝ツール(BOOTH)",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝ツール(Booth)",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝ツールのライセンスはインストールされていません。",
+          "value": "Tento počítač nemá licenci Sleep Together."
+        },
+        {
+          "key": "添い寝ツールのライセンスを削除しました。",
+          "value": "Licence Sleep Together byla odstraněna."
+        },
+        {
+          "key": "添い寝ツールのライセンスを削除しますか？",
+          "value": "Odstranit licenci Sleep Together?"
+        },
+        {
+          "key": "添い寝ツールライセンスインストール",
+          "value": "Nainstalovat licenci Sleep Together"
+        },
+        {
+          "key": "添い寝ツールライセンス削除",
+          "value": "Odstranit licenci Sleep Together"
+        },
+        {
+          "key": "添い寝ツールライセンス状態確認",
+          "value": "Stav licence Sleep Together"
+        },
+        {
+          "key": "添い寝ツール設定",
+          "value": "Nastavení Sleep Together"
+        },
+        {
+          "key": "添い寝ツール追加",
+          "value": "Přidat Sleep Together"
+        },
+        {
+          "key": "添い寝ツール（BOOTH）",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝用姿勢",
+          "value": "Pózy Sleep Together"
+        },
+        {
+          "key": "真ん中で寝る時用",
+          "value": "Uprostřed"
+        },
+        {
+          "key": "自分の寝る高さ",
+          "value": "Moje výška vleže"
+        },
+        {
+          "key": "隣の寝る高さ",
+          "value": "Výška hosta vleže"
+        }
+      ]
+    },
+    {
+      "code": "da",
+      "entries": [
+        {
+          "key": "[右寝]抱きつき",
+          "value": "[Højre] Kram"
+        },
+        {
+          "key": "[右寝]猫丸まり",
+          "value": "[Højre] Sammenrullet kat"
+        },
+        {
+          "key": "[右寝]胸枕",
+          "value": "[Højre] På brystet"
+        },
+        {
+          "key": "[右隣寝]仰向け",
+          "value": "[Gæst til højre] På ryggen"
+        },
+        {
+          "key": "[右隣寝]抱きつき",
+          "value": "[Gæst til højre] Kram"
+        },
+        {
+          "key": "[右隣寝]猫丸まり",
+          "value": "[Gæst til højre] Sammenrullet kat"
+        },
+        {
+          "key": "[右隣寝]王様寝",
+          "value": "[Gæst til højre] Kongelig hvile"
+        },
+        {
+          "key": "[右隣寝]胸枕",
+          "value": "[Gæst til højre] På brystet"
+        },
+        {
+          "key": "[左寝]抱きつき",
+          "value": "[Venstre] Kram"
+        },
+        {
+          "key": "[左寝]猫丸まり",
+          "value": "[Venstre] Sammenrullet kat"
+        },
+        {
+          "key": "[左寝]胸枕",
+          "value": "[Venstre] På brystet"
+        },
+        {
+          "key": "[左隣寝]仰向け",
+          "value": "[Gæst til venstre] På ryggen"
+        },
+        {
+          "key": "[左隣寝]抱きつき",
+          "value": "[Gæst til venstre] Kram"
+        },
+        {
+          "key": "[左隣寝]猫丸まり",
+          "value": "[Gæst til venstre] Sammenrullet kat"
+        },
+        {
+          "key": "[左隣寝]王様寝",
+          "value": "[Gæst til venstre] Kongelig hvile"
+        },
+        {
+          "key": "[左隣寝]胸枕",
+          "value": "[Gæst til venstre] På brystet"
+        },
+        {
+          "key": "[真ん中]仰向け",
+          "value": "[Midten] På ryggen"
+        },
+        {
+          "key": "[真ん中]王様寝",
+          "value": "[Midten] Kongelig hvile"
+        },
+        {
+          "key": "[真ん中]胸枕",
+          "value": "[Midten] På brystet"
+        },
+        {
+          "key": "このユーザーの添い寝ツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
+          "value": "Ingen Sleep Together-licens blev fundet til denne systembruger. Importér installationspakken fra din officielle købsdownload til Unity-projektet. Installér licensen én gang pr. systembruger og computer."
+        },
+        {
+          "key": "右で寝る時用",
+          "value": "Højre"
+        },
+        {
+          "key": "右隣の人の姿勢",
+          "value": "Gæst til højre"
+        },
+        {
+          "key": "固定系メニューアイテム（添い寝専用）",
+          "value": "Låse til Sleep Together"
+        },
+        {
+          "key": "姿勢設定",
+          "value": "Indstil positurer"
+        },
+        {
+          "key": "左で寝る時用",
+          "value": "Venstre"
+        },
+        {
+          "key": "左隣の人の姿勢",
+          "value": "Gæst til venstre"
+        },
+        {
+          "key": "添い寝",
+          "value": "Sleep Together"
+        },
+        {
+          "key": "添い寝ON/OFF",
+          "value": "Sleep Together til/fra"
+        },
+        {
+          "key": "添い寝ツール",
+          "value": "Sleep Together"
+        },
+        {
+          "key": "添い寝ツール(BOOTH)",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝ツール(Booth)",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝ツールのライセンスはインストールされていません。",
+          "value": "Sleep Together mangler licens på computeren."
+        },
+        {
+          "key": "添い寝ツールのライセンスを削除しました。",
+          "value": "Licensen til Sleep Together blev fjernet."
+        },
+        {
+          "key": "添い寝ツールのライセンスを削除しますか？",
+          "value": "Fjern licensen til Sleep Together?"
+        },
+        {
+          "key": "添い寝ツールライセンスインストール",
+          "value": "Installér Sleep Together-licens"
+        },
+        {
+          "key": "添い寝ツールライセンス削除",
+          "value": "Fjern Sleep Together-licens"
+        },
+        {
+          "key": "添い寝ツールライセンス状態確認",
+          "value": "Sleep Together-licensstatus"
+        },
+        {
+          "key": "添い寝ツール設定",
+          "value": "Sleep Together-indstillinger"
+        },
+        {
+          "key": "添い寝ツール追加",
+          "value": "Tilføj Sleep Together"
+        },
+        {
+          "key": "添い寝ツール（BOOTH）",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝用姿勢",
+          "value": "Sleep Together-positurer"
+        },
+        {
+          "key": "真ん中で寝る時用",
+          "value": "Midten"
+        },
+        {
+          "key": "自分の寝る高さ",
+          "value": "Min liggehøjde"
+        },
+        {
+          "key": "隣の寝る高さ",
+          "value": "Gæstens liggehøjde"
+        }
+      ]
+    },
+    {
+      "code": "de",
+      "entries": [
+        {
+          "key": "[右寝]抱きつき",
+          "value": "[Rechts] Umarmung"
+        },
+        {
+          "key": "[右寝]猫丸まり",
+          "value": "[Rechts] Eingerollte Katze"
+        },
+        {
+          "key": "[右寝]胸枕",
+          "value": "[Rechts] Brustkissen"
+        },
+        {
+          "key": "[右隣寝]仰向け",
+          "value": "[Gast rechts] Rückenlage"
+        },
+        {
+          "key": "[右隣寝]抱きつき",
+          "value": "[Gast rechts] Umarmung"
+        },
+        {
+          "key": "[右隣寝]猫丸まり",
+          "value": "[Gast rechts] Eingerollte Katze"
+        },
+        {
+          "key": "[右隣寝]王様寝",
+          "value": "[Gast rechts] Königsschlaf"
+        },
+        {
+          "key": "[右隣寝]胸枕",
+          "value": "[Gast rechts] Brustkissen"
+        },
+        {
+          "key": "[左寝]抱きつき",
+          "value": "[Links] Umarmung"
+        },
+        {
+          "key": "[左寝]猫丸まり",
+          "value": "[Links] Eingerollte Katze"
+        },
+        {
+          "key": "[左寝]胸枕",
+          "value": "[Links] Brustkissen"
+        },
+        {
+          "key": "[左隣寝]仰向け",
+          "value": "[Gast links] Rückenlage"
+        },
+        {
+          "key": "[左隣寝]抱きつき",
+          "value": "[Gast links] Umarmung"
+        },
+        {
+          "key": "[左隣寝]猫丸まり",
+          "value": "[Gast links] Eingerollte Katze"
+        },
+        {
+          "key": "[左隣寝]王様寝",
+          "value": "[Gast links] Königsschlaf"
+        },
+        {
+          "key": "[左隣寝]胸枕",
+          "value": "[Gast links] Brustkissen"
+        },
+        {
+          "key": "[真ん中]仰向け",
+          "value": "[Mitte] Rückenlage"
+        },
+        {
+          "key": "[真ん中]王様寝",
+          "value": "[Mitte] Königsschlaf"
+        },
+        {
+          "key": "[真ん中]胸枕",
+          "value": "[Mitte] Brustkissen"
+        },
+        {
+          "key": "このユーザーの添い寝ツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
+          "value": "Für diesen Betriebssystembenutzer wurde keine Sleep Together-Lizenz gefunden. Importiere das Installationspaket aus deinem offiziellen Kaufdownload in dieses Unity-Projekt. Installiere die Lizenz einmal pro Betriebssystembenutzer und Computer."
+        },
+        {
+          "key": "右で寝る時用",
+          "value": "Rechts"
+        },
+        {
+          "key": "右隣の人の姿勢",
+          "value": "Gast rechts"
+        },
+        {
+          "key": "固定系メニューアイテム（添い寝専用）",
+          "value": "Sleep Together – Sperren"
+        },
+        {
+          "key": "姿勢設定",
+          "value": "Poseneinstellungen"
+        },
+        {
+          "key": "左で寝る時用",
+          "value": "Links"
+        },
+        {
+          "key": "左隣の人の姿勢",
+          "value": "Gast links"
+        },
+        {
+          "key": "添い寝",
+          "value": "Sleep Together"
+        },
+        {
+          "key": "添い寝ON/OFF",
+          "value": "Sleep Together an/aus"
+        },
+        {
+          "key": "添い寝ツール",
+          "value": "Sleep Together"
+        },
+        {
+          "key": "添い寝ツール(BOOTH)",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝ツール(Booth)",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝ツールのライセンスはインストールされていません。",
+          "value": "Sleep Together ist auf diesem Computer nicht lizenziert."
+        },
+        {
+          "key": "添い寝ツールのライセンスを削除しました。",
+          "value": "Die Lizenz für Sleep Together wurde entfernt."
+        },
+        {
+          "key": "添い寝ツールのライセンスを削除しますか？",
+          "value": "Lizenz für Sleep Together entfernen?"
+        },
+        {
+          "key": "添い寝ツールライセンスインストール",
+          "value": "Sleep Together-Lizenz installieren"
+        },
+        {
+          "key": "添い寝ツールライセンス削除",
+          "value": "Sleep Together-Lizenz entfernen"
+        },
+        {
+          "key": "添い寝ツールライセンス状態確認",
+          "value": "Sleep Together-Lizenzstatus"
+        },
+        {
+          "key": "添い寝ツール設定",
+          "value": "Sleep Together-Einstellungen"
+        },
+        {
+          "key": "添い寝ツール追加",
+          "value": "Sleep Together hinzufügen"
+        },
+        {
+          "key": "添い寝ツール（BOOTH）",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝用姿勢",
+          "value": "Sleep Together – Posen"
+        },
+        {
+          "key": "真ん中で寝る時用",
+          "value": "Mitte"
+        },
+        {
+          "key": "自分の寝る高さ",
+          "value": "Meine Liegehöhe"
+        },
+        {
+          "key": "隣の寝る高さ",
+          "value": "Liegehöhe des Gasts"
+        }
+      ]
+    },
+    {
+      "code": "en",
+      "entries": [
+        {
+          "key": "[右寝]抱きつき",
+          "value": "[Right] Hug"
+        },
+        {
+          "key": "[右寝]猫丸まり",
+          "value": "[Right] Curled Cat"
+        },
+        {
+          "key": "[右寝]胸枕",
+          "value": "[Right] Chest Pillow"
+        },
+        {
+          "key": "[右隣寝]仰向け",
+          "value": "[Right Guest] Supine"
+        },
+        {
+          "key": "[右隣寝]抱きつき",
+          "value": "[Right Guest] Hug"
+        },
+        {
+          "key": "[右隣寝]猫丸まり",
+          "value": "[Right Guest] Curled Cat"
+        },
+        {
+          "key": "[右隣寝]王様寝",
+          "value": "[Right Guest] Royal Rest"
+        },
+        {
+          "key": "[右隣寝]胸枕",
+          "value": "[Right Guest] Chest Pillow"
+        },
+        {
+          "key": "[左寝]抱きつき",
+          "value": "[Left] Hug"
+        },
+        {
+          "key": "[左寝]猫丸まり",
+          "value": "[Left] Curled Cat"
+        },
+        {
+          "key": "[左寝]胸枕",
+          "value": "[Left] Chest Pillow"
+        },
+        {
+          "key": "[左隣寝]仰向け",
+          "value": "[Left Guest] Supine"
+        },
+        {
+          "key": "[左隣寝]抱きつき",
+          "value": "[Left Guest] Hug"
+        },
+        {
+          "key": "[左隣寝]猫丸まり",
+          "value": "[Left Guest] Curled Cat"
+        },
+        {
+          "key": "[左隣寝]王様寝",
+          "value": "[Left Guest] Royal Rest"
+        },
+        {
+          "key": "[左隣寝]胸枕",
+          "value": "[Left Guest] Chest Pillow"
+        },
+        {
+          "key": "[真ん中]仰向け",
+          "value": "[Center] Supine"
+        },
+        {
+          "key": "[真ん中]王様寝",
+          "value": "[Center] Royal Rest"
+        },
+        {
+          "key": "[真ん中]胸枕",
+          "value": "[Center] Chest Pillow"
+        },
+        {
+          "key": "このユーザーの添い寝ツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
+          "value": "No Sleep Together license was found for this OS user. Import the installer from your official purchase download into this Unity project. Install the license once for each OS user on each computer."
+        },
+        {
+          "key": "右で寝る時用",
+          "value": "Right"
+        },
+        {
+          "key": "右隣の人の姿勢",
+          "value": "Right Guest"
+        },
+        {
+          "key": "固定系メニューアイテム（添い寝専用）",
+          "value": "Sleep Together Locks"
+        },
+        {
+          "key": "姿勢設定",
+          "value": "Pose Settings"
+        },
+        {
+          "key": "左で寝る時用",
+          "value": "Left"
+        },
+        {
+          "key": "左隣の人の姿勢",
+          "value": "Left Guest"
+        },
+        {
+          "key": "添い寝",
+          "value": "Sleep Together"
+        },
+        {
+          "key": "添い寝ON/OFF",
+          "value": "Sleep Together On/Off"
+        },
+        {
+          "key": "添い寝ツール",
+          "value": "Sleep Together"
+        },
+        {
+          "key": "添い寝ツール(BOOTH)",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝ツール(Booth)",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝ツールのライセンスはインストールされていません。",
+          "value": "Sleep Together is not licensed on this computer."
+        },
+        {
+          "key": "添い寝ツールのライセンスを削除しました。",
+          "value": "The license for Sleep Together was removed."
+        },
+        {
+          "key": "添い寝ツールのライセンスを削除しますか？",
+          "value": "Remove the license for Sleep Together?"
+        },
+        {
+          "key": "添い寝ツールライセンスインストール",
+          "value": "Install Sleep Together license"
+        },
+        {
+          "key": "添い寝ツールライセンス削除",
+          "value": "Remove Sleep Together license"
+        },
+        {
+          "key": "添い寝ツールライセンス状態確認",
+          "value": "Sleep Together license status"
+        },
+        {
+          "key": "添い寝ツール設定",
+          "value": "Sleep Together Settings"
+        },
+        {
+          "key": "添い寝ツール追加",
+          "value": "Add Sleep Together"
+        },
+        {
+          "key": "添い寝ツール（BOOTH）",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝用姿勢",
+          "value": "Sleep Together Poses"
+        },
+        {
+          "key": "真ん中で寝る時用",
+          "value": "Center"
+        },
+        {
+          "key": "自分の寝る高さ",
+          "value": "My Sleep Height"
+        },
+        {
+          "key": "隣の寝る高さ",
+          "value": "Guest Sleep Height"
+        }
+      ]
+    },
+    {
+      "code": "es",
+      "entries": [
+        {
+          "key": "[右寝]抱きつき",
+          "value": "[Derecha] Abrazo"
+        },
+        {
+          "key": "[右寝]猫丸まり",
+          "value": "[Derecha] Gato acurrucado"
+        },
+        {
+          "key": "[右寝]胸枕",
+          "value": "[Derecha] Sobre el pecho"
+        },
+        {
+          "key": "[右隣寝]仰向け",
+          "value": "[Invitado der.] Boca arriba"
+        },
+        {
+          "key": "[右隣寝]抱きつき",
+          "value": "[Invitado der.] Abrazo"
+        },
+        {
+          "key": "[右隣寝]猫丸まり",
+          "value": "[Invitado der.] Gato acurrucado"
+        },
+        {
+          "key": "[右隣寝]王様寝",
+          "value": "[Invitado der.] Descanso real"
+        },
+        {
+          "key": "[右隣寝]胸枕",
+          "value": "[Invitado der.] Sobre el pecho"
+        },
+        {
+          "key": "[左寝]抱きつき",
+          "value": "[Izquierda] Abrazo"
+        },
+        {
+          "key": "[左寝]猫丸まり",
+          "value": "[Izquierda] Gato acurrucado"
+        },
+        {
+          "key": "[左寝]胸枕",
+          "value": "[Izquierda] Sobre el pecho"
+        },
+        {
+          "key": "[左隣寝]仰向け",
+          "value": "[Invitado izq.] Boca arriba"
+        },
+        {
+          "key": "[左隣寝]抱きつき",
+          "value": "[Invitado izq.] Abrazo"
+        },
+        {
+          "key": "[左隣寝]猫丸まり",
+          "value": "[Invitado izq.] Gato acurrucado"
+        },
+        {
+          "key": "[左隣寝]王様寝",
+          "value": "[Invitado izq.] Descanso real"
+        },
+        {
+          "key": "[左隣寝]胸枕",
+          "value": "[Invitado izq.] Sobre el pecho"
+        },
+        {
+          "key": "[真ん中]仰向け",
+          "value": "[Centro] Boca arriba"
+        },
+        {
+          "key": "[真ん中]王様寝",
+          "value": "[Centro] Descanso real"
+        },
+        {
+          "key": "[真ん中]胸枕",
+          "value": "[Centro] Sobre el pecho"
+        },
+        {
+          "key": "このユーザーの添い寝ツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
+          "value": "No se encontró una licencia Sleep Together para este usuario del sistema. Importa en este proyecto Unity el instalador de la descarga oficial de tu compra. Instala la licencia una vez por usuario del sistema y por ordenador."
+        },
+        {
+          "key": "右で寝る時用",
+          "value": "Derecha"
+        },
+        {
+          "key": "右隣の人の姿勢",
+          "value": "Invitado der."
+        },
+        {
+          "key": "固定系メニューアイテム（添い寝専用）",
+          "value": "Bloqueos de Sleep Together"
+        },
+        {
+          "key": "姿勢設定",
+          "value": "Ajustes de poses"
+        },
+        {
+          "key": "左で寝る時用",
+          "value": "Izquierda"
+        },
+        {
+          "key": "左隣の人の姿勢",
+          "value": "Invitado izq."
+        },
+        {
+          "key": "添い寝",
+          "value": "Sleep Together"
+        },
+        {
+          "key": "添い寝ON/OFF",
+          "value": "Activar Sleep Together"
+        },
+        {
+          "key": "添い寝ツール",
+          "value": "Sleep Together"
+        },
+        {
+          "key": "添い寝ツール(BOOTH)",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝ツール(Booth)",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝ツールのライセンスはインストールされていません。",
+          "value": "Sleep Together no tiene licencia en este ordenador."
+        },
+        {
+          "key": "添い寝ツールのライセンスを削除しました。",
+          "value": "Se eliminó la licencia Sleep Together."
+        },
+        {
+          "key": "添い寝ツールのライセンスを削除しますか？",
+          "value": "¿Eliminar la licencia Sleep Together?"
+        },
+        {
+          "key": "添い寝ツールライセンスインストール",
+          "value": "Instalar licencia Sleep Together"
+        },
+        {
+          "key": "添い寝ツールライセンス削除",
+          "value": "Eliminar licencia Sleep Together"
+        },
+        {
+          "key": "添い寝ツールライセンス状態確認",
+          "value": "Estado de licencia Sleep Together"
+        },
+        {
+          "key": "添い寝ツール設定",
+          "value": "Ajustes de Sleep Together"
+        },
+        {
+          "key": "添い寝ツール追加",
+          "value": "Añadir Sleep Together"
+        },
+        {
+          "key": "添い寝ツール（BOOTH）",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝用姿勢",
+          "value": "Poses de Sleep Together"
+        },
+        {
+          "key": "真ん中で寝る時用",
+          "value": "Centro"
+        },
+        {
+          "key": "自分の寝る高さ",
+          "value": "Mi altura al dormir"
+        },
+        {
+          "key": "隣の寝る高さ",
+          "value": "Altura del invitado"
+        }
+      ]
+    },
+    {
+      "code": "fi",
+      "entries": [
+        {
+          "key": "[右寝]抱きつき",
+          "value": "[Oikea] Halaus"
+        },
+        {
+          "key": "[右寝]猫丸まり",
+          "value": "[Oikea] Kissa kerällä"
+        },
+        {
+          "key": "[右寝]胸枕",
+          "value": "[Oikea] Rintaa vasten"
+        },
+        {
+          "key": "[右隣寝]仰向け",
+          "value": "[Vieras oikealla] Selällään"
+        },
+        {
+          "key": "[右隣寝]抱きつき",
+          "value": "[Vieras oikealla] Halaus"
+        },
+        {
+          "key": "[右隣寝]猫丸まり",
+          "value": "[Vieras oikealla] Kissa kerällä"
+        },
+        {
+          "key": "[右隣寝]王様寝",
+          "value": "[Vieras oikealla] Kuninkaan lepo"
+        },
+        {
+          "key": "[右隣寝]胸枕",
+          "value": "[Vieras oikealla] Rintaa vasten"
+        },
+        {
+          "key": "[左寝]抱きつき",
+          "value": "[Vasen] Halaus"
+        },
+        {
+          "key": "[左寝]猫丸まり",
+          "value": "[Vasen] Kissa kerällä"
+        },
+        {
+          "key": "[左寝]胸枕",
+          "value": "[Vasen] Rintaa vasten"
+        },
+        {
+          "key": "[左隣寝]仰向け",
+          "value": "[Vieras vasemmalla] Selällään"
+        },
+        {
+          "key": "[左隣寝]抱きつき",
+          "value": "[Vieras vasemmalla] Halaus"
+        },
+        {
+          "key": "[左隣寝]猫丸まり",
+          "value": "[Vieras vasemmalla] Kissa kerällä"
+        },
+        {
+          "key": "[左隣寝]王様寝",
+          "value": "[Vieras vasemmalla] Kuninkaan lepo"
+        },
+        {
+          "key": "[左隣寝]胸枕",
+          "value": "[Vieras vasemmalla] Rintaa vasten"
+        },
+        {
+          "key": "[真ん中]仰向け",
+          "value": "[Keskellä] Selällään"
+        },
+        {
+          "key": "[真ん中]王様寝",
+          "value": "[Keskellä] Kuninkaan lepo"
+        },
+        {
+          "key": "[真ん中]胸枕",
+          "value": "[Keskellä] Rintaa vasten"
+        },
+        {
+          "key": "このユーザーの添い寝ツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
+          "value": "Tälle käyttöjärjestelmän käyttäjälle ei löytynyt Sleep Together -lisenssiä. Tuo virallisesta ostoslatauksestasi saatu asennuspaketti tähän Unity-projektiin. Asenna lisenssi kerran kutakin käyttöjärjestelmän käyttäjää ja tietokonetta kohti."
+        },
+        {
+          "key": "右で寝る時用",
+          "value": "Oikea"
+        },
+        {
+          "key": "右隣の人の姿勢",
+          "value": "Vieras oikealla"
+        },
+        {
+          "key": "固定系メニューアイテム（添い寝専用）",
+          "value": "Sleep Together -lukitukset"
+        },
+        {
+          "key": "姿勢設定",
+          "value": "Asentoasetukset"
+        },
+        {
+          "key": "左で寝る時用",
+          "value": "Vasen"
+        },
+        {
+          "key": "左隣の人の姿勢",
+          "value": "Vieras vasemmalla"
+        },
+        {
+          "key": "添い寝",
+          "value": "Sleep Together"
+        },
+        {
+          "key": "添い寝ON/OFF",
+          "value": "Sleep Together päälle/pois"
+        },
+        {
+          "key": "添い寝ツール",
+          "value": "Sleep Together"
+        },
+        {
+          "key": "添い寝ツール(BOOTH)",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝ツール(Booth)",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝ツールのライセンスはインストールされていません。",
+          "value": "Tällä tietokoneella ei ole Sleep Together -lisenssiä."
+        },
+        {
+          "key": "添い寝ツールのライセンスを削除しました。",
+          "value": "Sleep Together -lisenssi poistettiin."
+        },
+        {
+          "key": "添い寝ツールのライセンスを削除しますか？",
+          "value": "Poistetaanko Sleep Together -lisenssi?"
+        },
+        {
+          "key": "添い寝ツールライセンスインストール",
+          "value": "Asenna Sleep Together -lisenssi"
+        },
+        {
+          "key": "添い寝ツールライセンス削除",
+          "value": "Poista Sleep Together -lisenssi"
+        },
+        {
+          "key": "添い寝ツールライセンス状態確認",
+          "value": "Sleep Together -lisenssin tila"
+        },
+        {
+          "key": "添い寝ツール設定",
+          "value": "Sleep Together -asetukset"
+        },
+        {
+          "key": "添い寝ツール追加",
+          "value": "Lisää Sleep Together"
+        },
+        {
+          "key": "添い寝ツール（BOOTH）",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝用姿勢",
+          "value": "Sleep Together -asennot"
+        },
+        {
+          "key": "真ん中で寝る時用",
+          "value": "Keskellä"
+        },
+        {
+          "key": "自分の寝る高さ",
+          "value": "Oma makuukorkeus"
+        },
+        {
+          "key": "隣の寝る高さ",
+          "value": "Vieraan makuukorkeus"
+        }
+      ]
+    },
+    {
+      "code": "fr",
+      "entries": [
+        {
+          "key": "[右寝]抱きつき",
+          "value": "[Droite] Câlin"
+        },
+        {
+          "key": "[右寝]猫丸まり",
+          "value": "[Droite] Chat en boule"
+        },
+        {
+          "key": "[右寝]胸枕",
+          "value": "[Droite] Sur la poitrine"
+        },
+        {
+          "key": "[右隣寝]仰向け",
+          "value": "[Invité à droite] Sur le dos"
+        },
+        {
+          "key": "[右隣寝]抱きつき",
+          "value": "[Invité à droite] Câlin"
+        },
+        {
+          "key": "[右隣寝]猫丸まり",
+          "value": "[Invité à droite] Chat en boule"
+        },
+        {
+          "key": "[右隣寝]王様寝",
+          "value": "[Invité à droite] Repos royal"
+        },
+        {
+          "key": "[右隣寝]胸枕",
+          "value": "[Invité à droite] Sur la poitrine"
+        },
+        {
+          "key": "[左寝]抱きつき",
+          "value": "[Gauche] Câlin"
+        },
+        {
+          "key": "[左寝]猫丸まり",
+          "value": "[Gauche] Chat en boule"
+        },
+        {
+          "key": "[左寝]胸枕",
+          "value": "[Gauche] Sur la poitrine"
+        },
+        {
+          "key": "[左隣寝]仰向け",
+          "value": "[Invité à gauche] Sur le dos"
+        },
+        {
+          "key": "[左隣寝]抱きつき",
+          "value": "[Invité à gauche] Câlin"
+        },
+        {
+          "key": "[左隣寝]猫丸まり",
+          "value": "[Invité à gauche] Chat en boule"
+        },
+        {
+          "key": "[左隣寝]王様寝",
+          "value": "[Invité à gauche] Repos royal"
+        },
+        {
+          "key": "[左隣寝]胸枕",
+          "value": "[Invité à gauche] Sur la poitrine"
+        },
+        {
+          "key": "[真ん中]仰向け",
+          "value": "[Centre] Sur le dos"
+        },
+        {
+          "key": "[真ん中]王様寝",
+          "value": "[Centre] Repos royal"
+        },
+        {
+          "key": "[真ん中]胸枕",
+          "value": "[Centre] Sur la poitrine"
+        },
+        {
+          "key": "このユーザーの添い寝ツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
+          "value": "Aucune licence Sleep Together trouvée pour cet utilisateur du système. Importez dans ce projet Unity l'installateur issu de votre téléchargement d'achat officiel. Installez la licence une fois par utilisateur du système et par ordinateur."
+        },
+        {
+          "key": "右で寝る時用",
+          "value": "Droite"
+        },
+        {
+          "key": "右隣の人の姿勢",
+          "value": "Invité à droite"
+        },
+        {
+          "key": "固定系メニューアイテム（添い寝専用）",
+          "value": "Verrous Sleep Together"
+        },
+        {
+          "key": "姿勢設定",
+          "value": "Réglages des poses"
+        },
+        {
+          "key": "左で寝る時用",
+          "value": "Gauche"
+        },
+        {
+          "key": "左隣の人の姿勢",
+          "value": "Invité à gauche"
+        },
+        {
+          "key": "添い寝",
+          "value": "Sleep Together"
+        },
+        {
+          "key": "添い寝ON/OFF",
+          "value": "Activer Sleep Together"
+        },
+        {
+          "key": "添い寝ツール",
+          "value": "Sleep Together"
+        },
+        {
+          "key": "添い寝ツール(BOOTH)",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝ツール(Booth)",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝ツールのライセンスはインストールされていません。",
+          "value": "Cet ordinateur ne possède pas de licence Sleep Together."
+        },
+        {
+          "key": "添い寝ツールのライセンスを削除しました。",
+          "value": "La licence Sleep Together a été retirée."
+        },
+        {
+          "key": "添い寝ツールのライセンスを削除しますか？",
+          "value": "Retirer la licence Sleep Together ?"
+        },
+        {
+          "key": "添い寝ツールライセンスインストール",
+          "value": "Installer la licence Sleep Together"
+        },
+        {
+          "key": "添い寝ツールライセンス削除",
+          "value": "Retirer la licence Sleep Together"
+        },
+        {
+          "key": "添い寝ツールライセンス状態確認",
+          "value": "État de la licence Sleep Together"
+        },
+        {
+          "key": "添い寝ツール設定",
+          "value": "Réglages de Sleep Together"
+        },
+        {
+          "key": "添い寝ツール追加",
+          "value": "Ajouter Sleep Together"
+        },
+        {
+          "key": "添い寝ツール（BOOTH）",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝用姿勢",
+          "value": "Poses Sleep Together"
+        },
+        {
+          "key": "真ん中で寝る時用",
+          "value": "Centre"
+        },
+        {
+          "key": "自分の寝る高さ",
+          "value": "Ma hauteur de couchage"
+        },
+        {
+          "key": "隣の寝る高さ",
+          "value": "Hauteur de l’invité"
+        }
+      ]
+    },
+    {
+      "code": "he",
+      "entries": [
+        {
+          "key": "[右寝]抱きつき",
+          "value": "[ימין] חיבוק"
+        },
+        {
+          "key": "[右寝]猫丸まり",
+          "value": "[ימין] חתול מכורבל"
+        },
+        {
+          "key": "[右寝]胸枕",
+          "value": "[ימין] ראש על החזה"
+        },
+        {
+          "key": "[右隣寝]仰向け",
+          "value": "[אורח מימין] על הגב"
+        },
+        {
+          "key": "[右隣寝]抱きつき",
+          "value": "[אורח מימין] חיבוק"
+        },
+        {
+          "key": "[右隣寝]猫丸まり",
+          "value": "[אורח מימין] חתול מכורבל"
+        },
+        {
+          "key": "[右隣寝]王様寝",
+          "value": "[אורח מימין] מנוחת מלכים"
+        },
+        {
+          "key": "[右隣寝]胸枕",
+          "value": "[אורח מימין] ראש על החזה"
+        },
+        {
+          "key": "[左寝]抱きつき",
+          "value": "[שמאל] חיבוק"
+        },
+        {
+          "key": "[左寝]猫丸まり",
+          "value": "[שמאל] חתול מכורבל"
+        },
+        {
+          "key": "[左寝]胸枕",
+          "value": "[שמאל] ראש על החזה"
+        },
+        {
+          "key": "[左隣寝]仰向け",
+          "value": "[אורח משמאל] על הגב"
+        },
+        {
+          "key": "[左隣寝]抱きつき",
+          "value": "[אורח משמאל] חיבוק"
+        },
+        {
+          "key": "[左隣寝]猫丸まり",
+          "value": "[אורח משמאל] חתול מכורבל"
+        },
+        {
+          "key": "[左隣寝]王様寝",
+          "value": "[אורח משמאל] מנוחת מלכים"
+        },
+        {
+          "key": "[左隣寝]胸枕",
+          "value": "[אורח משמאל] ראש על החזה"
+        },
+        {
+          "key": "[真ん中]仰向け",
+          "value": "[אמצע] על הגב"
+        },
+        {
+          "key": "[真ん中]王様寝",
+          "value": "[אמצע] מנוחת מלכים"
+        },
+        {
+          "key": "[真ん中]胸枕",
+          "value": "[אמצע] ראש על החזה"
+        },
+        {
+          "key": "このユーザーの添い寝ツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
+          "value": "לא נמצא רישיון Sleep Together למשתמש מערכת ההפעלה הזה. ייבאו לפרויקט Unity את ההתקנה מההורדה הרשמית של הרכישה שלכם. התקינו את הרישיון פעם אחת לכל משתמש מערכת הפעלה ולכל מחשב."
+        },
+        {
+          "key": "右で寝る時用",
+          "value": "ימין"
+        },
+        {
+          "key": "右隣の人の姿勢",
+          "value": "אורח מימין"
+        },
+        {
+          "key": "固定系メニューアイテム（添い寝専用）",
+          "value": "נעילות לשינה יחד"
+        },
+        {
+          "key": "姿勢設定",
+          "value": "הגדרות תנוחה"
+        },
+        {
+          "key": "左で寝る時用",
+          "value": "שמאל"
+        },
+        {
+          "key": "左隣の人の姿勢",
+          "value": "אורח משמאל"
+        },
+        {
+          "key": "添い寝",
+          "value": "Sleep Together"
+        },
+        {
+          "key": "添い寝ON/OFF",
+          "value": "הפעלת שינה יחד"
+        },
+        {
+          "key": "添い寝ツール",
+          "value": "Sleep Together"
+        },
+        {
+          "key": "添い寝ツール(BOOTH)",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝ツール(Booth)",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝ツールのライセンスはインストールされていません。",
+          "value": "למחשב הזה אין רישיון Sleep Together."
+        },
+        {
+          "key": "添い寝ツールのライセンスを削除しました。",
+          "value": "רישיון Sleep Together הוסר."
+        },
+        {
+          "key": "添い寝ツールのライセンスを削除しますか？",
+          "value": "להסיר את רישיון Sleep Together?"
+        },
+        {
+          "key": "添い寝ツールライセンスインストール",
+          "value": "התקנת רישיון Sleep Together"
+        },
+        {
+          "key": "添い寝ツールライセンス削除",
+          "value": "הסרת רישיון Sleep Together"
+        },
+        {
+          "key": "添い寝ツールライセンス状態確認",
+          "value": "מצב רישיון Sleep Together"
+        },
+        {
+          "key": "添い寝ツール設定",
+          "value": "הגדרות Sleep Together"
+        },
+        {
+          "key": "添い寝ツール追加",
+          "value": "הוספת Sleep Together"
+        },
+        {
+          "key": "添い寝ツール（BOOTH）",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝用姿勢",
+          "value": "תנוחות לשינה יחד"
+        },
+        {
+          "key": "真ん中で寝る時用",
+          "value": "אמצע"
+        },
+        {
+          "key": "自分の寝る高さ",
+          "value": "גובה השינה שלי"
+        },
+        {
+          "key": "隣の寝る高さ",
+          "value": "גובה השינה של האורח"
+        }
+      ]
+    },
+    {
+      "code": "hi",
+      "entries": [
+        {
+          "key": "[右寝]抱きつき",
+          "value": "[दाएँ] आलिंगन"
+        },
+        {
+          "key": "[右寝]猫丸まり",
+          "value": "[दाएँ] सिमटी बिल्ली"
+        },
+        {
+          "key": "[右寝]胸枕",
+          "value": "[दाएँ] सीने पर सिर"
+        },
+        {
+          "key": "[右隣寝]仰向け",
+          "value": "[दायाँ साथी] पीठ के बल"
+        },
+        {
+          "key": "[右隣寝]抱きつき",
+          "value": "[दायाँ साथी] आलिंगन"
+        },
+        {
+          "key": "[右隣寝]猫丸まり",
+          "value": "[दायाँ साथी] सिमटी बिल्ली"
+        },
+        {
+          "key": "[右隣寝]王様寝",
+          "value": "[दायाँ साथी] शाही आराम"
+        },
+        {
+          "key": "[右隣寝]胸枕",
+          "value": "[दायाँ साथी] सीने पर सिर"
+        },
+        {
+          "key": "[左寝]抱きつき",
+          "value": "[बाएँ] आलिंगन"
+        },
+        {
+          "key": "[左寝]猫丸まり",
+          "value": "[बाएँ] सिमटी बिल्ली"
+        },
+        {
+          "key": "[左寝]胸枕",
+          "value": "[बाएँ] सीने पर सिर"
+        },
+        {
+          "key": "[左隣寝]仰向け",
+          "value": "[बायाँ साथी] पीठ के बल"
+        },
+        {
+          "key": "[左隣寝]抱きつき",
+          "value": "[बायाँ साथी] आलिंगन"
+        },
+        {
+          "key": "[左隣寝]猫丸まり",
+          "value": "[बायाँ साथी] सिमटी बिल्ली"
+        },
+        {
+          "key": "[左隣寝]王様寝",
+          "value": "[बायाँ साथी] शाही आराम"
+        },
+        {
+          "key": "[左隣寝]胸枕",
+          "value": "[बायाँ साथी] सीने पर सिर"
+        },
+        {
+          "key": "[真ん中]仰向け",
+          "value": "[बीच में] पीठ के बल"
+        },
+        {
+          "key": "[真ん中]王様寝",
+          "value": "[बीच में] शाही आराम"
+        },
+        {
+          "key": "[真ん中]胸枕",
+          "value": "[बीच में] सीने पर सिर"
+        },
+        {
+          "key": "このユーザーの添い寝ツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
+          "value": "इस OS उपयोगकर्ता के लिए Sleep Together लाइसेंस नहीं मिला। अपनी आधिकारिक खरीद के डाउनलोड वाला इंस्टॉलर इस Unity प्रोजेक्ट में आयात करें। हर कंप्यूटर के हर OS उपयोगकर्ता के लिए एक बार लाइसेंस स्थापित करें।"
+        },
+        {
+          "key": "右で寝る時用",
+          "value": "दाएँ"
+        },
+        {
+          "key": "右隣の人の姿勢",
+          "value": "दायाँ साथी"
+        },
+        {
+          "key": "固定系メニューアイテム（添い寝専用）",
+          "value": "साथ सोने के लॉक"
+        },
+        {
+          "key": "姿勢設定",
+          "value": "मुद्रा सेटिंग"
+        },
+        {
+          "key": "左で寝る時用",
+          "value": "बाएँ"
+        },
+        {
+          "key": "左隣の人の姿勢",
+          "value": "बायाँ साथी"
+        },
+        {
+          "key": "添い寝",
+          "value": "Sleep Together"
+        },
+        {
+          "key": "添い寝ON/OFF",
+          "value": "साथ सोना चालू/बंद"
+        },
+        {
+          "key": "添い寝ツール",
+          "value": "Sleep Together"
+        },
+        {
+          "key": "添い寝ツール(BOOTH)",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝ツール(Booth)",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝ツールのライセンスはインストールされていません。",
+          "value": "इस कंप्यूटर पर Sleep Together का लाइसेंस नहीं है।"
+        },
+        {
+          "key": "添い寝ツールのライセンスを削除しました。",
+          "value": "Sleep Together का लाइसेंस हटा दिया।"
+        },
+        {
+          "key": "添い寝ツールのライセンスを削除しますか？",
+          "value": "Sleep Together का लाइसेंस हटाएँ?"
+        },
+        {
+          "key": "添い寝ツールライセンスインストール",
+          "value": "Sleep Together लाइसेंस स्थापित करें"
+        },
+        {
+          "key": "添い寝ツールライセンス削除",
+          "value": "Sleep Together लाइसेंस हटाएँ"
+        },
+        {
+          "key": "添い寝ツールライセンス状態確認",
+          "value": "Sleep Together लाइसेंस की स्थिति"
+        },
+        {
+          "key": "添い寝ツール設定",
+          "value": "Sleep Together सेटिंग"
+        },
+        {
+          "key": "添い寝ツール追加",
+          "value": "Sleep Together जोड़ें"
+        },
+        {
+          "key": "添い寝ツール（BOOTH）",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝用姿勢",
+          "value": "साथ सोने की मुद्राएँ"
+        },
+        {
+          "key": "真ん中で寝る時用",
+          "value": "बीच में"
+        },
+        {
+          "key": "自分の寝る高さ",
+          "value": "मेरे लेटने की ऊँचाई"
+        },
+        {
+          "key": "隣の寝る高さ",
+          "value": "साथी के लेटने की ऊँचाई"
+        }
+      ]
+    },
+    {
+      "code": "id",
+      "entries": [
+        {
+          "key": "[右寝]抱きつき",
+          "value": "[Kanan] Pelukan"
+        },
+        {
+          "key": "[右寝]猫丸まり",
+          "value": "[Kanan] Kucing Melingkar"
+        },
+        {
+          "key": "[右寝]胸枕",
+          "value": "[Kanan] Bantal Dada"
+        },
+        {
+          "key": "[右隣寝]仰向け",
+          "value": "[Tamu Kanan] Telentang"
+        },
+        {
+          "key": "[右隣寝]抱きつき",
+          "value": "[Tamu Kanan] Pelukan"
+        },
+        {
+          "key": "[右隣寝]猫丸まり",
+          "value": "[Tamu Kanan] Kucing Melingkar"
+        },
+        {
+          "key": "[右隣寝]王様寝",
+          "value": "[Tamu Kanan] Tidur Bak Raja"
+        },
+        {
+          "key": "[右隣寝]胸枕",
+          "value": "[Tamu Kanan] Bantal Dada"
+        },
+        {
+          "key": "[左寝]抱きつき",
+          "value": "[Kiri] Pelukan"
+        },
+        {
+          "key": "[左寝]猫丸まり",
+          "value": "[Kiri] Kucing Melingkar"
+        },
+        {
+          "key": "[左寝]胸枕",
+          "value": "[Kiri] Bantal Dada"
+        },
+        {
+          "key": "[左隣寝]仰向け",
+          "value": "[Tamu Kiri] Telentang"
+        },
+        {
+          "key": "[左隣寝]抱きつき",
+          "value": "[Tamu Kiri] Pelukan"
+        },
+        {
+          "key": "[左隣寝]猫丸まり",
+          "value": "[Tamu Kiri] Kucing Melingkar"
+        },
+        {
+          "key": "[左隣寝]王様寝",
+          "value": "[Tamu Kiri] Tidur Bak Raja"
+        },
+        {
+          "key": "[左隣寝]胸枕",
+          "value": "[Tamu Kiri] Bantal Dada"
+        },
+        {
+          "key": "[真ん中]仰向け",
+          "value": "[Tengah] Telentang"
+        },
+        {
+          "key": "[真ん中]王様寝",
+          "value": "[Tengah] Tidur Bak Raja"
+        },
+        {
+          "key": "[真ん中]胸枕",
+          "value": "[Tengah] Bantal Dada"
+        },
+        {
+          "key": "このユーザーの添い寝ツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
+          "value": "Tidak ditemukan lisensi Sleep Together untuk pengguna OS ini. Impor penginstal dari unduhan pembelian resmi ke proyek Unity ini. Pasang lisensi sekali untuk setiap pengguna OS pada setiap komputer."
+        },
+        {
+          "key": "右で寝る時用",
+          "value": "Kanan"
+        },
+        {
+          "key": "右隣の人の姿勢",
+          "value": "Tamu Kanan"
+        },
+        {
+          "key": "固定系メニューアイテム（添い寝専用）",
+          "value": "Kunci Tidur Bersama"
+        },
+        {
+          "key": "姿勢設定",
+          "value": "Pengaturan Pose"
+        },
+        {
+          "key": "左で寝る時用",
+          "value": "Kiri"
+        },
+        {
+          "key": "左隣の人の姿勢",
+          "value": "Tamu Kiri"
+        },
+        {
+          "key": "添い寝",
+          "value": "Sleep Together"
+        },
+        {
+          "key": "添い寝ON/OFF",
+          "value": "Aktifkan Tidur Bersama"
+        },
+        {
+          "key": "添い寝ツール",
+          "value": "Sleep Together"
+        },
+        {
+          "key": "添い寝ツール(BOOTH)",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝ツール(Booth)",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝ツールのライセンスはインストールされていません。",
+          "value": "Komputer ini tidak memiliki lisensi Sleep Together."
+        },
+        {
+          "key": "添い寝ツールのライセンスを削除しました。",
+          "value": "Lisensi Sleep Together dihapus."
+        },
+        {
+          "key": "添い寝ツールのライセンスを削除しますか？",
+          "value": "Hapus lisensi Sleep Together?"
+        },
+        {
+          "key": "添い寝ツールライセンスインストール",
+          "value": "Pasang lisensi Sleep Together"
+        },
+        {
+          "key": "添い寝ツールライセンス削除",
+          "value": "Hapus lisensi Sleep Together"
+        },
+        {
+          "key": "添い寝ツールライセンス状態確認",
+          "value": "Status lisensi Sleep Together"
+        },
+        {
+          "key": "添い寝ツール設定",
+          "value": "Pengaturan Sleep Together"
+        },
+        {
+          "key": "添い寝ツール追加",
+          "value": "Tambahkan Sleep Together"
+        },
+        {
+          "key": "添い寝ツール（BOOTH）",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝用姿勢",
+          "value": "Pose Tidur Bersama"
+        },
+        {
+          "key": "真ん中で寝る時用",
+          "value": "Tengah"
+        },
+        {
+          "key": "自分の寝る高さ",
+          "value": "Tinggi Tidur Saya"
+        },
+        {
+          "key": "隣の寝る高さ",
+          "value": "Tinggi Tidur Tamu"
+        }
+      ]
+    },
+    {
+      "code": "it",
+      "entries": [
+        {
+          "key": "[右寝]抱きつき",
+          "value": "[Destra] Abbraccio"
+        },
+        {
+          "key": "[右寝]猫丸まり",
+          "value": "[Destra] Gatto raccolto"
+        },
+        {
+          "key": "[右寝]胸枕",
+          "value": "[Destra] Sul petto"
+        },
+        {
+          "key": "[右隣寝]仰向け",
+          "value": "[Ospite a destra] Supino"
+        },
+        {
+          "key": "[右隣寝]抱きつき",
+          "value": "[Ospite a destra] Abbraccio"
+        },
+        {
+          "key": "[右隣寝]猫丸まり",
+          "value": "[Ospite a destra] Gatto raccolto"
+        },
+        {
+          "key": "[右隣寝]王様寝",
+          "value": "[Ospite a destra] Riposo regale"
+        },
+        {
+          "key": "[右隣寝]胸枕",
+          "value": "[Ospite a destra] Sul petto"
+        },
+        {
+          "key": "[左寝]抱きつき",
+          "value": "[Sinistra] Abbraccio"
+        },
+        {
+          "key": "[左寝]猫丸まり",
+          "value": "[Sinistra] Gatto raccolto"
+        },
+        {
+          "key": "[左寝]胸枕",
+          "value": "[Sinistra] Sul petto"
+        },
+        {
+          "key": "[左隣寝]仰向け",
+          "value": "[Ospite a sinistra] Supino"
+        },
+        {
+          "key": "[左隣寝]抱きつき",
+          "value": "[Ospite a sinistra] Abbraccio"
+        },
+        {
+          "key": "[左隣寝]猫丸まり",
+          "value": "[Ospite a sinistra] Gatto raccolto"
+        },
+        {
+          "key": "[左隣寝]王様寝",
+          "value": "[Ospite a sinistra] Riposo regale"
+        },
+        {
+          "key": "[左隣寝]胸枕",
+          "value": "[Ospite a sinistra] Sul petto"
+        },
+        {
+          "key": "[真ん中]仰向け",
+          "value": "[Centro] Supino"
+        },
+        {
+          "key": "[真ん中]王様寝",
+          "value": "[Centro] Riposo regale"
+        },
+        {
+          "key": "[真ん中]胸枕",
+          "value": "[Centro] Sul petto"
+        },
+        {
+          "key": "このユーザーの添い寝ツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
+          "value": "Nessuna licenza Sleep Together trovata per questo utente del sistema. Importa in questo progetto Unity l'installer dal download ufficiale del tuo acquisto. Installa la licenza una volta per utente del sistema e per computer."
+        },
+        {
+          "key": "右で寝る時用",
+          "value": "Destra"
+        },
+        {
+          "key": "右隣の人の姿勢",
+          "value": "Ospite a destra"
+        },
+        {
+          "key": "固定系メニューアイテム（添い寝専用）",
+          "value": "Blocchi Sleep Together"
+        },
+        {
+          "key": "姿勢設定",
+          "value": "Impostazioni pose"
+        },
+        {
+          "key": "左で寝る時用",
+          "value": "Sinistra"
+        },
+        {
+          "key": "左隣の人の姿勢",
+          "value": "Ospite a sinistra"
+        },
+        {
+          "key": "添い寝",
+          "value": "Sleep Together"
+        },
+        {
+          "key": "添い寝ON/OFF",
+          "value": "Attiva Sleep Together"
+        },
+        {
+          "key": "添い寝ツール",
+          "value": "Sleep Together"
+        },
+        {
+          "key": "添い寝ツール(BOOTH)",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝ツール(Booth)",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝ツールのライセンスはインストールされていません。",
+          "value": "Sleep Together non dispone di licenza su questo computer."
+        },
+        {
+          "key": "添い寝ツールのライセンスを削除しました。",
+          "value": "La licenza Sleep Together è stata rimossa."
+        },
+        {
+          "key": "添い寝ツールのライセンスを削除しますか？",
+          "value": "Rimuovere la licenza Sleep Together?"
+        },
+        {
+          "key": "添い寝ツールライセンスインストール",
+          "value": "Installa licenza Sleep Together"
+        },
+        {
+          "key": "添い寝ツールライセンス削除",
+          "value": "Rimuovi licenza Sleep Together"
+        },
+        {
+          "key": "添い寝ツールライセンス状態確認",
+          "value": "Stato licenza Sleep Together"
+        },
+        {
+          "key": "添い寝ツール設定",
+          "value": "Impostazioni Sleep Together"
+        },
+        {
+          "key": "添い寝ツール追加",
+          "value": "Aggiungi Sleep Together"
+        },
+        {
+          "key": "添い寝ツール（BOOTH）",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝用姿勢",
+          "value": "Pose Sleep Together"
+        },
+        {
+          "key": "真ん中で寝る時用",
+          "value": "Centro"
+        },
+        {
+          "key": "自分の寝る高さ",
+          "value": "La mia altezza a letto"
+        },
+        {
+          "key": "隣の寝る高さ",
+          "value": "Altezza dell’ospite"
+        }
+      ]
+    },
+    {
+      "code": "ko",
+      "entries": [
+        {
+          "key": "[右寝]抱きつき",
+          "value": "[오른쪽] 껴안기"
+        },
+        {
+          "key": "[右寝]猫丸まり",
+          "value": "[오른쪽] 웅크린 고양이"
+        },
+        {
+          "key": "[右寝]胸枕",
+          "value": "[오른쪽] 가슴 베개"
+        },
+        {
+          "key": "[右隣寝]仰向け",
+          "value": "[오른쪽 친구] 바로 눕기"
+        },
+        {
+          "key": "[右隣寝]抱きつき",
+          "value": "[오른쪽 친구] 껴안기"
+        },
+        {
+          "key": "[右隣寝]猫丸まり",
+          "value": "[오른쪽 친구] 웅크린 고양이"
+        },
+        {
+          "key": "[右隣寝]王様寝",
+          "value": "[오른쪽 친구] 왕처럼 자기"
+        },
+        {
+          "key": "[右隣寝]胸枕",
+          "value": "[오른쪽 친구] 가슴 베개"
+        },
+        {
+          "key": "[左寝]抱きつき",
+          "value": "[왼쪽] 껴안기"
+        },
+        {
+          "key": "[左寝]猫丸まり",
+          "value": "[왼쪽] 웅크린 고양이"
+        },
+        {
+          "key": "[左寝]胸枕",
+          "value": "[왼쪽] 가슴 베개"
+        },
+        {
+          "key": "[左隣寝]仰向け",
+          "value": "[왼쪽 친구] 바로 눕기"
+        },
+        {
+          "key": "[左隣寝]抱きつき",
+          "value": "[왼쪽 친구] 껴안기"
+        },
+        {
+          "key": "[左隣寝]猫丸まり",
+          "value": "[왼쪽 친구] 웅크린 고양이"
+        },
+        {
+          "key": "[左隣寝]王様寝",
+          "value": "[왼쪽 친구] 왕처럼 자기"
+        },
+        {
+          "key": "[左隣寝]胸枕",
+          "value": "[왼쪽 친구] 가슴 베개"
+        },
+        {
+          "key": "[真ん中]仰向け",
+          "value": "[가운데] 바로 눕기"
+        },
+        {
+          "key": "[真ん中]王様寝",
+          "value": "[가운데] 왕처럼 자기"
+        },
+        {
+          "key": "[真ん中]胸枕",
+          "value": "[가운데] 가슴 베개"
+        },
+        {
+          "key": "このユーザーの添い寝ツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
+          "value": "이 OS 사용자에 대한 Sleep Together 라이선스를 찾지 못했습니다. 공식 구매 다운로드의 설치 파일을 이 Unity 프로젝트에 가져와 주세요. 컴퓨터마다 OS 사용자별로 한 번씩 라이선스를 설치해야 합니다."
+        },
+        {
+          "key": "右で寝る時用",
+          "value": "오른쪽"
+        },
+        {
+          "key": "右隣の人の姿勢",
+          "value": "오른쪽 친구"
+        },
+        {
+          "key": "固定系メニューアイテム（添い寝専用）",
+          "value": "함께 자기 고정 설정"
+        },
+        {
+          "key": "姿勢設定",
+          "value": "자세 설정"
+        },
+        {
+          "key": "左で寝る時用",
+          "value": "왼쪽"
+        },
+        {
+          "key": "左隣の人の姿勢",
+          "value": "왼쪽 친구"
+        },
+        {
+          "key": "添い寝",
+          "value": "Sleep Together"
+        },
+        {
+          "key": "添い寝ON/OFF",
+          "value": "함께 자기 켜기/끄기"
+        },
+        {
+          "key": "添い寝ツール",
+          "value": "Sleep Together"
+        },
+        {
+          "key": "添い寝ツール(BOOTH)",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝ツール(Booth)",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝ツールのライセンスはインストールされていません。",
+          "value": "이 컴퓨터에 Sleep Together 라이선스가 없습니다."
+        },
+        {
+          "key": "添い寝ツールのライセンスを削除しました。",
+          "value": "Sleep Together 라이선스를 제거했습니다."
+        },
+        {
+          "key": "添い寝ツールのライセンスを削除しますか？",
+          "value": "Sleep Together 라이선스를 제거할까요?"
+        },
+        {
+          "key": "添い寝ツールライセンスインストール",
+          "value": "Sleep Together 라이선스 설치"
+        },
+        {
+          "key": "添い寝ツールライセンス削除",
+          "value": "Sleep Together 라이선스 제거"
+        },
+        {
+          "key": "添い寝ツールライセンス状態確認",
+          "value": "Sleep Together 라이선스 상태"
+        },
+        {
+          "key": "添い寝ツール設定",
+          "value": "Sleep Together 설정"
+        },
+        {
+          "key": "添い寝ツール追加",
+          "value": "Sleep Together 추가"
+        },
+        {
+          "key": "添い寝ツール（BOOTH）",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝用姿勢",
+          "value": "함께 자기 자세"
+        },
+        {
+          "key": "真ん中で寝る時用",
+          "value": "가운데"
+        },
+        {
+          "key": "自分の寝る高さ",
+          "value": "내가 눕는 높이"
+        },
+        {
+          "key": "隣の寝る高さ",
+          "value": "친구가 눕는 높이"
+        }
+      ]
+    },
+    {
+      "code": "nb",
+      "entries": [
+        {
+          "key": "[右寝]抱きつき",
+          "value": "[Høyre] Klem"
+        },
+        {
+          "key": "[右寝]猫丸まり",
+          "value": "[Høyre] Sammenkrøpet katt"
+        },
+        {
+          "key": "[右寝]胸枕",
+          "value": "[Høyre] På brystet"
+        },
+        {
+          "key": "[右隣寝]仰向け",
+          "value": "[Gjest til høyre] På ryggen"
+        },
+        {
+          "key": "[右隣寝]抱きつき",
+          "value": "[Gjest til høyre] Klem"
+        },
+        {
+          "key": "[右隣寝]猫丸まり",
+          "value": "[Gjest til høyre] Sammenkrøpet katt"
+        },
+        {
+          "key": "[右隣寝]王様寝",
+          "value": "[Gjest til høyre] Kongelig hvile"
+        },
+        {
+          "key": "[右隣寝]胸枕",
+          "value": "[Gjest til høyre] På brystet"
+        },
+        {
+          "key": "[左寝]抱きつき",
+          "value": "[Venstre] Klem"
+        },
+        {
+          "key": "[左寝]猫丸まり",
+          "value": "[Venstre] Sammenkrøpet katt"
+        },
+        {
+          "key": "[左寝]胸枕",
+          "value": "[Venstre] På brystet"
+        },
+        {
+          "key": "[左隣寝]仰向け",
+          "value": "[Gjest til venstre] På ryggen"
+        },
+        {
+          "key": "[左隣寝]抱きつき",
+          "value": "[Gjest til venstre] Klem"
+        },
+        {
+          "key": "[左隣寝]猫丸まり",
+          "value": "[Gjest til venstre] Sammenkrøpet katt"
+        },
+        {
+          "key": "[左隣寝]王様寝",
+          "value": "[Gjest til venstre] Kongelig hvile"
+        },
+        {
+          "key": "[左隣寝]胸枕",
+          "value": "[Gjest til venstre] På brystet"
+        },
+        {
+          "key": "[真ん中]仰向け",
+          "value": "[Midten] På ryggen"
+        },
+        {
+          "key": "[真ん中]王様寝",
+          "value": "[Midten] Kongelig hvile"
+        },
+        {
+          "key": "[真ん中]胸枕",
+          "value": "[Midten] På brystet"
+        },
+        {
+          "key": "このユーザーの添い寝ツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
+          "value": "Ingen Sleep Together-lisens ble funnet for denne OS-brukeren. Importer installasjonsfilen fra den offisielle kjøpsnedlastingen til dette Unity-prosjektet. Installer lisensen én gang per OS-bruker på hver datamaskin."
+        },
+        {
+          "key": "右で寝る時用",
+          "value": "Høyre"
+        },
+        {
+          "key": "右隣の人の姿勢",
+          "value": "Gjest til høyre"
+        },
+        {
+          "key": "固定系メニューアイテム（添い寝専用）",
+          "value": "Låser for Sleep Together"
+        },
+        {
+          "key": "姿勢設定",
+          "value": "Positurinnstillinger"
+        },
+        {
+          "key": "左で寝る時用",
+          "value": "Venstre"
+        },
+        {
+          "key": "左隣の人の姿勢",
+          "value": "Gjest til venstre"
+        },
+        {
+          "key": "添い寝",
+          "value": "Sleep Together"
+        },
+        {
+          "key": "添い寝ON/OFF",
+          "value": "Sleep Together på/av"
+        },
+        {
+          "key": "添い寝ツール",
+          "value": "Sleep Together"
+        },
+        {
+          "key": "添い寝ツール(BOOTH)",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝ツール(Booth)",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝ツールのライセンスはインストールされていません。",
+          "value": "Sleep Together har ingen lisens på denne datamaskinen."
+        },
+        {
+          "key": "添い寝ツールのライセンスを削除しました。",
+          "value": "Lisensen for Sleep Together ble fjernet."
+        },
+        {
+          "key": "添い寝ツールのライセンスを削除しますか？",
+          "value": "Fjerne lisensen for Sleep Together?"
+        },
+        {
+          "key": "添い寝ツールライセンスインストール",
+          "value": "Installer Sleep Together-lisens"
+        },
+        {
+          "key": "添い寝ツールライセンス削除",
+          "value": "Fjern Sleep Together-lisens"
+        },
+        {
+          "key": "添い寝ツールライセンス状態確認",
+          "value": "Lisensstatus for Sleep Together"
+        },
+        {
+          "key": "添い寝ツール設定",
+          "value": "Innstillinger for Sleep Together"
+        },
+        {
+          "key": "添い寝ツール追加",
+          "value": "Legg til Sleep Together"
+        },
+        {
+          "key": "添い寝ツール（BOOTH）",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝用姿勢",
+          "value": "Sleep Together-positurer"
+        },
+        {
+          "key": "真ん中で寝る時用",
+          "value": "Midten"
+        },
+        {
+          "key": "自分の寝る高さ",
+          "value": "Min liggehøyde"
+        },
+        {
+          "key": "隣の寝る高さ",
+          "value": "Gjestens liggehøyde"
+        }
+      ]
+    },
+    {
+      "code": "nl",
+      "entries": [
+        {
+          "key": "[右寝]抱きつき",
+          "value": "[Rechts] Omhelzing"
+        },
+        {
+          "key": "[右寝]猫丸まり",
+          "value": "[Rechts] Opgerolde kat"
+        },
+        {
+          "key": "[右寝]胸枕",
+          "value": "[Rechts] Op de borst"
+        },
+        {
+          "key": "[右隣寝]仰向け",
+          "value": "[Gast rechts] Op de rug"
+        },
+        {
+          "key": "[右隣寝]抱きつき",
+          "value": "[Gast rechts] Omhelzing"
+        },
+        {
+          "key": "[右隣寝]猫丸まり",
+          "value": "[Gast rechts] Opgerolde kat"
+        },
+        {
+          "key": "[右隣寝]王様寝",
+          "value": "[Gast rechts] Koninklijke rust"
+        },
+        {
+          "key": "[右隣寝]胸枕",
+          "value": "[Gast rechts] Op de borst"
+        },
+        {
+          "key": "[左寝]抱きつき",
+          "value": "[Links] Omhelzing"
+        },
+        {
+          "key": "[左寝]猫丸まり",
+          "value": "[Links] Opgerolde kat"
+        },
+        {
+          "key": "[左寝]胸枕",
+          "value": "[Links] Op de borst"
+        },
+        {
+          "key": "[左隣寝]仰向け",
+          "value": "[Gast links] Op de rug"
+        },
+        {
+          "key": "[左隣寝]抱きつき",
+          "value": "[Gast links] Omhelzing"
+        },
+        {
+          "key": "[左隣寝]猫丸まり",
+          "value": "[Gast links] Opgerolde kat"
+        },
+        {
+          "key": "[左隣寝]王様寝",
+          "value": "[Gast links] Koninklijke rust"
+        },
+        {
+          "key": "[左隣寝]胸枕",
+          "value": "[Gast links] Op de borst"
+        },
+        {
+          "key": "[真ん中]仰向け",
+          "value": "[Midden] Op de rug"
+        },
+        {
+          "key": "[真ん中]王様寝",
+          "value": "[Midden] Koninklijke rust"
+        },
+        {
+          "key": "[真ん中]胸枕",
+          "value": "[Midden] Op de borst"
+        },
+        {
+          "key": "このユーザーの添い寝ツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
+          "value": "Geen Sleep Together-licentie gevonden voor deze systeemgebruiker. Importeer het installatiepakket uit je officiële aankoopdownload in dit Unity-project. Installeer de licentie eenmaal per systeemgebruiker en computer."
+        },
+        {
+          "key": "右で寝る時用",
+          "value": "Rechts"
+        },
+        {
+          "key": "右隣の人の姿勢",
+          "value": "Gast rechts"
+        },
+        {
+          "key": "固定系メニューアイテム（添い寝専用）",
+          "value": "Sleep Together-vergrendelingen"
+        },
+        {
+          "key": "姿勢設定",
+          "value": "Pose-instellingen"
+        },
+        {
+          "key": "左で寝る時用",
+          "value": "Links"
+        },
+        {
+          "key": "左隣の人の姿勢",
+          "value": "Gast links"
+        },
+        {
+          "key": "添い寝",
+          "value": "Sleep Together"
+        },
+        {
+          "key": "添い寝ON/OFF",
+          "value": "Sleep Together aan/uit"
+        },
+        {
+          "key": "添い寝ツール",
+          "value": "Sleep Together"
+        },
+        {
+          "key": "添い寝ツール(BOOTH)",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝ツール(Booth)",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝ツールのライセンスはインストールされていません。",
+          "value": "Sleep Together heeft geen licentie op deze computer."
+        },
+        {
+          "key": "添い寝ツールのライセンスを削除しました。",
+          "value": "De licentie voor Sleep Together is verwijderd."
+        },
+        {
+          "key": "添い寝ツールのライセンスを削除しますか？",
+          "value": "De licentie voor Sleep Together verwijderen?"
+        },
+        {
+          "key": "添い寝ツールライセンスインストール",
+          "value": "Sleep Together-licentie installeren"
+        },
+        {
+          "key": "添い寝ツールライセンス削除",
+          "value": "Sleep Together-licentie verwijderen"
+        },
+        {
+          "key": "添い寝ツールライセンス状態確認",
+          "value": "Sleep Together-licentiestatus"
+        },
+        {
+          "key": "添い寝ツール設定",
+          "value": "Sleep Together-instellingen"
+        },
+        {
+          "key": "添い寝ツール追加",
+          "value": "Sleep Together toevoegen"
+        },
+        {
+          "key": "添い寝ツール（BOOTH）",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝用姿勢",
+          "value": "Sleep Together-poses"
+        },
+        {
+          "key": "真ん中で寝る時用",
+          "value": "Midden"
+        },
+        {
+          "key": "自分の寝る高さ",
+          "value": "Mijn lighoogte"
+        },
+        {
+          "key": "隣の寝る高さ",
+          "value": "Lighoogte gast"
+        }
+      ]
+    },
+    {
+      "code": "pl",
+      "entries": [
+        {
+          "key": "[右寝]抱きつき",
+          "value": "[Prawa] Uścisk"
+        },
+        {
+          "key": "[右寝]猫丸まり",
+          "value": "[Prawa] Zwinięty kot"
+        },
+        {
+          "key": "[右寝]胸枕",
+          "value": "[Prawa] Na piersi"
+        },
+        {
+          "key": "[右隣寝]仰向け",
+          "value": "[Gość z prawej] Na plecach"
+        },
+        {
+          "key": "[右隣寝]抱きつき",
+          "value": "[Gość z prawej] Uścisk"
+        },
+        {
+          "key": "[右隣寝]猫丸まり",
+          "value": "[Gość z prawej] Zwinięty kot"
+        },
+        {
+          "key": "[右隣寝]王様寝",
+          "value": "[Gość z prawej] Królewski sen"
+        },
+        {
+          "key": "[右隣寝]胸枕",
+          "value": "[Gość z prawej] Na piersi"
+        },
+        {
+          "key": "[左寝]抱きつき",
+          "value": "[Lewa] Uścisk"
+        },
+        {
+          "key": "[左寝]猫丸まり",
+          "value": "[Lewa] Zwinięty kot"
+        },
+        {
+          "key": "[左寝]胸枕",
+          "value": "[Lewa] Na piersi"
+        },
+        {
+          "key": "[左隣寝]仰向け",
+          "value": "[Gość z lewej] Na plecach"
+        },
+        {
+          "key": "[左隣寝]抱きつき",
+          "value": "[Gość z lewej] Uścisk"
+        },
+        {
+          "key": "[左隣寝]猫丸まり",
+          "value": "[Gość z lewej] Zwinięty kot"
+        },
+        {
+          "key": "[左隣寝]王様寝",
+          "value": "[Gość z lewej] Królewski sen"
+        },
+        {
+          "key": "[左隣寝]胸枕",
+          "value": "[Gość z lewej] Na piersi"
+        },
+        {
+          "key": "[真ん中]仰向け",
+          "value": "[Środek] Na plecach"
+        },
+        {
+          "key": "[真ん中]王様寝",
+          "value": "[Środek] Królewski sen"
+        },
+        {
+          "key": "[真ん中]胸枕",
+          "value": "[Środek] Na piersi"
+        },
+        {
+          "key": "このユーザーの添い寝ツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
+          "value": "Nie znaleziono licencji Sleep Together dla tego użytkownika systemu. Zaimportuj do projektu Unity instalator z oficjalnego zakupu. Licencję instaluje się raz dla każdego użytkownika systemu na każdym komputerze."
+        },
+        {
+          "key": "右で寝る時用",
+          "value": "Prawa"
+        },
+        {
+          "key": "右隣の人の姿勢",
+          "value": "Gość z prawej"
+        },
+        {
+          "key": "固定系メニューアイテム（添い寝専用）",
+          "value": "Blokady Sleep Together"
+        },
+        {
+          "key": "姿勢設定",
+          "value": "Ustawienia póz"
+        },
+        {
+          "key": "左で寝る時用",
+          "value": "Lewa"
+        },
+        {
+          "key": "左隣の人の姿勢",
+          "value": "Gość z lewej"
+        },
+        {
+          "key": "添い寝",
+          "value": "Sleep Together"
+        },
+        {
+          "key": "添い寝ON/OFF",
+          "value": "Włącz Sleep Together"
+        },
+        {
+          "key": "添い寝ツール",
+          "value": "Sleep Together"
+        },
+        {
+          "key": "添い寝ツール(BOOTH)",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝ツール(Booth)",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝ツールのライセンスはインストールされていません。",
+          "value": "Sleep Together nie ma licencji na tym komputerze."
+        },
+        {
+          "key": "添い寝ツールのライセンスを削除しました。",
+          "value": "Licencja Sleep Together została usunięta."
+        },
+        {
+          "key": "添い寝ツールのライセンスを削除しますか？",
+          "value": "Usunąć licencję Sleep Together?"
+        },
+        {
+          "key": "添い寝ツールライセンスインストール",
+          "value": "Zainstaluj licencję Sleep Together"
+        },
+        {
+          "key": "添い寝ツールライセンス削除",
+          "value": "Usuń licencję Sleep Together"
+        },
+        {
+          "key": "添い寝ツールライセンス状態確認",
+          "value": "Stan licencji Sleep Together"
+        },
+        {
+          "key": "添い寝ツール設定",
+          "value": "Ustawienia Sleep Together"
+        },
+        {
+          "key": "添い寝ツール追加",
+          "value": "Dodaj Sleep Together"
+        },
+        {
+          "key": "添い寝ツール（BOOTH）",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝用姿勢",
+          "value": "Pozy Sleep Together"
+        },
+        {
+          "key": "真ん中で寝る時用",
+          "value": "Środek"
+        },
+        {
+          "key": "自分の寝る高さ",
+          "value": "Moja wysokość leżenia"
+        },
+        {
+          "key": "隣の寝る高さ",
+          "value": "Wysokość leżenia gościa"
+        }
+      ]
+    },
+    {
+      "code": "pt",
+      "entries": [
+        {
+          "key": "[右寝]抱きつき",
+          "value": "[Direita] Abraço"
+        },
+        {
+          "key": "[右寝]猫丸まり",
+          "value": "[Direita] Gato enroscado"
+        },
+        {
+          "key": "[右寝]胸枕",
+          "value": "[Direita] Sobre o peito"
+        },
+        {
+          "key": "[右隣寝]仰向け",
+          "value": "[Visita à direita] De costas"
+        },
+        {
+          "key": "[右隣寝]抱きつき",
+          "value": "[Visita à direita] Abraço"
+        },
+        {
+          "key": "[右隣寝]猫丸まり",
+          "value": "[Visita à direita] Gato enroscado"
+        },
+        {
+          "key": "[右隣寝]王様寝",
+          "value": "[Visita à direita] Repouso real"
+        },
+        {
+          "key": "[右隣寝]胸枕",
+          "value": "[Visita à direita] Sobre o peito"
+        },
+        {
+          "key": "[左寝]抱きつき",
+          "value": "[Esquerda] Abraço"
+        },
+        {
+          "key": "[左寝]猫丸まり",
+          "value": "[Esquerda] Gato enroscado"
+        },
+        {
+          "key": "[左寝]胸枕",
+          "value": "[Esquerda] Sobre o peito"
+        },
+        {
+          "key": "[左隣寝]仰向け",
+          "value": "[Visita à esquerda] De costas"
+        },
+        {
+          "key": "[左隣寝]抱きつき",
+          "value": "[Visita à esquerda] Abraço"
+        },
+        {
+          "key": "[左隣寝]猫丸まり",
+          "value": "[Visita à esquerda] Gato enroscado"
+        },
+        {
+          "key": "[左隣寝]王様寝",
+          "value": "[Visita à esquerda] Repouso real"
+        },
+        {
+          "key": "[左隣寝]胸枕",
+          "value": "[Visita à esquerda] Sobre o peito"
+        },
+        {
+          "key": "[真ん中]仰向け",
+          "value": "[Centro] De costas"
+        },
+        {
+          "key": "[真ん中]王様寝",
+          "value": "[Centro] Repouso real"
+        },
+        {
+          "key": "[真ん中]胸枕",
+          "value": "[Centro] Sobre o peito"
+        },
+        {
+          "key": "このユーザーの添い寝ツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
+          "value": "Nenhuma licença Sleep Together foi encontrada para este utilizador do sistema. Importe neste projeto Unity o instalador do download oficial da sua compra. Instale a licença uma vez por utilizador do sistema e por computador."
+        },
+        {
+          "key": "右で寝る時用",
+          "value": "Direita"
+        },
+        {
+          "key": "右隣の人の姿勢",
+          "value": "Visita à direita"
+        },
+        {
+          "key": "固定系メニューアイテム（添い寝専用）",
+          "value": "Bloqueios de Sleep Together"
+        },
+        {
+          "key": "姿勢設定",
+          "value": "Definições de poses"
+        },
+        {
+          "key": "左で寝る時用",
+          "value": "Esquerda"
+        },
+        {
+          "key": "左隣の人の姿勢",
+          "value": "Visita à esquerda"
+        },
+        {
+          "key": "添い寝",
+          "value": "Sleep Together"
+        },
+        {
+          "key": "添い寝ON/OFF",
+          "value": "Ativar Sleep Together"
+        },
+        {
+          "key": "添い寝ツール",
+          "value": "Sleep Together"
+        },
+        {
+          "key": "添い寝ツール(BOOTH)",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝ツール(Booth)",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝ツールのライセンスはインストールされていません。",
+          "value": "Sleep Together não tem licença neste computador."
+        },
+        {
+          "key": "添い寝ツールのライセンスを削除しました。",
+          "value": "A licença Sleep Together foi removida."
+        },
+        {
+          "key": "添い寝ツールのライセンスを削除しますか？",
+          "value": "Remover a licença Sleep Together?"
+        },
+        {
+          "key": "添い寝ツールライセンスインストール",
+          "value": "Instalar licença Sleep Together"
+        },
+        {
+          "key": "添い寝ツールライセンス削除",
+          "value": "Remover licença Sleep Together"
+        },
+        {
+          "key": "添い寝ツールライセンス状態確認",
+          "value": "Estado da licença Sleep Together"
+        },
+        {
+          "key": "添い寝ツール設定",
+          "value": "Configurações de Sleep Together"
+        },
+        {
+          "key": "添い寝ツール追加",
+          "value": "Adicionar Sleep Together"
+        },
+        {
+          "key": "添い寝ツール（BOOTH）",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝用姿勢",
+          "value": "Poses de Sleep Together"
+        },
+        {
+          "key": "真ん中で寝る時用",
+          "value": "Centro"
+        },
+        {
+          "key": "自分の寝る高さ",
+          "value": "A minha altura ao dormir"
+        },
+        {
+          "key": "隣の寝る高さ",
+          "value": "Altura da visita"
+        }
+      ]
+    },
+    {
+      "code": "pt-BR",
+      "entries": [
+        {
+          "key": "[右寝]抱きつき",
+          "value": "[Direita] Abraço"
+        },
+        {
+          "key": "[右寝]猫丸まり",
+          "value": "[Direita] Gato encolhido"
+        },
+        {
+          "key": "[右寝]胸枕",
+          "value": "[Direita] Sobre o peito"
+        },
+        {
+          "key": "[右隣寝]仰向け",
+          "value": "[Convidado à dir.] De costas"
+        },
+        {
+          "key": "[右隣寝]抱きつき",
+          "value": "[Convidado à dir.] Abraço"
+        },
+        {
+          "key": "[右隣寝]猫丸まり",
+          "value": "[Convidado à dir.] Gato encolhido"
+        },
+        {
+          "key": "[右隣寝]王様寝",
+          "value": "[Convidado à dir.] Descanso de rei"
+        },
+        {
+          "key": "[右隣寝]胸枕",
+          "value": "[Convidado à dir.] Sobre o peito"
+        },
+        {
+          "key": "[左寝]抱きつき",
+          "value": "[Esquerda] Abraço"
+        },
+        {
+          "key": "[左寝]猫丸まり",
+          "value": "[Esquerda] Gato encolhido"
+        },
+        {
+          "key": "[左寝]胸枕",
+          "value": "[Esquerda] Sobre o peito"
+        },
+        {
+          "key": "[左隣寝]仰向け",
+          "value": "[Convidado à esq.] De costas"
+        },
+        {
+          "key": "[左隣寝]抱きつき",
+          "value": "[Convidado à esq.] Abraço"
+        },
+        {
+          "key": "[左隣寝]猫丸まり",
+          "value": "[Convidado à esq.] Gato encolhido"
+        },
+        {
+          "key": "[左隣寝]王様寝",
+          "value": "[Convidado à esq.] Descanso de rei"
+        },
+        {
+          "key": "[左隣寝]胸枕",
+          "value": "[Convidado à esq.] Sobre o peito"
+        },
+        {
+          "key": "[真ん中]仰向け",
+          "value": "[Centro] De costas"
+        },
+        {
+          "key": "[真ん中]王様寝",
+          "value": "[Centro] Descanso de rei"
+        },
+        {
+          "key": "[真ん中]胸枕",
+          "value": "[Centro] Sobre o peito"
+        },
+        {
+          "key": "このユーザーの添い寝ツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
+          "value": "Nenhuma licença Sleep Together foi encontrada para este usuário do sistema. Importe neste projeto Unity o instalador do download oficial da sua compra. Instale a licença uma vez por usuário do sistema e por computador."
+        },
+        {
+          "key": "右で寝る時用",
+          "value": "Direita"
+        },
+        {
+          "key": "右隣の人の姿勢",
+          "value": "Convidado à dir."
+        },
+        {
+          "key": "固定系メニューアイテム（添い寝専用）",
+          "value": "Bloqueios do Sleep Together"
+        },
+        {
+          "key": "姿勢設定",
+          "value": "Configurações de poses"
+        },
+        {
+          "key": "左で寝る時用",
+          "value": "Esquerda"
+        },
+        {
+          "key": "左隣の人の姿勢",
+          "value": "Convidado à esq."
+        },
+        {
+          "key": "添い寝",
+          "value": "Sleep Together"
+        },
+        {
+          "key": "添い寝ON/OFF",
+          "value": "Ativar Sleep Together"
+        },
+        {
+          "key": "添い寝ツール",
+          "value": "Sleep Together"
+        },
+        {
+          "key": "添い寝ツール(BOOTH)",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝ツール(Booth)",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝ツールのライセンスはインストールされていません。",
+          "value": "Sleep Together não tem licença neste computador."
+        },
+        {
+          "key": "添い寝ツールのライセンスを削除しました。",
+          "value": "A licença Sleep Together foi removida."
+        },
+        {
+          "key": "添い寝ツールのライセンスを削除しますか？",
+          "value": "Remover a licença Sleep Together?"
+        },
+        {
+          "key": "添い寝ツールライセンスインストール",
+          "value": "Instalar licença Sleep Together"
+        },
+        {
+          "key": "添い寝ツールライセンス削除",
+          "value": "Remover licença Sleep Together"
+        },
+        {
+          "key": "添い寝ツールライセンス状態確認",
+          "value": "Estado da licença Sleep Together"
+        },
+        {
+          "key": "添い寝ツール設定",
+          "value": "Configurações de Sleep Together"
+        },
+        {
+          "key": "添い寝ツール追加",
+          "value": "Adicionar Sleep Together"
+        },
+        {
+          "key": "添い寝ツール（BOOTH）",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝用姿勢",
+          "value": "Poses do Sleep Together"
+        },
+        {
+          "key": "真ん中で寝る時用",
+          "value": "Centro"
+        },
+        {
+          "key": "自分の寝る高さ",
+          "value": "Minha altura ao dormir"
+        },
+        {
+          "key": "隣の寝る高さ",
+          "value": "Altura do convidado"
+        }
+      ]
+    },
+    {
+      "code": "ru",
+      "entries": [
+        {
+          "key": "[右寝]抱きつき",
+          "value": "[Справа] Объятие"
+        },
+        {
+          "key": "[右寝]猫丸まり",
+          "value": "[Справа] Кошка клубком"
+        },
+        {
+          "key": "[右寝]胸枕",
+          "value": "[Справа] На груди"
+        },
+        {
+          "key": "[右隣寝]仰向け",
+          "value": "[Гость справа] На спине"
+        },
+        {
+          "key": "[右隣寝]抱きつき",
+          "value": "[Гость справа] Объятие"
+        },
+        {
+          "key": "[右隣寝]猫丸まり",
+          "value": "[Гость справа] Кошка клубком"
+        },
+        {
+          "key": "[右隣寝]王様寝",
+          "value": "[Гость справа] По-королевски"
+        },
+        {
+          "key": "[右隣寝]胸枕",
+          "value": "[Гость справа] На груди"
+        },
+        {
+          "key": "[左寝]抱きつき",
+          "value": "[Слева] Объятие"
+        },
+        {
+          "key": "[左寝]猫丸まり",
+          "value": "[Слева] Кошка клубком"
+        },
+        {
+          "key": "[左寝]胸枕",
+          "value": "[Слева] На груди"
+        },
+        {
+          "key": "[左隣寝]仰向け",
+          "value": "[Гость слева] На спине"
+        },
+        {
+          "key": "[左隣寝]抱きつき",
+          "value": "[Гость слева] Объятие"
+        },
+        {
+          "key": "[左隣寝]猫丸まり",
+          "value": "[Гость слева] Кошка клубком"
+        },
+        {
+          "key": "[左隣寝]王様寝",
+          "value": "[Гость слева] По-королевски"
+        },
+        {
+          "key": "[左隣寝]胸枕",
+          "value": "[Гость слева] На груди"
+        },
+        {
+          "key": "[真ん中]仰向け",
+          "value": "[Центр] На спине"
+        },
+        {
+          "key": "[真ん中]王様寝",
+          "value": "[Центр] По-королевски"
+        },
+        {
+          "key": "[真ん中]胸枕",
+          "value": "[Центр] На груди"
+        },
+        {
+          "key": "このユーザーの添い寝ツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
+          "value": "Для этого пользователя ОС не найдена лицензия Sleep Together. Импортируйте в проект Unity установщик из официальной покупки. Лицензия устанавливается один раз для каждого пользователя ОС на каждом компьютере."
+        },
+        {
+          "key": "右で寝る時用",
+          "value": "Справа"
+        },
+        {
+          "key": "右隣の人の姿勢",
+          "value": "Гость справа"
+        },
+        {
+          "key": "固定系メニューアイテム（添い寝専用）",
+          "value": "Фиксация в Sleep Together"
+        },
+        {
+          "key": "姿勢設定",
+          "value": "Настройки поз"
+        },
+        {
+          "key": "左で寝る時用",
+          "value": "Слева"
+        },
+        {
+          "key": "左隣の人の姿勢",
+          "value": "Гость слева"
+        },
+        {
+          "key": "添い寝",
+          "value": "Sleep Together"
+        },
+        {
+          "key": "添い寝ON/OFF",
+          "value": "Вкл./выкл. Sleep Together"
+        },
+        {
+          "key": "添い寝ツール",
+          "value": "Sleep Together"
+        },
+        {
+          "key": "添い寝ツール(BOOTH)",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝ツール(Booth)",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝ツールのライセンスはインストールされていません。",
+          "value": "На этом компьютере нет лицензии Sleep Together."
+        },
+        {
+          "key": "添い寝ツールのライセンスを削除しました。",
+          "value": "Лицензия Sleep Together удалена."
+        },
+        {
+          "key": "添い寝ツールのライセンスを削除しますか？",
+          "value": "Удалить лицензию Sleep Together?"
+        },
+        {
+          "key": "添い寝ツールライセンスインストール",
+          "value": "Установить лицензию Sleep Together"
+        },
+        {
+          "key": "添い寝ツールライセンス削除",
+          "value": "Удалить лицензию Sleep Together"
+        },
+        {
+          "key": "添い寝ツールライセンス状態確認",
+          "value": "Статус лицензии Sleep Together"
+        },
+        {
+          "key": "添い寝ツール設定",
+          "value": "Настройки Sleep Together"
+        },
+        {
+          "key": "添い寝ツール追加",
+          "value": "Добавить Sleep Together"
+        },
+        {
+          "key": "添い寝ツール（BOOTH）",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝用姿勢",
+          "value": "Позы Sleep Together"
+        },
+        {
+          "key": "真ん中で寝る時用",
+          "value": "Центр"
+        },
+        {
+          "key": "自分の寝る高さ",
+          "value": "Моя высота лёжа"
+        },
+        {
+          "key": "隣の寝る高さ",
+          "value": "Высота гостя лёжа"
+        }
+      ]
+    },
+    {
+      "code": "sv",
+      "entries": [
+        {
+          "key": "[右寝]抱きつき",
+          "value": "[Höger] Kram"
+        },
+        {
+          "key": "[右寝]猫丸まり",
+          "value": "[Höger] Hopkrupen katt"
+        },
+        {
+          "key": "[右寝]胸枕",
+          "value": "[Höger] Mot bröstet"
+        },
+        {
+          "key": "[右隣寝]仰向け",
+          "value": "[Gäst till höger] På rygg"
+        },
+        {
+          "key": "[右隣寝]抱きつき",
+          "value": "[Gäst till höger] Kram"
+        },
+        {
+          "key": "[右隣寝]猫丸まり",
+          "value": "[Gäst till höger] Hopkrupen katt"
+        },
+        {
+          "key": "[右隣寝]王様寝",
+          "value": "[Gäst till höger] Kunglig vila"
+        },
+        {
+          "key": "[右隣寝]胸枕",
+          "value": "[Gäst till höger] Mot bröstet"
+        },
+        {
+          "key": "[左寝]抱きつき",
+          "value": "[Vänster] Kram"
+        },
+        {
+          "key": "[左寝]猫丸まり",
+          "value": "[Vänster] Hopkrupen katt"
+        },
+        {
+          "key": "[左寝]胸枕",
+          "value": "[Vänster] Mot bröstet"
+        },
+        {
+          "key": "[左隣寝]仰向け",
+          "value": "[Gäst till vänster] På rygg"
+        },
+        {
+          "key": "[左隣寝]抱きつき",
+          "value": "[Gäst till vänster] Kram"
+        },
+        {
+          "key": "[左隣寝]猫丸まり",
+          "value": "[Gäst till vänster] Hopkrupen katt"
+        },
+        {
+          "key": "[左隣寝]王様寝",
+          "value": "[Gäst till vänster] Kunglig vila"
+        },
+        {
+          "key": "[左隣寝]胸枕",
+          "value": "[Gäst till vänster] Mot bröstet"
+        },
+        {
+          "key": "[真ん中]仰向け",
+          "value": "[Mitten] På rygg"
+        },
+        {
+          "key": "[真ん中]王様寝",
+          "value": "[Mitten] Kunglig vila"
+        },
+        {
+          "key": "[真ん中]胸枕",
+          "value": "[Mitten] Mot bröstet"
+        },
+        {
+          "key": "このユーザーの添い寝ツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
+          "value": "Ingen Sleep Together-licens hittades för den här systemanvändaren. Importera installationspaketet från din officiella köpfil till Unity-projektet. Installera licensen en gång per systemanvändare och dator."
+        },
+        {
+          "key": "右で寝る時用",
+          "value": "Höger"
+        },
+        {
+          "key": "右隣の人の姿勢",
+          "value": "Gäst till höger"
+        },
+        {
+          "key": "固定系メニューアイテム（添い寝専用）",
+          "value": "Lås för Sleep Together"
+        },
+        {
+          "key": "姿勢設定",
+          "value": "Posinställningar"
+        },
+        {
+          "key": "左で寝る時用",
+          "value": "Vänster"
+        },
+        {
+          "key": "左隣の人の姿勢",
+          "value": "Gäst till vänster"
+        },
+        {
+          "key": "添い寝",
+          "value": "Sleep Together"
+        },
+        {
+          "key": "添い寝ON/OFF",
+          "value": "Sleep Together på/av"
+        },
+        {
+          "key": "添い寝ツール",
+          "value": "Sleep Together"
+        },
+        {
+          "key": "添い寝ツール(BOOTH)",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝ツール(Booth)",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝ツールのライセンスはインストールされていません。",
+          "value": "Sleep Together saknar licens på datorn."
+        },
+        {
+          "key": "添い寝ツールのライセンスを削除しました。",
+          "value": "Licensen för Sleep Together har tagits bort."
+        },
+        {
+          "key": "添い寝ツールのライセンスを削除しますか？",
+          "value": "Ta bort licensen för Sleep Together?"
+        },
+        {
+          "key": "添い寝ツールライセンスインストール",
+          "value": "Installera Sleep Together-licens"
+        },
+        {
+          "key": "添い寝ツールライセンス削除",
+          "value": "Ta bort Sleep Together-licens"
+        },
+        {
+          "key": "添い寝ツールライセンス状態確認",
+          "value": "Sleep Together-licensstatus"
+        },
+        {
+          "key": "添い寝ツール設定",
+          "value": "Sleep Together-inställningar"
+        },
+        {
+          "key": "添い寝ツール追加",
+          "value": "Lägg till Sleep Together"
+        },
+        {
+          "key": "添い寝ツール（BOOTH）",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝用姿勢",
+          "value": "Sleep Together-poser"
+        },
+        {
+          "key": "真ん中で寝る時用",
+          "value": "Mitten"
+        },
+        {
+          "key": "自分の寝る高さ",
+          "value": "Min ligghöjd"
+        },
+        {
+          "key": "隣の寝る高さ",
+          "value": "Gästens ligghöjd"
+        }
+      ]
+    },
+    {
+      "code": "ta",
+      "entries": [
+        {
+          "key": "[右寝]抱きつき",
+          "value": "[வலது] அணைப்பு"
+        },
+        {
+          "key": "[右寝]猫丸まり",
+          "value": "[வலது] சுருண்ட பூனை"
+        },
+        {
+          "key": "[右寝]胸枕",
+          "value": "[வலது] மார்பில் தலை"
+        },
+        {
+          "key": "[右隣寝]仰向け",
+          "value": "[வலப்புறத் துணை] மல்லாந்து"
+        },
+        {
+          "key": "[右隣寝]抱きつき",
+          "value": "[வலப்புறத் துணை] அணைப்பு"
+        },
+        {
+          "key": "[右隣寝]猫丸まり",
+          "value": "[வலப்புறத் துணை] சுருண்ட பூனை"
+        },
+        {
+          "key": "[右隣寝]王様寝",
+          "value": "[வலப்புறத் துணை] அரச ஓய்வு"
+        },
+        {
+          "key": "[右隣寝]胸枕",
+          "value": "[வலப்புறத் துணை] மார்பில் தலை"
+        },
+        {
+          "key": "[左寝]抱きつき",
+          "value": "[இடது] அணைப்பு"
+        },
+        {
+          "key": "[左寝]猫丸まり",
+          "value": "[இடது] சுருண்ட பூனை"
+        },
+        {
+          "key": "[左寝]胸枕",
+          "value": "[இடது] மார்பில் தலை"
+        },
+        {
+          "key": "[左隣寝]仰向け",
+          "value": "[இடப்புறத் துணை] மல்லாந்து"
+        },
+        {
+          "key": "[左隣寝]抱きつき",
+          "value": "[இடப்புறத் துணை] அணைப்பு"
+        },
+        {
+          "key": "[左隣寝]猫丸まり",
+          "value": "[இடப்புறத் துணை] சுருண்ட பூனை"
+        },
+        {
+          "key": "[左隣寝]王様寝",
+          "value": "[இடப்புறத் துணை] அரச ஓய்வு"
+        },
+        {
+          "key": "[左隣寝]胸枕",
+          "value": "[இடப்புறத் துணை] மார்பில் தலை"
+        },
+        {
+          "key": "[真ん中]仰向け",
+          "value": "[நடுவில்] மல்லாந்து"
+        },
+        {
+          "key": "[真ん中]王様寝",
+          "value": "[நடுவில்] அரச ஓய்வு"
+        },
+        {
+          "key": "[真ん中]胸枕",
+          "value": "[நடுவில்] மார்பில் தலை"
+        },
+        {
+          "key": "このユーザーの添い寝ツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
+          "value": "இந்த OS பயனருக்கான Sleep Together உரிமம் இல்லை. அதிகாரப்பூர்வமாக வாங்கிய பதிவிறக்கத்தில் உள்ள நிறுவியை இந்த Unity திட்டத்தில் இறக்குமதி செய்யவும். ஒவ்வொரு கணினியிலும் ஒவ்வொரு OS பயனருக்கும் ஒருமுறை உரிமம் நிறுவவும்."
+        },
+        {
+          "key": "右で寝る時用",
+          "value": "வலது"
+        },
+        {
+          "key": "右隣の人の姿勢",
+          "value": "வலப்புறத் துணை"
+        },
+        {
+          "key": "固定系メニューアイテム（添い寝専用）",
+          "value": "சேர்ந்து தூங்கும் பூட்டுகள்"
+        },
+        {
+          "key": "姿勢設定",
+          "value": "போஸ் அமைப்புகள்"
+        },
+        {
+          "key": "左で寝る時用",
+          "value": "இடது"
+        },
+        {
+          "key": "左隣の人の姿勢",
+          "value": "இடப்புறத் துணை"
+        },
+        {
+          "key": "添い寝",
+          "value": "Sleep Together"
+        },
+        {
+          "key": "添い寝ON/OFF",
+          "value": "சேர்ந்து தூங்குதல் இயக்கு/நிறுத்து"
+        },
+        {
+          "key": "添い寝ツール",
+          "value": "Sleep Together"
+        },
+        {
+          "key": "添い寝ツール(BOOTH)",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝ツール(Booth)",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝ツールのライセンスはインストールされていません。",
+          "value": "இந்தக் கணினியில் Sleep Together உரிமம் இல்லை."
+        },
+        {
+          "key": "添い寝ツールのライセンスを削除しました。",
+          "value": "Sleep Together உரிமம் அகற்றப்பட்டது."
+        },
+        {
+          "key": "添い寝ツールのライセンスを削除しますか？",
+          "value": "Sleep Together உரிமத்தை அகற்றவா?"
+        },
+        {
+          "key": "添い寝ツールライセンスインストール",
+          "value": "Sleep Together உரிமத்தை நிறுவு"
+        },
+        {
+          "key": "添い寝ツールライセンス削除",
+          "value": "Sleep Together உரிமத்தை அகற்று"
+        },
+        {
+          "key": "添い寝ツールライセンス状態確認",
+          "value": "Sleep Together உரிம நிலை"
+        },
+        {
+          "key": "添い寝ツール設定",
+          "value": "Sleep Together அமைப்புகள்"
+        },
+        {
+          "key": "添い寝ツール追加",
+          "value": "Sleep Together சேர்"
+        },
+        {
+          "key": "添い寝ツール（BOOTH）",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝用姿勢",
+          "value": "சேர்ந்து தூங்கும் நிலைகள்"
+        },
+        {
+          "key": "真ん中で寝る時用",
+          "value": "நடுவில்"
+        },
+        {
+          "key": "自分の寝る高さ",
+          "value": "நான் படுக்கும் உயரம்"
+        },
+        {
+          "key": "隣の寝る高さ",
+          "value": "துணை படுக்கும் உயரம்"
+        }
+      ]
+    },
+    {
+      "code": "te",
+      "entries": [
+        {
+          "key": "[右寝]抱きつき",
+          "value": "[కుడి] కౌగిలింత"
+        },
+        {
+          "key": "[右寝]猫丸まり",
+          "value": "[కుడి] ముడుచుకున్న పిల్లి"
+        },
+        {
+          "key": "[右寝]胸枕",
+          "value": "[కుడి] ఛాతీపై తల"
+        },
+        {
+          "key": "[右隣寝]仰向け",
+          "value": "[కుడి వైపు మిత్రుడు] వెల్లకిలా"
+        },
+        {
+          "key": "[右隣寝]抱きつき",
+          "value": "[కుడి వైపు మిత్రుడు] కౌగిలింత"
+        },
+        {
+          "key": "[右隣寝]猫丸まり",
+          "value": "[కుడి వైపు మిత్రుడు] ముడుచుకున్న పిల్లి"
+        },
+        {
+          "key": "[右隣寝]王様寝",
+          "value": "[కుడి వైపు మిత్రుడు] రాజ నిద్ర"
+        },
+        {
+          "key": "[右隣寝]胸枕",
+          "value": "[కుడి వైపు మిత్రుడు] ఛాతీపై తల"
+        },
+        {
+          "key": "[左寝]抱きつき",
+          "value": "[ఎడమ] కౌగిలింత"
+        },
+        {
+          "key": "[左寝]猫丸まり",
+          "value": "[ఎడమ] ముడుచుకున్న పిల్లి"
+        },
+        {
+          "key": "[左寝]胸枕",
+          "value": "[ఎడమ] ఛాతీపై తల"
+        },
+        {
+          "key": "[左隣寝]仰向け",
+          "value": "[ఎడమ వైపు మిత్రుడు] వెల్లకిలా"
+        },
+        {
+          "key": "[左隣寝]抱きつき",
+          "value": "[ఎడమ వైపు మిత్రుడు] కౌగిలింత"
+        },
+        {
+          "key": "[左隣寝]猫丸まり",
+          "value": "[ఎడమ వైపు మిత్రుడు] ముడుచుకున్న పిల్లి"
+        },
+        {
+          "key": "[左隣寝]王様寝",
+          "value": "[ఎడమ వైపు మిత్రుడు] రాజ నిద్ర"
+        },
+        {
+          "key": "[左隣寝]胸枕",
+          "value": "[ఎడమ వైపు మిత్రుడు] ఛాతీపై తల"
+        },
+        {
+          "key": "[真ん中]仰向け",
+          "value": "[మధ్య] వెల్లకిలా"
+        },
+        {
+          "key": "[真ん中]王様寝",
+          "value": "[మధ్య] రాజ నిద్ర"
+        },
+        {
+          "key": "[真ん中]胸枕",
+          "value": "[మధ్య] ఛాతీపై తల"
+        },
+        {
+          "key": "このユーザーの添い寝ツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
+          "value": "ఈ OS వినియోగదారుకు Sleep Together లైసెన్స్ లేదు. అధికారికంగా కొనుగోలు చేసిన డౌన్‌లోడ్‌లోని ఇన్‌స్టాలర్‌ను ఈ Unity ప్రాజెక్ట్‌లో దిగుమతి చేయండి. ప్రతి కంప్యూటర్‌లో ప్రతి OS వినియోగదారుకు ఒకసారి లైసెన్స్ ఇన్‌స్టాల్ చేయండి."
+        },
+        {
+          "key": "右で寝る時用",
+          "value": "కుడి"
+        },
+        {
+          "key": "右隣の人の姿勢",
+          "value": "కుడి వైపు మిత్రుడు"
+        },
+        {
+          "key": "固定系メニューアイテム（添い寝専用）",
+          "value": "కలిసి నిద్రించే లాక్‌లు"
+        },
+        {
+          "key": "姿勢設定",
+          "value": "భంగిమ సెట్టింగ్‌లు"
+        },
+        {
+          "key": "左で寝る時用",
+          "value": "ఎడమ"
+        },
+        {
+          "key": "左隣の人の姿勢",
+          "value": "ఎడమ వైపు మిత్రుడు"
+        },
+        {
+          "key": "添い寝",
+          "value": "Sleep Together"
+        },
+        {
+          "key": "添い寝ON/OFF",
+          "value": "కలిసి నిద్రించడం ఆన్/ఆఫ్"
+        },
+        {
+          "key": "添い寝ツール",
+          "value": "Sleep Together"
+        },
+        {
+          "key": "添い寝ツール(BOOTH)",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝ツール(Booth)",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝ツールのライセンスはインストールされていません。",
+          "value": "ఈ కంప్యూటర్‌లో Sleep Together లైసెన్స్ లేదు."
+        },
+        {
+          "key": "添い寝ツールのライセンスを削除しました。",
+          "value": "Sleep Together లైసెన్స్ తొలగించబడింది."
+        },
+        {
+          "key": "添い寝ツールのライセンスを削除しますか？",
+          "value": "Sleep Together లైసెన్స్ తొలగించాలా?"
+        },
+        {
+          "key": "添い寝ツールライセンスインストール",
+          "value": "Sleep Together లైసెన్స్ ఇన్‌స్టాల్ చేయి"
+        },
+        {
+          "key": "添い寝ツールライセンス削除",
+          "value": "Sleep Together లైసెన్స్ తొలగించు"
+        },
+        {
+          "key": "添い寝ツールライセンス状態確認",
+          "value": "Sleep Together లైసెన్స్ స్థితి"
+        },
+        {
+          "key": "添い寝ツール設定",
+          "value": "Sleep Together సెట్టింగ్‌లు"
+        },
+        {
+          "key": "添い寝ツール追加",
+          "value": "Sleep Together జోడించు"
+        },
+        {
+          "key": "添い寝ツール（BOOTH）",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝用姿勢",
+          "value": "కలిసి నిద్రించే భంగిమలు"
+        },
+        {
+          "key": "真ん中で寝る時用",
+          "value": "మధ్య"
+        },
+        {
+          "key": "自分の寝る高さ",
+          "value": "నేను పడుకునే ఎత్తు"
+        },
+        {
+          "key": "隣の寝る高さ",
+          "value": "మిత్రుడు పడుకునే ఎత్తు"
+        }
+      ]
+    },
+    {
+      "code": "th",
+      "entries": [
+        {
+          "key": "[右寝]抱きつき",
+          "value": "[ขวา] กอด"
+        },
+        {
+          "key": "[右寝]猫丸まり",
+          "value": "[ขวา] แมวขดตัว"
+        },
+        {
+          "key": "[右寝]胸枕",
+          "value": "[ขวา] หนุนอก"
+        },
+        {
+          "key": "[右隣寝]仰向け",
+          "value": "[เพื่อนด้านขวา] นอนหงาย"
+        },
+        {
+          "key": "[右隣寝]抱きつき",
+          "value": "[เพื่อนด้านขวา] กอด"
+        },
+        {
+          "key": "[右隣寝]猫丸まり",
+          "value": "[เพื่อนด้านขวา] แมวขดตัว"
+        },
+        {
+          "key": "[右隣寝]王様寝",
+          "value": "[เพื่อนด้านขวา] นอนอย่างราชา"
+        },
+        {
+          "key": "[右隣寝]胸枕",
+          "value": "[เพื่อนด้านขวา] หนุนอก"
+        },
+        {
+          "key": "[左寝]抱きつき",
+          "value": "[ซ้าย] กอด"
+        },
+        {
+          "key": "[左寝]猫丸まり",
+          "value": "[ซ้าย] แมวขดตัว"
+        },
+        {
+          "key": "[左寝]胸枕",
+          "value": "[ซ้าย] หนุนอก"
+        },
+        {
+          "key": "[左隣寝]仰向け",
+          "value": "[เพื่อนด้านซ้าย] นอนหงาย"
+        },
+        {
+          "key": "[左隣寝]抱きつき",
+          "value": "[เพื่อนด้านซ้าย] กอด"
+        },
+        {
+          "key": "[左隣寝]猫丸まり",
+          "value": "[เพื่อนด้านซ้าย] แมวขดตัว"
+        },
+        {
+          "key": "[左隣寝]王様寝",
+          "value": "[เพื่อนด้านซ้าย] นอนอย่างราชา"
+        },
+        {
+          "key": "[左隣寝]胸枕",
+          "value": "[เพื่อนด้านซ้าย] หนุนอก"
+        },
+        {
+          "key": "[真ん中]仰向け",
+          "value": "[ตรงกลาง] นอนหงาย"
+        },
+        {
+          "key": "[真ん中]王様寝",
+          "value": "[ตรงกลาง] นอนอย่างราชา"
+        },
+        {
+          "key": "[真ん中]胸枕",
+          "value": "[ตรงกลาง] หนุนอก"
+        },
+        {
+          "key": "このユーザーの添い寝ツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
+          "value": "ไม่พบสิทธิ์ใช้งาน Sleep Together สำหรับผู้ใช้ระบบปฏิบัติการนี้ ให้นำเข้าโปรแกรมติดตั้งจากไฟล์ที่ซื้ออย่างเป็นทางการสู่โปรเจกต์ Unity นี้ ติดตั้งสิทธิ์ใช้งานหนึ่งครั้งต่อผู้ใช้ระบบปฏิบัติการต่อคอมพิวเตอร์"
+        },
+        {
+          "key": "右で寝る時用",
+          "value": "ขวา"
+        },
+        {
+          "key": "右隣の人の姿勢",
+          "value": "เพื่อนด้านขวา"
+        },
+        {
+          "key": "固定系メニューアイテム（添い寝専用）",
+          "value": "ล็อกท่านอนข้างกัน"
+        },
+        {
+          "key": "姿勢設定",
+          "value": "ตั้งค่าท่าทาง"
+        },
+        {
+          "key": "左で寝る時用",
+          "value": "ซ้าย"
+        },
+        {
+          "key": "左隣の人の姿勢",
+          "value": "เพื่อนด้านซ้าย"
+        },
+        {
+          "key": "添い寝",
+          "value": "Sleep Together"
+        },
+        {
+          "key": "添い寝ON/OFF",
+          "value": "เปิด/ปิดการนอนข้างกัน"
+        },
+        {
+          "key": "添い寝ツール",
+          "value": "Sleep Together"
+        },
+        {
+          "key": "添い寝ツール(BOOTH)",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝ツール(Booth)",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝ツールのライセンスはインストールされていません。",
+          "value": "คอมพิวเตอร์นี้ไม่มีสิทธิ์ใช้งาน Sleep Together"
+        },
+        {
+          "key": "添い寝ツールのライセンスを削除しました。",
+          "value": "ลบสิทธิ์ใช้งาน Sleep Together แล้ว"
+        },
+        {
+          "key": "添い寝ツールのライセンスを削除しますか？",
+          "value": "ลบสิทธิ์ใช้งาน Sleep Together หรือไม่?"
+        },
+        {
+          "key": "添い寝ツールライセンスインストール",
+          "value": "ติดตั้งสิทธิ์ใช้งาน Sleep Together"
+        },
+        {
+          "key": "添い寝ツールライセンス削除",
+          "value": "ลบสิทธิ์ใช้งาน Sleep Together"
+        },
+        {
+          "key": "添い寝ツールライセンス状態確認",
+          "value": "สถานะสิทธิ์ใช้งาน Sleep Together"
+        },
+        {
+          "key": "添い寝ツール設定",
+          "value": "การตั้งค่า Sleep Together"
+        },
+        {
+          "key": "添い寝ツール追加",
+          "value": "เพิ่ม Sleep Together"
+        },
+        {
+          "key": "添い寝ツール（BOOTH）",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝用姿勢",
+          "value": "ท่านอนข้างกัน"
+        },
+        {
+          "key": "真ん中で寝る時用",
+          "value": "ตรงกลาง"
+        },
+        {
+          "key": "自分の寝る高さ",
+          "value": "ระดับที่นอนของฉัน"
+        },
+        {
+          "key": "隣の寝る高さ",
+          "value": "ระดับที่นอนของเพื่อน"
+        }
+      ]
+    },
+    {
+      "code": "tr",
+      "entries": [
+        {
+          "key": "[右寝]抱きつき",
+          "value": "[Sağ] Sarılma"
+        },
+        {
+          "key": "[右寝]猫丸まり",
+          "value": "[Sağ] Kıvrılmış Kedi"
+        },
+        {
+          "key": "[右寝]胸枕",
+          "value": "[Sağ] Göğüs Yastığı"
+        },
+        {
+          "key": "[右隣寝]仰向け",
+          "value": "[Sağdaki Misafir] Sırtüstü"
+        },
+        {
+          "key": "[右隣寝]抱きつき",
+          "value": "[Sağdaki Misafir] Sarılma"
+        },
+        {
+          "key": "[右隣寝]猫丸まり",
+          "value": "[Sağdaki Misafir] Kıvrılmış Kedi"
+        },
+        {
+          "key": "[右隣寝]王様寝",
+          "value": "[Sağdaki Misafir] Kral Uykusu"
+        },
+        {
+          "key": "[右隣寝]胸枕",
+          "value": "[Sağdaki Misafir] Göğüs Yastığı"
+        },
+        {
+          "key": "[左寝]抱きつき",
+          "value": "[Sol] Sarılma"
+        },
+        {
+          "key": "[左寝]猫丸まり",
+          "value": "[Sol] Kıvrılmış Kedi"
+        },
+        {
+          "key": "[左寝]胸枕",
+          "value": "[Sol] Göğüs Yastığı"
+        },
+        {
+          "key": "[左隣寝]仰向け",
+          "value": "[Soldaki Misafir] Sırtüstü"
+        },
+        {
+          "key": "[左隣寝]抱きつき",
+          "value": "[Soldaki Misafir] Sarılma"
+        },
+        {
+          "key": "[左隣寝]猫丸まり",
+          "value": "[Soldaki Misafir] Kıvrılmış Kedi"
+        },
+        {
+          "key": "[左隣寝]王様寝",
+          "value": "[Soldaki Misafir] Kral Uykusu"
+        },
+        {
+          "key": "[左隣寝]胸枕",
+          "value": "[Soldaki Misafir] Göğüs Yastığı"
+        },
+        {
+          "key": "[真ん中]仰向け",
+          "value": "[Orta] Sırtüstü"
+        },
+        {
+          "key": "[真ん中]王様寝",
+          "value": "[Orta] Kral Uykusu"
+        },
+        {
+          "key": "[真ん中]胸枕",
+          "value": "[Orta] Göğüs Yastığı"
+        },
+        {
+          "key": "このユーザーの添い寝ツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
+          "value": "Bu işletim sistemi kullanıcısı için Sleep Together lisansı bulunamadı. Resmî satın alma indirmenizdeki yükleyiciyi bu Unity projesine aktarın. Her bilgisayarda her işletim sistemi kullanıcısı için lisansı bir kez kurun."
+        },
+        {
+          "key": "右で寝る時用",
+          "value": "Sağ"
+        },
+        {
+          "key": "右隣の人の姿勢",
+          "value": "Sağdaki Misafir"
+        },
+        {
+          "key": "固定系メニューアイテム（添い寝専用）",
+          "value": "Sleep Together Kilitleri"
+        },
+        {
+          "key": "姿勢設定",
+          "value": "Poz Ayarları"
+        },
+        {
+          "key": "左で寝る時用",
+          "value": "Sol"
+        },
+        {
+          "key": "左隣の人の姿勢",
+          "value": "Soldaki Misafir"
+        },
+        {
+          "key": "添い寝",
+          "value": "Sleep Together"
+        },
+        {
+          "key": "添い寝ON/OFF",
+          "value": "Sleep Together Aç/Kapat"
+        },
+        {
+          "key": "添い寝ツール",
+          "value": "Sleep Together"
+        },
+        {
+          "key": "添い寝ツール(BOOTH)",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝ツール(Booth)",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝ツールのライセンスはインストールされていません。",
+          "value": "Bu bilgisayarda Sleep Together lisansı yok."
+        },
+        {
+          "key": "添い寝ツールのライセンスを削除しました。",
+          "value": "Sleep Together lisansı kaldırıldı."
+        },
+        {
+          "key": "添い寝ツールのライセンスを削除しますか？",
+          "value": "Sleep Together lisansı kaldırılsın mı?"
+        },
+        {
+          "key": "添い寝ツールライセンスインストール",
+          "value": "Sleep Together lisansını kur"
+        },
+        {
+          "key": "添い寝ツールライセンス削除",
+          "value": "Sleep Together lisansını kaldır"
+        },
+        {
+          "key": "添い寝ツールライセンス状態確認",
+          "value": "Sleep Together lisans durumu"
+        },
+        {
+          "key": "添い寝ツール設定",
+          "value": "Sleep Together Ayarları"
+        },
+        {
+          "key": "添い寝ツール追加",
+          "value": "Sleep Together ekle"
+        },
+        {
+          "key": "添い寝ツール（BOOTH）",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝用姿勢",
+          "value": "Sleep Together Pozları"
+        },
+        {
+          "key": "真ん中で寝る時用",
+          "value": "Orta"
+        },
+        {
+          "key": "自分の寝る高さ",
+          "value": "Yatma Yüksekliğim"
+        },
+        {
+          "key": "隣の寝る高さ",
+          "value": "Misafirin Yatma Yüksekliği"
+        }
+      ]
+    },
+    {
+      "code": "uk",
+      "entries": [
+        {
+          "key": "[右寝]抱きつき",
+          "value": "[Праворуч] Обійми"
+        },
+        {
+          "key": "[右寝]猫丸まり",
+          "value": "[Праворуч] Кіт клубочком"
+        },
+        {
+          "key": "[右寝]胸枕",
+          "value": "[Праворуч] На грудях"
+        },
+        {
+          "key": "[右隣寝]仰向け",
+          "value": "[Гість праворуч] На спині"
+        },
+        {
+          "key": "[右隣寝]抱きつき",
+          "value": "[Гість праворуч] Обійми"
+        },
+        {
+          "key": "[右隣寝]猫丸まり",
+          "value": "[Гість праворуч] Кіт клубочком"
+        },
+        {
+          "key": "[右隣寝]王様寝",
+          "value": "[Гість праворуч] По-королівськи"
+        },
+        {
+          "key": "[右隣寝]胸枕",
+          "value": "[Гість праворуч] На грудях"
+        },
+        {
+          "key": "[左寝]抱きつき",
+          "value": "[Ліворуч] Обійми"
+        },
+        {
+          "key": "[左寝]猫丸まり",
+          "value": "[Ліворуч] Кіт клубочком"
+        },
+        {
+          "key": "[左寝]胸枕",
+          "value": "[Ліворуч] На грудях"
+        },
+        {
+          "key": "[左隣寝]仰向け",
+          "value": "[Гість ліворуч] На спині"
+        },
+        {
+          "key": "[左隣寝]抱きつき",
+          "value": "[Гість ліворуч] Обійми"
+        },
+        {
+          "key": "[左隣寝]猫丸まり",
+          "value": "[Гість ліворуч] Кіт клубочком"
+        },
+        {
+          "key": "[左隣寝]王様寝",
+          "value": "[Гість ліворуч] По-королівськи"
+        },
+        {
+          "key": "[左隣寝]胸枕",
+          "value": "[Гість ліворуч] На грудях"
+        },
+        {
+          "key": "[真ん中]仰向け",
+          "value": "[Центр] На спині"
+        },
+        {
+          "key": "[真ん中]王様寝",
+          "value": "[Центр] По-королівськи"
+        },
+        {
+          "key": "[真ん中]胸枕",
+          "value": "[Центр] На грудях"
+        },
+        {
+          "key": "このユーザーの添い寝ツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
+          "value": "Для цього користувача ОС не знайдено ліцензію Sleep Together. Імпортуйте до проєкту Unity інсталятор з офіційної покупки. Ліцензія встановлюється один раз для кожного користувача ОС на кожному комп'ютері."
+        },
+        {
+          "key": "右で寝る時用",
+          "value": "Праворуч"
+        },
+        {
+          "key": "右隣の人の姿勢",
+          "value": "Гість праворуч"
+        },
+        {
+          "key": "固定系メニューアイテム（添い寝専用）",
+          "value": "Фіксація в Sleep Together"
+        },
+        {
+          "key": "姿勢設定",
+          "value": "Налаштування поз"
+        },
+        {
+          "key": "左で寝る時用",
+          "value": "Ліворуч"
+        },
+        {
+          "key": "左隣の人の姿勢",
+          "value": "Гість ліворуч"
+        },
+        {
+          "key": "添い寝",
+          "value": "Sleep Together"
+        },
+        {
+          "key": "添い寝ON/OFF",
+          "value": "Увімк./вимк. Sleep Together"
+        },
+        {
+          "key": "添い寝ツール",
+          "value": "Sleep Together"
+        },
+        {
+          "key": "添い寝ツール(BOOTH)",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝ツール(Booth)",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝ツールのライセンスはインストールされていません。",
+          "value": "На цьому комп'ютері немає ліцензії Sleep Together."
+        },
+        {
+          "key": "添い寝ツールのライセンスを削除しました。",
+          "value": "Ліцензію Sleep Together видалено."
+        },
+        {
+          "key": "添い寝ツールのライセンスを削除しますか？",
+          "value": "Видалити ліцензію Sleep Together?"
+        },
+        {
+          "key": "添い寝ツールライセンスインストール",
+          "value": "Установити ліцензію Sleep Together"
+        },
+        {
+          "key": "添い寝ツールライセンス削除",
+          "value": "Видалити ліцензію Sleep Together"
+        },
+        {
+          "key": "添い寝ツールライセンス状態確認",
+          "value": "Статус ліцензії Sleep Together"
+        },
+        {
+          "key": "添い寝ツール設定",
+          "value": "Налаштування Sleep Together"
+        },
+        {
+          "key": "添い寝ツール追加",
+          "value": "Додати Sleep Together"
+        },
+        {
+          "key": "添い寝ツール（BOOTH）",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝用姿勢",
+          "value": "Пози Sleep Together"
+        },
+        {
+          "key": "真ん中で寝る時用",
+          "value": "Центр"
+        },
+        {
+          "key": "自分の寝る高さ",
+          "value": "Моя висота лежачи"
+        },
+        {
+          "key": "隣の寝る高さ",
+          "value": "Висота гостя лежачи"
+        }
+      ]
+    },
+    {
+      "code": "vi",
+      "entries": [
+        {
+          "key": "[右寝]抱きつき",
+          "value": "[Phải] Ôm"
+        },
+        {
+          "key": "[右寝]猫丸まり",
+          "value": "[Phải] Mèo cuộn tròn"
+        },
+        {
+          "key": "[右寝]胸枕",
+          "value": "[Phải] Tựa ngực"
+        },
+        {
+          "key": "[右隣寝]仰向け",
+          "value": "[Bạn bên phải] Nằm ngửa"
+        },
+        {
+          "key": "[右隣寝]抱きつき",
+          "value": "[Bạn bên phải] Ôm"
+        },
+        {
+          "key": "[右隣寝]猫丸まり",
+          "value": "[Bạn bên phải] Mèo cuộn tròn"
+        },
+        {
+          "key": "[右隣寝]王様寝",
+          "value": "[Bạn bên phải] Ngủ như vua"
+        },
+        {
+          "key": "[右隣寝]胸枕",
+          "value": "[Bạn bên phải] Tựa ngực"
+        },
+        {
+          "key": "[左寝]抱きつき",
+          "value": "[Trái] Ôm"
+        },
+        {
+          "key": "[左寝]猫丸まり",
+          "value": "[Trái] Mèo cuộn tròn"
+        },
+        {
+          "key": "[左寝]胸枕",
+          "value": "[Trái] Tựa ngực"
+        },
+        {
+          "key": "[左隣寝]仰向け",
+          "value": "[Bạn bên trái] Nằm ngửa"
+        },
+        {
+          "key": "[左隣寝]抱きつき",
+          "value": "[Bạn bên trái] Ôm"
+        },
+        {
+          "key": "[左隣寝]猫丸まり",
+          "value": "[Bạn bên trái] Mèo cuộn tròn"
+        },
+        {
+          "key": "[左隣寝]王様寝",
+          "value": "[Bạn bên trái] Ngủ như vua"
+        },
+        {
+          "key": "[左隣寝]胸枕",
+          "value": "[Bạn bên trái] Tựa ngực"
+        },
+        {
+          "key": "[真ん中]仰向け",
+          "value": "[Giữa] Nằm ngửa"
+        },
+        {
+          "key": "[真ん中]王様寝",
+          "value": "[Giữa] Ngủ như vua"
+        },
+        {
+          "key": "[真ん中]胸枕",
+          "value": "[Giữa] Tựa ngực"
+        },
+        {
+          "key": "このユーザーの添い寝ツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
+          "value": "Không tìm thấy giấy phép Sleep Together cho người dùng hệ điều hành này. Nhập trình cài đặt từ bản tải mua chính thức vào dự án Unity này. Cài giấy phép một lần cho mỗi người dùng hệ điều hành trên mỗi máy tính."
+        },
+        {
+          "key": "右で寝る時用",
+          "value": "Phải"
+        },
+        {
+          "key": "右隣の人の姿勢",
+          "value": "Bạn bên phải"
+        },
+        {
+          "key": "固定系メニューアイテム（添い寝専用）",
+          "value": "Khóa khi ngủ cạnh nhau"
+        },
+        {
+          "key": "姿勢設定",
+          "value": "Cài đặt tư thế"
+        },
+        {
+          "key": "左で寝る時用",
+          "value": "Trái"
+        },
+        {
+          "key": "左隣の人の姿勢",
+          "value": "Bạn bên trái"
+        },
+        {
+          "key": "添い寝",
+          "value": "Sleep Together"
+        },
+        {
+          "key": "添い寝ON/OFF",
+          "value": "Bật/tắt ngủ cạnh nhau"
+        },
+        {
+          "key": "添い寝ツール",
+          "value": "Sleep Together"
+        },
+        {
+          "key": "添い寝ツール(BOOTH)",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝ツール(Booth)",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝ツールのライセンスはインストールされていません。",
+          "value": "Máy tính này chưa có giấy phép Sleep Together."
+        },
+        {
+          "key": "添い寝ツールのライセンスを削除しました。",
+          "value": "Đã gỡ giấy phép Sleep Together."
+        },
+        {
+          "key": "添い寝ツールのライセンスを削除しますか？",
+          "value": "Gỡ giấy phép Sleep Together?"
+        },
+        {
+          "key": "添い寝ツールライセンスインストール",
+          "value": "Cài giấy phép Sleep Together"
+        },
+        {
+          "key": "添い寝ツールライセンス削除",
+          "value": "Gỡ giấy phép Sleep Together"
+        },
+        {
+          "key": "添い寝ツールライセンス状態確認",
+          "value": "Trạng thái giấy phép Sleep Together"
+        },
+        {
+          "key": "添い寝ツール設定",
+          "value": "Thiết lập Sleep Together"
+        },
+        {
+          "key": "添い寝ツール追加",
+          "value": "Thêm Sleep Together"
+        },
+        {
+          "key": "添い寝ツール（BOOTH）",
+          "value": "Sleep Together (BOOTH)"
+        },
+        {
+          "key": "添い寝用姿勢",
+          "value": "Tư thế ngủ cạnh nhau"
+        },
+        {
+          "key": "真ん中で寝る時用",
+          "value": "Giữa"
+        },
+        {
+          "key": "自分の寝る高さ",
+          "value": "Độ cao khi tôi nằm"
+        },
+        {
+          "key": "隣の寝る高さ",
+          "value": "Độ cao khi bạn nằm"
+        }
+      ]
+    },
+    {
+      "code": "zh-Hans",
+      "entries": [
+        {
+          "key": "[右寝]抱きつき",
+          "value": "[右侧]拥抱"
+        },
+        {
+          "key": "[右寝]猫丸まり",
+          "value": "[右侧]猫咪蜷睡"
+        },
+        {
+          "key": "[右寝]胸枕",
+          "value": "[右侧]枕在胸前"
+        },
+        {
+          "key": "[右隣寝]仰向け",
+          "value": "[右侧同伴]仰卧"
+        },
+        {
+          "key": "[右隣寝]抱きつき",
+          "value": "[右侧同伴]拥抱"
+        },
+        {
+          "key": "[右隣寝]猫丸まり",
+          "value": "[右侧同伴]猫咪蜷睡"
+        },
+        {
+          "key": "[右隣寝]王様寝",
+          "value": "[右侧同伴]国王睡姿"
+        },
+        {
+          "key": "[右隣寝]胸枕",
+          "value": "[右侧同伴]枕在胸前"
+        },
+        {
+          "key": "[左寝]抱きつき",
+          "value": "[左侧]拥抱"
+        },
+        {
+          "key": "[左寝]猫丸まり",
+          "value": "[左侧]猫咪蜷睡"
+        },
+        {
+          "key": "[左寝]胸枕",
+          "value": "[左侧]枕在胸前"
+        },
+        {
+          "key": "[左隣寝]仰向け",
+          "value": "[左侧同伴]仰卧"
+        },
+        {
+          "key": "[左隣寝]抱きつき",
+          "value": "[左侧同伴]拥抱"
+        },
+        {
+          "key": "[左隣寝]猫丸まり",
+          "value": "[左侧同伴]猫咪蜷睡"
+        },
+        {
+          "key": "[左隣寝]王様寝",
+          "value": "[左侧同伴]国王睡姿"
+        },
+        {
+          "key": "[左隣寝]胸枕",
+          "value": "[左侧同伴]枕在胸前"
+        },
+        {
+          "key": "[真ん中]仰向け",
+          "value": "[中间]仰卧"
+        },
+        {
+          "key": "[真ん中]王様寝",
+          "value": "[中间]国王睡姿"
+        },
+        {
+          "key": "[真ん中]胸枕",
+          "value": "[中间]枕在胸前"
+        },
+        {
+          "key": "このユーザーの添い寝ツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
+          "value": "未找到此操作系统用户的Sleep Together许可证。请将从官方购买页面下载的安装程序导入此Unity项目。每台电脑的每个系统用户均需安装一次许可证。"
+        },
+        {
+          "key": "右で寝る時用",
+          "value": "右侧"
+        },
+        {
+          "key": "右隣の人の姿勢",
+          "value": "右侧同伴"
+        },
+        {
+          "key": "固定系メニューアイテム（添い寝専用）",
+          "value": "陪睡锁定选项"
+        },
+        {
+          "key": "姿勢設定",
+          "value": "姿势设置"
+        },
+        {
+          "key": "左で寝る時用",
+          "value": "左侧"
+        },
+        {
+          "key": "左隣の人の姿勢",
+          "value": "左侧同伴"
+        },
+        {
+          "key": "添い寝",
+          "value": "Sleep Together"
+        },
+        {
+          "key": "添い寝ON/OFF",
+          "value": "陪睡开关"
+        },
+        {
+          "key": "添い寝ツール",
+          "value": "Sleep Together"
+        },
+        {
+          "key": "添い寝ツール(BOOTH)",
+          "value": "Sleep Together（BOOTH）"
+        },
+        {
+          "key": "添い寝ツール(Booth)",
+          "value": "Sleep Together（BOOTH）"
+        },
+        {
+          "key": "添い寝ツールのライセンスはインストールされていません。",
+          "value": "此电脑未获授权使用Sleep Together。"
+        },
+        {
+          "key": "添い寝ツールのライセンスを削除しました。",
+          "value": "已移除Sleep Together的许可证。"
+        },
+        {
+          "key": "添い寝ツールのライセンスを削除しますか？",
+          "value": "移除Sleep Together的许可证？"
+        },
+        {
+          "key": "添い寝ツールライセンスインストール",
+          "value": "安装Sleep Together许可证"
+        },
+        {
+          "key": "添い寝ツールライセンス削除",
+          "value": "移除Sleep Together许可证"
+        },
+        {
+          "key": "添い寝ツールライセンス状態確認",
+          "value": "Sleep Together许可证状态"
+        },
+        {
+          "key": "添い寝ツール設定",
+          "value": "Sleep Together设置"
+        },
+        {
+          "key": "添い寝ツール追加",
+          "value": "添加Sleep Together"
+        },
+        {
+          "key": "添い寝ツール（BOOTH）",
+          "value": "Sleep Together（BOOTH）"
+        },
+        {
+          "key": "添い寝用姿勢",
+          "value": "陪睡姿势"
+        },
+        {
+          "key": "真ん中で寝る時用",
+          "value": "中间"
+        },
+        {
+          "key": "自分の寝る高さ",
+          "value": "自己的躺卧高度"
+        },
+        {
+          "key": "隣の寝る高さ",
+          "value": "同伴的躺卧高度"
+        }
+      ]
+    },
+    {
+      "code": "zh-Hant",
+      "entries": [
+        {
+          "key": "[右寝]抱きつき",
+          "value": "[右側]擁抱"
+        },
+        {
+          "key": "[右寝]猫丸まり",
+          "value": "[右側]貓咪蜷睡"
+        },
+        {
+          "key": "[右寝]胸枕",
+          "value": "[右側]枕在胸前"
+        },
+        {
+          "key": "[右隣寝]仰向け",
+          "value": "[右側同伴]仰臥"
+        },
+        {
+          "key": "[右隣寝]抱きつき",
+          "value": "[右側同伴]擁抱"
+        },
+        {
+          "key": "[右隣寝]猫丸まり",
+          "value": "[右側同伴]貓咪蜷睡"
+        },
+        {
+          "key": "[右隣寝]王様寝",
+          "value": "[右側同伴]國王睡姿"
+        },
+        {
+          "key": "[右隣寝]胸枕",
+          "value": "[右側同伴]枕在胸前"
+        },
+        {
+          "key": "[左寝]抱きつき",
+          "value": "[左側]擁抱"
+        },
+        {
+          "key": "[左寝]猫丸まり",
+          "value": "[左側]貓咪蜷睡"
+        },
+        {
+          "key": "[左寝]胸枕",
+          "value": "[左側]枕在胸前"
+        },
+        {
+          "key": "[左隣寝]仰向け",
+          "value": "[左側同伴]仰臥"
+        },
+        {
+          "key": "[左隣寝]抱きつき",
+          "value": "[左側同伴]擁抱"
+        },
+        {
+          "key": "[左隣寝]猫丸まり",
+          "value": "[左側同伴]貓咪蜷睡"
+        },
+        {
+          "key": "[左隣寝]王様寝",
+          "value": "[左側同伴]國王睡姿"
+        },
+        {
+          "key": "[左隣寝]胸枕",
+          "value": "[左側同伴]枕在胸前"
+        },
+        {
+          "key": "[真ん中]仰向け",
+          "value": "[中間]仰臥"
+        },
+        {
+          "key": "[真ん中]王様寝",
+          "value": "[中間]國王睡姿"
+        },
+        {
+          "key": "[真ん中]胸枕",
+          "value": "[中間]枕在胸前"
+        },
+        {
+          "key": "このユーザーの添い寝ツールライセンスが見つかりません。正規の購入ページからダウンロードしたインストーラーを、このUnityプロジェクトへインポートしてください。ライセンスは、PCのユーザーごとに一度インストールします。別のPCやユーザーでは再度インストールしてください。",
+          "value": "找不到此作業系統使用者的Sleep Together授權。請將從官方購買頁面下載的安裝程式匯入此Unity專案。每台電腦的每個系統使用者均需安裝一次授權。"
+        },
+        {
+          "key": "右で寝る時用",
+          "value": "右側"
+        },
+        {
+          "key": "右隣の人の姿勢",
+          "value": "右側同伴"
+        },
+        {
+          "key": "固定系メニューアイテム（添い寝専用）",
+          "value": "陪睡鎖定選項"
+        },
+        {
+          "key": "姿勢設定",
+          "value": "姿勢設定"
+        },
+        {
+          "key": "左で寝る時用",
+          "value": "左側"
+        },
+        {
+          "key": "左隣の人の姿勢",
+          "value": "左側同伴"
+        },
+        {
+          "key": "添い寝",
+          "value": "Sleep Together"
+        },
+        {
+          "key": "添い寝ON/OFF",
+          "value": "陪睡開關"
+        },
+        {
+          "key": "添い寝ツール",
+          "value": "Sleep Together"
+        },
+        {
+          "key": "添い寝ツール(BOOTH)",
+          "value": "Sleep Together（BOOTH）"
+        },
+        {
+          "key": "添い寝ツール(Booth)",
+          "value": "Sleep Together（BOOTH）"
+        },
+        {
+          "key": "添い寝ツールのライセンスはインストールされていません。",
+          "value": "此電腦尚未獲授權使用Sleep Together。"
+        },
+        {
+          "key": "添い寝ツールのライセンスを削除しました。",
+          "value": "已移除Sleep Together的授權。"
+        },
+        {
+          "key": "添い寝ツールのライセンスを削除しますか？",
+          "value": "移除Sleep Together的授權？"
+        },
+        {
+          "key": "添い寝ツールライセンスインストール",
+          "value": "安裝Sleep Together授權"
+        },
+        {
+          "key": "添い寝ツールライセンス削除",
+          "value": "移除Sleep Together授權"
+        },
+        {
+          "key": "添い寝ツールライセンス状態確認",
+          "value": "Sleep Together授權狀態"
+        },
+        {
+          "key": "添い寝ツール設定",
+          "value": "Sleep Together設定"
+        },
+        {
+          "key": "添い寝ツール追加",
+          "value": "加入Sleep Together"
+        },
+        {
+          "key": "添い寝ツール（BOOTH）",
+          "value": "Sleep Together（BOOTH）"
+        },
+        {
+          "key": "添い寝用姿勢",
+          "value": "陪睡姿勢"
+        },
+        {
+          "key": "真ん中で寝る時用",
+          "value": "中間"
+        },
+        {
+          "key": "自分の寝る高さ",
+          "value": "自己的躺臥高度"
+        },
+        {
+          "key": "隣の寝る高さ",
+          "value": "同伴的躺臥高度"
+        }
+      ]
+    }
+  ]
+}
