@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "source_sha256": "57c6814a4dc7dafe1671263bcdb319d274deeed4696695ef35b296ac8db7f088",
+  "source_sha256": "0e05573278c2d2a4cbb201142d821d77219011720eee10c316707c17cc13aa75",
   "translator": "AI contextual translation",
   "translations": {
     "d10b39be88a3892e": "# Sleep Together",
@@ -11,8 +11,8 @@
     "c040aee682c09a53": "Zainstalowana wersja jest widoczna u góry Inspectora po wybraniu narzędzia póz w Unity. Instrukcje znajdują się w pliku README pakietu.",
     "49ba294bb8278d25": "- [Strona produktu w BOOTH](https://yunisaki.booth.pm/items/3670993)\n- [Historia zmian](CHANGELOG.md)",
     "014aae827a3bded4": "## Aktualizacja ze starszej wersji",
-    "f7e3e21c6d931dbf": "Utwórz kopię zapasową całego projektu i pracuj na kopii. Usuń z awatara starą konfigurację. Przenieś stary folder `Assets/UniSakiStudio/SleepTogether` wraz z własnymi zmianami i jego plikiem .meta poza projekt.",
-    "fe2e936a977e7061": "**Kawaii Posing ≥ 3.2.1** — Jeżeli korzystasz z Kawaii Posing, najpierw zaktualizuj go do wersji bez starych prefabów integracji. Ich identyfikatory GUID pozostają bez zmian. Po migracji sprawdź istniejące instancje i ich odwołania, zanim dodasz kolejne.",
+    "91328f777d08b48f": "1. Utwórz kopię zapasową całego projektu Unity i pracuj na kopii.\n2. Jeśli narzędzie dodano bezpośrednio przez stare okno konfiguracji, usuń stare ustawienia z awatara i zapisz scenę. Jeśli użyto prefabu integracyjnego, pozostaw go na miejscu.\n3. Jeśli używasz Kawaii Posing, najpierw zaktualizuj je do wersji 3.2.1 lub nowszej przez ALCOM lub VCC.\n4. Zaimportuj instalator zgodnie z poniższą instrukcją. Jeśli wykryje starą wersję, sprawdź folder `Assets/UniSakiStudio/SleepTogether` i znajdujący się obok plik `SleepTogether.meta`. Jeśli znajdzie własne lub zmodyfikowane pliki, wstrzyma przenoszenie.\n5. Tylko za twoją zgodą instalator przeniesie folder `UserGeneratedData`, jeśli istnieje, do `Assets/UniSakiStudio/SleepTogether_UserGeneratedData`, aby zachować dane. Następnie przeniesie stary folder i jego plik .meta do Kosza i doda nową wersję. Anulowanie pozostawi stare dane bez zmian.",
+    "5eca4cad00ccf3ce": "Prefab integracyjny i jego następca mają ten sam GUID. Odwołania mogą tymczasowo nie działać. Nie nadpisuj scen ani prefabów do czasu zakończenia instalacji i przywrócenia pierwotnego rozmieszczenia oraz odwołań. Nie dodawaj ponownie już umieszczonego prefabu.",
     "e365c0379b008026": "## Instalacja",
     "1d987fab7f6dec69": "1. Rozpakuj zakupiony plik ZIP i zaimportuj `添い寝ツール.unitypackage` do Unity. Skonfiguruj licencję i pakiety zgodnie z instrukcjami.\n2. Kliknij awatar prawym przyciskiem myszy w oknie Hierarchy i w menu “Unisaki Studio” wybierz “Dodaj Sleep Together”. Przed przesłaniem awatara sprawdź podgląd póz w oknie Inspector.",
     "3d4d118d42fa5344": "Aktualizuj ten produkt i Unisaki Posing System jednocześnie w ALCOM lub VCC.",

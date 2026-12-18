@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "source_sha256": "57c6814a4dc7dafe1671263bcdb319d274deeed4696695ef35b296ac8db7f088",
+  "source_sha256": "0e05573278c2d2a4cbb201142d821d77219011720eee10c316707c17cc13aa75",
   "translator": "AI contextual translation",
   "translations": {
     "d10b39be88a3892e": "# Sleep Together",
@@ -11,8 +11,8 @@
     "c040aee682c09a53": "Nainstalovaná verze se zobrazuje nahoře v Inspectoru po výběru nástroje pro pózy v Unity. Pokyny jsou shrnuté v README uvnitř balíčku.",
     "49ba294bb8278d25": "- [Stránka produktu na BOOTH](https://yunisaki.booth.pm/items/3670993)\n- [Historie změn](CHANGELOG.md)",
     "014aae827a3bded4": "## Aktualizace ze starší verze",
-    "f7e3e21c6d931dbf": "Zálohujte celý projekt a pracujte s kopií. Odstraňte z avatara staré nastavení. Přesuňte starou složku `Assets/UniSakiStudio/SleepTogether` s vlastními úpravami a její soubor .meta mimo projekt.",
-    "fe2e936a977e7061": "**Kawaii Posing ≥ 3.2.1** — Pokud používáte Kawaii Posing, nejprve jej aktualizujte na verzi bez starých integračních prefabů. Jejich GUID se nemění. Po migraci zkontrolujte stávající instance a jejich odkazy, než přidáte další.",
+    "91328f777d08b48f": "1. Zálohujte celý projekt Unity a pracujte s kopií.\n2. Pokud jste nástroj přidali přímo ve starém okně nastavení, odeberte z avatara staré nastavení a uložte scénu. Pokud jste použili integrační prefab, ponechte ho na místě.\n3. Používáte-li Kawaii Posing, nejprve ho v ALCOM nebo VCC aktualizujte na verzi 3.2.1 nebo novější.\n4. Importujte instalační program podle pokynů níže. Pokud zjistí starou verzi, zkontrolujte složku `Assets/UniSakiStudio/SleepTogether` a soubor `SleepTogether.meta` vedle ní. Vlastní nebo upravené soubory přesun zastaví.\n5. Pouze s vaším souhlasem program uloží složku `UserGeneratedData`, pokud existuje, do `Assets/UniSakiStudio/SleepTogether_UserGeneratedData`. Poté přesune starou složku a její soubor .meta do koše a přidá novou verzi. Při zrušení zůstanou původní data beze změny.",
+    "5eca4cad00ccf3ce": "Starý integrační prefab a nový prefab mají stejný GUID. Odkazy mohou dočasně přestat fungovat. Nepřepisujte scény ani prefaby, dokud instalace neskončí a neobnoví se původní umístění a odkazy. Již umístěný prefab znovu nepřidávejte.",
     "e365c0379b008026": "## Instalace",
     "1d987fab7f6dec69": "1. Rozbalte zakoupený soubor ZIP a importujte `添い寝ツール.unitypackage` do Unity. Podle pokynů nastavte licenci a balíčky.\n2. V okně Hierarchy klikněte pravým tlačítkem na avatara a v nabídce “Unisaki Studio” vyberte “Přidat Sleep Together”. Před nahráním avatara si prohlédněte náhled póz v okně Inspector.",
     "3d4d118d42fa5344": "Tento produkt a Unisaki Posing System aktualizujte společně v ALCOM nebo VCC.",

@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "source_sha256": "57c6814a4dc7dafe1671263bcdb319d274deeed4696695ef35b296ac8db7f088",
+  "source_sha256": "0e05573278c2d2a4cbb201142d821d77219011720eee10c316707c17cc13aa75",
   "translator": "AI contextual translation",
   "translations": {
     "d10b39be88a3892e": "# Sleep Together",
@@ -11,8 +11,8 @@
     "c040aee682c09a53": "Bạn có thể xem phiên bản đã cài ở đầu Inspector khi chọn công cụ tư thế trong Unity. Hướng dẫn sử dụng nằm trong README của gói.",
     "49ba294bb8278d25": "- [Trang sản phẩm BOOTH](https://yunisaki.booth.pm/items/3670993)\n- [Lịch sử thay đổi](CHANGELOG.md)",
     "014aae827a3bded4": "## Cập nhật từ phiên bản cũ",
-    "f7e3e21c6d931dbf": "Sao lưu toàn bộ dự án và thao tác trên bản sao. Gỡ thiết lập cũ khỏi avatar. Di chuyển thư mục cũ `Assets/UniSakiStudio/SleepTogether` cùng các tùy chỉnh của bạn và tệp .meta tương ứng ra ngoài dự án.",
-    "fe2e936a977e7061": "**Kawaii Posing ≥ 3.2.1** — Nếu dùng Kawaii Posing, trước tiên hãy cập nhật lên phiên bản không chứa các prefab tích hợp cũ. GUID của các prefab được giữ nguyên. Sau khi chuyển đổi, hãy kiểm tra các bản đã đặt và tham chiếu của chúng trước khi thêm bản mới.",
+    "91328f777d08b48f": "1. Sao lưu toàn bộ dự án Unity và làm việc trên bản sao.\n2. Nếu bạn đã thêm công cụ trực tiếp qua cửa sổ thiết lập cũ, hãy gỡ thiết lập cũ khỏi avatar rồi lưu cảnh. Nếu đã dùng prefab tích hợp, hãy giữ nguyên vị trí của prefab đó.\n3. Nếu bạn dùng Kawaii Posing, trước tiên hãy cập nhật lên phiên bản 3.2.1 trở lên qua ALCOM hoặc VCC.\n4. Nhập trình cài đặt theo hướng dẫn bên dưới. Nếu phát hiện phiên bản cũ, hãy kiểm tra thư mục `Assets/UniSakiStudio/SleepTogether` và tệp `SleepTogether.meta` bên cạnh. Khi phát hiện tệp tự tạo hoặc đã sửa đổi, trình cài đặt sẽ dừng việc di chuyển.\n5. Chỉ khi bạn đồng ý, trình cài đặt mới chuyển `UserGeneratedData`, nếu có, đến `Assets/UniSakiStudio/SleepTogether_UserGeneratedData` để bảo vệ dữ liệu. Sau đó, thư mục cũ và tệp .meta được chuyển vào Thùng rác trước khi thêm phiên bản mới. Nếu bạn hủy, dữ liệu cũ sẽ được giữ nguyên.",
+    "5eca4cad00ccf3ce": "Prefab tích hợp cũ và prefab mới dùng chung GUID nên các tham chiếu có thể tạm thời bị ngắt. Không lưu đè cảnh hoặc prefab cho đến khi cài đặt xong và các vị trí cùng tham chiếu ban đầu được khôi phục. Không thêm lại prefab đã có.",
     "e365c0379b008026": "## Cách cài đặt",
     "1d987fab7f6dec69": "1. Giải nén tệp ZIP đã mua và nhập `添い寝ツール.unitypackage` vào Unity. Làm theo hướng dẫn để thiết lập giấy phép và các gói.\n2. Nhấp chuột phải vào avatar trong Hierarchy rồi chọn “Thêm Sleep Together” trong “Unisaki Studio”. Xem trước các tư thế trong Inspector trước khi tải avatar lên.",
     "3d4d118d42fa5344": "Cập nhật đồng thời sản phẩm này và Unisaki Posing System trong ALCOM hoặc VCC.",

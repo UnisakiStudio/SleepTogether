@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "source_sha256": "57c6814a4dc7dafe1671263bcdb319d274deeed4696695ef35b296ac8db7f088",
+  "source_sha256": "0e05573278c2d2a4cbb201142d821d77219011720eee10c316707c17cc13aa75",
   "translator": "AI contextual translation",
   "translations": {
     "d10b39be88a3892e": "# Sleep Together",
@@ -11,8 +11,8 @@
     "c040aee682c09a53": "Versi yang terpasang terlihat di bagian atas Inspector saat Anda memilih alat pose di Unity. Petunjuk penggunaan tersedia dalam README di paket.",
     "49ba294bb8278d25": "- [Halaman produk BOOTH](https://yunisaki.booth.pm/items/3670993)\n- [Riwayat perubahan](CHANGELOG.md)",
     "014aae827a3bded4": "## Memperbarui dari versi sebelumnya",
-    "f7e3e21c6d931dbf": "Cadangkan seluruh proyek dan gunakan salinannya. Hapus pengaturan lama dari avatar. Pindahkan folder lama `Assets/UniSakiStudio/SleepTogether` beserta perubahan Anda dan berkas .meta terkait ke luar proyek.",
-    "fe2e936a977e7061": "**Kawaii Posing ≥ 3.2.1** — Jika menggunakan Kawaii Posing, perbarui dulu ke versi tanpa prefab integrasi lama. GUID prefab tetap sama. Setelah migrasi, periksa instans yang ada dan referensinya sebelum menambahkan yang baru.",
+    "91328f777d08b48f": "1. Cadangkan seluruh proyek Unity dan gunakan salinannya untuk bekerja.\n2. Jika Anda menambahkan alat ini langsung melalui jendela pengaturan lama, hapus pengaturan lama dari avatar dan simpan scene. Jika Anda menggunakan prefab integrasi, biarkan di posisi semula.\n3. Jika menggunakan Kawaii Posing, perbarui dahulu ke versi 3.2.1 atau lebih baru melalui ALCOM atau VCC.\n4. Impor penginstal sesuai petunjuk di bawah ini. Jika versi lama terdeteksi, periksa folder `Assets/UniSakiStudio/SleepTogether` dan berkas `SleepTogether.meta` di sebelahnya. Jika ditemukan berkas buatan Anda atau berkas yang telah diubah, pemindahan dihentikan.\n5. Hanya dengan persetujuan Anda, penginstal akan memindahkan `UserGeneratedData`, jika ada, ke `Assets/UniSakiStudio/SleepTogether_UserGeneratedData` agar data tetap aman. Setelah itu, folder lama dan berkas .meta dipindahkan ke Keranjang Sampah, lalu versi baru ditambahkan. Jika dibatalkan, data lama tetap utuh.",
+    "5eca4cad00ccf3ce": "Prefab integrasi lama dan prefab baru memiliki GUID yang sama. Referensi mungkin terputus sementara. Jangan timpa scene atau prefab sebelum penginstalan selesai dan posisi serta referensi semula pulih. Jangan tambahkan lagi prefab yang sudah ada.",
     "e365c0379b008026": "## Cara pemasangan",
     "1d987fab7f6dec69": "1. Ekstrak ZIP yang dibeli dan impor `添い寝ツール.unitypackage` ke Unity. Ikuti petunjuk untuk menyiapkan lisensi dan paket.\n2. Klik kanan avatar di Hierarchy dan pilih “Tambahkan Sleep Together” di bawah “Unisaki Studio”. Pratinjau pose di Inspector sebelum mengunggah avatar.",
     "3d4d118d42fa5344": "Perbarui produk ini dan Unisaki Posing System bersamaan di ALCOM atau VCC.",

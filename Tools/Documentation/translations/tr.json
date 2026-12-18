@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "source_sha256": "57c6814a4dc7dafe1671263bcdb319d274deeed4696695ef35b296ac8db7f088",
+  "source_sha256": "0e05573278c2d2a4cbb201142d821d77219011720eee10c316707c17cc13aa75",
   "translator": "AI contextual translation",
   "translations": {
     "d10b39be88a3892e": "# Sleep Together",
@@ -11,8 +11,8 @@
     "c040aee682c09a53": "Unity’de poz aracını seçtiğinizde kurulu sürümü Inspector’ın üstünde görebilirsiniz. Kullanım bilgileri paketteki README dosyasında toplanmıştır.",
     "49ba294bb8278d25": "- [BOOTH ürün sayfası](https://yunisaki.booth.pm/items/3670993)\n- [Değişiklik geçmişi](CHANGELOG.md)",
     "014aae827a3bded4": "## Önceki sürümden güncelleme",
-    "f7e3e21c6d931dbf": "Tüm projeyi yedekleyin ve bir kopya üzerinde çalışın. Avatardan eski ayarları kaldırın. Eski `Assets/UniSakiStudio/SleepTogether` klasörünü kendi değişiklikleriniz ve ilgili .meta dosyasıyla birlikte projenin dışına taşıyın.",
-    "fe2e936a977e7061": "**Kawaii Posing ≥ 3.2.1** — Kawaii Posing kullanıyorsanız önce eski entegrasyon prefablarını içermeyen sürüme güncelleyin. Prefabların GUID değerleri korunur. Geçişten sonra yeni örnekler eklemeden önce mevcut örnekleri ve başvurularını kontrol edin.",
+    "91328f777d08b48f": "1. Unity projesinin tamamını yedekleyin ve bir kopyası üzerinde çalışın.\n2. Aracı doğrudan eski kurulum penceresinden eklediyseniz avatardan eski ayarları kaldırıp sahneyi kaydedin. Entegrasyon prefabını kullandıysanız yerinde bırakın.\n3. Kawaii Posing kullanıyorsanız önce ALCOM veya VCC ile 3.2.1 veya daha yeni bir sürüme güncelleyin.\n4. Yükleyiciyi aşağıda açıklandığı gibi içe aktarın. Eski sürüm algılanırsa `Assets/UniSakiStudio/SleepTogether` klasörünü ve yanındaki `SleepTogether.meta` dosyasını kontrol edin. Kendi oluşturduğunuz veya değiştirilmiş dosyalar bulunursa taşıma durur.\n5. Yükleyici yalnızca onayınızla, varsa `UserGeneratedData` klasörünü korumak için `Assets/UniSakiStudio/SleepTogether_UserGeneratedData` konumuna taşır. Ardından eski klasörü ve .meta dosyasını Geri Dönüşüm Kutusu’na taşır ve yeni sürümü ekler. İptal ederseniz eski veriler değişmez.",
+    "5eca4cad00ccf3ce": "Eski entegrasyon prefabı ile yenisi aynı GUID değerini kullanır. Bağlantılar geçici olarak kopabilir. Kurulum tamamlanıp eski konumlar ve bağlantılar geri gelene kadar sahnelerin veya prefabların üzerine kaydetmeyin. Zaten yerleştirilmiş bir prefabı tekrar eklemeyin.",
     "e365c0379b008026": "## Kurulum",
     "1d987fab7f6dec69": "1. Satın aldığınız ZIP dosyasını açın ve `添い寝ツール.unitypackage` dosyasını Unity’ye aktarın. Yönergeleri izleyerek lisansı ve paketleri ayarlayın.\n2. Hierarchy penceresinde avatara sağ tıklayın ve “Unisaki Studio” altında “Sleep Together ekle” seçeneğini belirleyin. Avatarı yüklemeden önce Inspector’da pozları önizleyin.",
     "3d4d118d42fa5344": "Bu ürün ile Unisaki Posing System paketini ALCOM veya VCC’de birlikte güncelleyin.",
