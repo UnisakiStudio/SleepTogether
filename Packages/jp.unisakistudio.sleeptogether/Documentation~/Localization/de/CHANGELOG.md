@@ -1,6 +1,6 @@
 # Änderungsverlauf
 
-## [3.0.0] - Noch nicht veröffentlicht
+## [2.0.0] - Noch nicht veröffentlicht
 
 - VPM und Unisaki Posing System werden unterstützt. Die GUIDs der Integrations-Prefabs bleiben erhalten. Oberfläche und Anleitungen sind in 30 Sprachen verfügbar.
 

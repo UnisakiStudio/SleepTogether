@@ -1,8 +1,8 @@
 # Sleep Together
 
-3.0.0 · Unreleased
+2.0.0 · Unreleased
 
-Offer one seat on each side of your avatar in VRChat. The 9 poses for you and 5 per side for guests share 13 animations. Guests can join without installing the tool.
+In VRChat, up to two friends can lie down beside you, one on each side. The 9 poses for you and 5 per side for guests share 13 animations. Guests can join without installing the tool.
 
 - [BOOTH product page](https://yunisaki.booth.pm/items/3670993)
 - [Changelog](Documentation~/Localization/en/CHANGELOG.md)
@@ -26,7 +26,10 @@ Requires Unity 2022.3, VRChat Avatars SDK 3.10.4 or later, Modular Avatar 1.x ve
 
 ## Basic in-game controls
 
-In Expressions, turn on Sleep Together and select your position and pose. Choose your guests’ poses on each side and adjust your height and theirs. Turn on “Lock Feet” before guests sit down. If their view shakes, have them leave the seats before adjusting anything.
+1. In Expressions, turn on “Sleep Together On/Off”. In “Pose Settings”, choose your position and pose, then use “Right Guest” or “Left Guest” to choose your friend’s pose.
+2. Adjust both sleeping heights to line up your avatars, then turn on “Lock Feet”.
+3. Your friend points at the empty space beside you on the side you chose and selects it the same way they would use a chair in VRChat. They’ll lie down beside you in the pose you picked.
+4. If their view shakes, ask them to get up before you adjust the height.
 
 **Sleep Together On/Off** · **My Sleep Height** · **Guest Sleep Height**
 

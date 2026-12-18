@@ -1,8 +1,8 @@
 # Sleep Together
 
-3.0.0 · Henüz yayımlanmadı
+2.0.0 · Henüz yayımlanmadı
 
-VRChat’te avatarınızın iki yanına birer oturma yeri ekleyebilirsiniz. Size ait 9 poz ile her iki yandaki konuklar için sunulan 5’er poz toplam 13 animasyonu paylaşır. Konukların aracı yüklemesi gerekmez.
+VRChat’te iki arkadaşınız yanınıza uzanabilir, biri sağınıza, diğeri solunuza. Size ait 9 poz ile her iki yandaki konuklar için sunulan 5’er poz toplam 13 animasyonu paylaşır. Konukların aracı yüklemesi gerekmez.
 
 ## Kullanım ve değişiklik geçmişi
 

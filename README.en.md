@@ -1,8 +1,8 @@
 # Sleep Together
 
-3.0.0 · Unreleased
+2.0.0 · Unreleased
 
-Offer one seat on each side of your avatar in VRChat. The 9 poses for you and 5 per side for guests share 13 animations. Guests can join without installing the tool.
+In VRChat, up to two friends can lie down beside you, one on each side. The 9 poses for you and 5 per side for guests share 13 animations. Guests can join without installing the tool.
 
 ## Documentation and changelog
 

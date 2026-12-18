@@ -1,8 +1,8 @@
 # Sleep Together
 
-3.0.0 · Nog niet uitgebracht
+2.0.0 · Nog niet uitgebracht
 
-In VRChat kun je aan elke kant van je avatar één plaats aanbieden. Jouw 9 houdingen en de 5 houdingen per kant voor gasten gebruiken samen 13 animaties. Gasten hoeven het hulpmiddel niet te installeren.
+In VRChat kunnen twee vrienden naast je komen liggen, één aan elke kant. Jouw 9 houdingen en de 5 houdingen per kant voor gasten gebruiken samen 13 animaties. Gasten hoeven het hulpmiddel niet te installeren.
 
 - [BOOTH-productpagina](https://yunisaki.booth.pm/items/3670993)
 - [Wijzigingsgeschiedenis](CHANGELOG.md)
@@ -26,7 +26,10 @@ Vereist: Unity 2022.3, VRChat Avatars SDK 3.10.4+, Modular Avatar 1.x vanaf 1.16
 
 ## Basisbediening in het spel
 
-Zet Sleep Together aan in Expressions en kies je plek en houding. Kies de houdingen voor gasten aan beide kanten en pas je eigen hoogte en die van de gasten aan. Schakel “Voeten vast” in voordat ze gaan zitten. Als hun beeld trilt, vraag ze dan op te staan voordat je iets aanpast.
+1. Schakel “Sleep Together aan/uit” in via Expressions. Kies je eigen plek en houding in “Pose-instellingen” en de houding van je vriend via “Gast rechts” of “Gast links”.
+2. Zet beide avatars op dezelfde hoogte en schakel “Voeten vast” in.
+3. Je vriend wijst naar de vrije plek naast je aan de kant die je hebt gekozen en selecteert die zoals je in VRChat een stoel gebruikt. Je vriend komt naast je te liggen in de houding die je hebt gekozen.
+4. Als het beeld van je vriend trilt, vraag dan eerst of die wil opstaan voordat je de hoogte aanpast.
 
 **Sleep Together aan/uit** · **Mijn lighoogte** · **Lighoogte gast**
 

@@ -1,8 +1,8 @@
 # Sleep Together
 
-3.0.0 · Ei vielä julkaistu
+2.0.0 · Ei vielä julkaistu
 
-VRChatissa voit tarjota paikan avatarisi molemmilta puolilta. Omat 9 asentoasi ja vieraiden 5 asentoa kummallakin puolella käyttävät yhteensä 13 animaatiota. Vieraiden ei tarvitse asentaa työkalua.
+VRChatissa viereesi voi asettua makuulle kaksi ystävää, yksi kummallekin puolelle. Omat 9 asentoasi ja vieraiden 5 asentoa kummallakin puolella käyttävät yhteensä 13 animaatiota. Vieraiden ei tarvitse asentaa työkalua.
 
 - [BOOTH-tuotesivu](https://yunisaki.booth.pm/items/3670993)
 - [Muutosloki](CHANGELOG.md)
@@ -26,7 +26,10 @@ Vaatimukset ovat Unity 2022.3, VRChat Avatars SDK 3.10.4 tai uudempi, Modular Av
 
 ## Pelin perusohjaimet
 
-Ota Sleep Together käyttöön Expressions-valikossa ja valitse paikkasi ja asentosi. Valitse vieraille asennot kummallekin puolelle ja säädä oma ja vieraiden korkeus. Ota “Lukitse jalat” käyttöön ennen vieraiden istuutumista. Jos heidän näkymänsä tärisee, pyydä heitä nousemaan ennen säätöjä.
+1. Ota “Sleep Together päälle/pois” käyttöön Expressions-valikossa. Valitse oma paikkasi ja asentosi kohdassa “Asentoasetukset” ja ystäväsi asento kohdassa “Vieras oikealla” tai “Vieras vasemmalla”.
+2. Säädä molemmat avatarit samalle korkeudelle ja ota “Lukitse jalat” käyttöön.
+3. Ystäväsi osoittaa vapaata kohtaa vieressäsi valitsemallasi puolella ja valitsee sen samalla tavoin kuin tuolin VRChatissa. Hän asettuu viereesi makuulle valitsemaasi asentoon.
+4. Jos ystäväsi näkymä tärisee, pyydä häntä nousemaan ylös ennen kuin säädät korkeutta.
 
 **Sleep Together päälle/pois** · **Oma makuukorkeus** · **Vieraan makuukorkeus**
 

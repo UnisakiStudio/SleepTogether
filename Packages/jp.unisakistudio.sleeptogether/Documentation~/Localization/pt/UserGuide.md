@@ -1,8 +1,8 @@
 # Sleep Together
 
-3.0.0 · Por publicar
+2.0.0 · Por publicar
 
-No VRChat pode oferecer um lugar de cada lado do seu avatar. As suas 9 poses e as 5 de cada lado para convidados partilham 13 animações. Os convidados podem participar sem instalar a ferramenta.
+No VRChat, até dois amigos podem deitar-se ao seu lado, um de cada lado. As suas 9 poses e as 5 de cada lado para convidados partilham 13 animações. Os convidados podem participar sem instalar a ferramenta.
 
 - [Página do produto na BOOTH](https://yunisaki.booth.pm/items/3670993)
 - [Histórico de alterações](CHANGELOG.md)
@@ -26,7 +26,10 @@ Requisitos: Unity 2022.3, VRChat Avatars SDK 3.10.4 ou posterior, Modular Avatar
 
 ## Controlos básicos no jogo
 
-Em Expressions, ative Sleep Together e escolha o seu lugar e a sua pose. Escolha as poses dos convidados de ambos os lados e ajuste a sua altura e a deles. Ative “Fixar pés” antes de se sentarem. Se a imagem tremer, peça-lhes que se levantem antes de fazer ajustes.
+1. Em Expressions, ative “Ativar Sleep Together”. Em “Definições de poses”, escolha a sua posição e a sua pose. Depois, escolha a pose do seu amigo em “Visita à direita” ou “Visita à esquerda”.
+2. Ajuste as alturas dos dois avatares para ficarem ao mesmo nível e ative “Fixar pés”.
+3. O seu amigo aponta para o espaço livre junto a si, do lado que escolheu, e seleciona-o como faria para utilizar uma cadeira no VRChat. O avatar dele deita-se ao seu lado na pose que escolheu.
+4. Se a imagem do seu amigo tremer, peça-lhe que se levante antes de ajustar a altura.
 
 **Ativar Sleep Together** · **A minha altura ao dormir** · **Altura da visita**
 

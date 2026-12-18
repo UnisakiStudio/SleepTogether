@@ -3,7 +3,7 @@
   "displayName": "添い寝ツール",
   "config": {
     "vpmDependencies": {
-      "jp.unisakistudio.sleeptogether": "3.x.x",
+      "jp.unisakistudio.sleeptogether": "2.x.x",
       "jp.unisakistudio.posingsystem": "^3.3.4"
     },
     "vpmRepositories": [

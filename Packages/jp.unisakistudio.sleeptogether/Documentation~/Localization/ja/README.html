@@ -11,8 +11,8 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 @media print { nav { display: none; } body { max-width: none; padding: 0; } a { color: inherit; } }</style></head><body>
 <nav aria-label="Documentation"><a href="../index.html">日本語 · 🌐</a><a href="README.html">README</a><a href="CHANGELOG.html">変更履歴</a></nav>
 <main><h1>添い寝ツール</h1>
-<p>3.0.0 · 公開前</p>
-<p>VRChatで自分の左右に1席ずつ用意できます。本人用は9姿勢、隣の人用は左右各5姿勢で、合計13本のアニメーションを共有します。隣の人はツールを導入せずに利用できます。</p>
+<p>2.0.0 · 公開前</p>
+<p>VRChatで自分の左右に1人ずつ、最大3人で並んで横になれます。自分用の9姿勢とお友達用の左右各5姿勢で、計13本のアニメーションを共有します。お友達はツールを導入せずに参加できます。</p>
 <ul>
 <li><a href="https://yunisaki.booth.pm/items/3670993">BOOTH商品ページ</a></li>
 <li><a href="CHANGELOG.html">変更履歴</a></li>
@@ -29,7 +29,12 @@ a { color: #2269b8; } a:visited { color: #7952ad; } li { margin-block: .35rem; }
 <p>ゆにさきポーズシステム <code dir="ltr">^3.3.4</code></p>
 <p>必要環境はUnity 2022.3、VRChat Avatars SDK 3.10.4以上、Modular Avatar 1.16.2以上の1.x系、NDMF 1.14.8以上の1.x系です。VCCやALCOMで必要なパッケージを併せて更新してください。</p>
 <h2>ゲーム内での基本操作</h2>
-<p>Expressionsで添い寝をオンにし、自分の位置と姿勢を選びます。左右の相手の姿勢を選び、自分と隣の人の高さを合わせます。自分が「足固定」をオンにしてから相手に座ってもらいます。相手の視界が揺れる場合は、いったん席を離れてもらってから調整してください。</p>
+<ol>
+<li>Expressionsで「添い寝ON/OFF」をオンにします。「姿勢設定」で自分の寝る位置と姿勢を選び、「右隣の人の姿勢」または「左隣の人の姿勢」でお友達の姿勢を選びます。</li>
+<li>自分とお友達の寝る高さを合わせ、「足固定」をオンにします。</li>
+<li>お友達は、あなたの右隣か左隣のうち、指定された側の空いている場所にポインターを合わせます。VRChatで椅子を使うときと同じ操作でその場所を選ぶと、あなたが選んだ姿勢で隣に横になれます。</li>
+<li>お友達の視界が揺れるときは、いったん起き上がってもらってから高さを調整してください。</li>
+</ol>
 <p><strong>添い寝ON/OFF</strong> · <strong>自分の寝る高さ</strong> · <strong>隣の寝る高さ</strong></p>
 <div class="table-scroll"><table><thead><tr><th>メニュー</th><th>ポーズ一覧</th></tr></thead><tbody>
 <tr><td>右で寝る時用</td><td>[右寝]胸枕 · [右寝]猫丸まり · [右寝]抱きつき</td></tr>

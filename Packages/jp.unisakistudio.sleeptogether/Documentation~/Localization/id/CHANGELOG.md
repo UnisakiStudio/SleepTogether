@@ -1,6 +1,6 @@
 # Riwayat perubahan
 
-## [3.0.0] - Belum dirilis
+## [2.0.0] - Belum dirilis
 
 - Dukungan untuk VPM dan Unisaki Posing System ditambahkan. GUID prefab integrasi dipertahankan. Antarmuka dan panduan tersedia dalam 30 bahasa.
 

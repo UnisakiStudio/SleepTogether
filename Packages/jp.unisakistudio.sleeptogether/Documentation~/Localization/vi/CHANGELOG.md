@@ -1,6 +1,6 @@
 # Lịch sử thay đổi
 
-## [3.0.0] - Chưa phát hành
+## [2.0.0] - Chưa phát hành
 
 - Đã hỗ trợ VPM và Unisaki Posing System. GUID của các prefab tích hợp được giữ nguyên. Giao diện và hướng dẫn có 30 ngôn ngữ.
 

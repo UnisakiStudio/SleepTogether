@@ -1,8 +1,8 @@
 # Sleep Together
 
-3.0.0 · Przed wydaniem
+2.0.0 · Przed wydaniem
 
-W VRChat możesz zaoferować po jednym miejscu z każdej strony awatara. Twoje 9 póz i po 5 póz dla gości z każdej strony korzysta z 13 animacji. Goście nie muszą instalować narzędzia.
+W VRChat mogą się obok ciebie położyć dwie osoby, po jednej z każdej strony. Twoje 9 póz i po 5 póz dla gości z każdej strony korzysta z 13 animacji. Goście nie muszą instalować narzędzia.
 
 - [Strona produktu w BOOTH](https://yunisaki.booth.pm/items/3670993)
 - [Historia zmian](CHANGELOG.md)
@@ -26,7 +26,10 @@ Wymagane są Unity 2022.3, VRChat Avatars SDK 3.10.4 lub nowszy, Modular Avatar 
 
 ## Podstawowe sterowanie w grze
 
-W menu Expressions włącz Sleep Together i wybierz swoje miejsce i pozę. Wybierz pozy dla gości po obu stronach i dostosuj wysokość swoją i gości. Włącz “Blokuj stopy”, zanim usiądą. Jeśli obraz im drży, poproś ich o opuszczenie miejsc przed zmianą ustawień.
+1. W menu Expressions włącz “Włącz Sleep Together”. W sekcji “Ustawienia póz” wybierz swoje miejsce i pozę, a następnie w sekcji “Gość z prawej” lub “Gość z lewej” wybierz pozę drugiej osoby.
+2. Wyrównaj wysokość obu awatarów i włącz “Blokuj stopy”.
+3. Druga osoba wskazuje wolne miejsce tuż obok ciebie po wybranej stronie i wybiera je tak samo jak krzesło w VRChat. Położy się obok ciebie w wybranej przez ciebie pozie.
+4. Jeśli obraz u drugiej osoby drży, poproś ją, aby wstała, zanim zmienisz wysokość.
 
 **Włącz Sleep Together** · **Moja wysokość leżenia** · **Wysokość leżenia gościa**
 

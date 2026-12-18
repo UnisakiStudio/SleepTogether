@@ -1,8 +1,8 @@
 # Sleep Together
 
-3.0.0 · Przed wydaniem
+2.0.0 · Przed wydaniem
 
-W VRChat możesz zaoferować po jednym miejscu z każdej strony awatara. Twoje 9 póz i po 5 póz dla gości z każdej strony korzysta z 13 animacji. Goście nie muszą instalować narzędzia.
+W VRChat mogą się obok ciebie położyć dwie osoby, po jednej z każdej strony. Twoje 9 póz i po 5 póz dla gości z każdej strony korzysta z 13 animacji. Goście nie muszą instalować narzędzia.
 
 ## Instrukcja i historia zmian
 

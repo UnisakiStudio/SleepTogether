@@ -1,6 +1,6 @@
 # Muutosloki
 
-## [3.0.0] - Ei vielä julkaistu
+## [2.0.0] - Ei vielä julkaistu
 
 - VPM- ja Unisaki Posing System -tuki lisättiin. Integraatioprefabien GUID-tunnukset säilyvät. Käyttöliittymä ja oppaat ovat saatavilla 30 kielellä.
 

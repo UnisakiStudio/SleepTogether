@@ -1,8 +1,8 @@
 # Sleep Together
 
-3.0.0 · Ikke utgitt ennå
+2.0.0 · Ikke utgitt ennå
 
-I VRChat kan du tilby en plass på hver side av avataren din. Dine 9 positurer og gjestenes 5 positurer på hver side bruker til sammen 13 animasjoner. Gjestene trenger ikke å installere verktøyet.
+I VRChat kan to venner legge seg ved siden av deg, én på hver side. Dine 9 positurer og gjestenes 5 positurer på hver side bruker til sammen 13 animasjoner. Gjestene trenger ikke å installere verktøyet.
 
 - [Produktside på BOOTH](https://yunisaki.booth.pm/items/3670993)
 - [Endringslogg](CHANGELOG.md)
@@ -26,7 +26,10 @@ Krever Unity 2022.3, VRChat Avatars SDK 3.10.4 eller nyere, Modular Avatar 1.x f
 
 ## Grunnleggende spillkontroller
 
-Slå på Sleep Together i Expressions og velg plass og positur. Velg positurer for gjestene på begge sider og juster høyden for deg og dem. Slå på “Lås føtter” før de setter seg. Hvis bildet rister for dem, be dem reise seg før du justerer noe.
+1. Slå på “Sleep Together på/av” i Expressions. Velg din egen plass og positur i “Positurinnstillinger”, og velg deretter vennens positur under “Gjest til høyre” eller “Gjest til venstre”.
+2. Juster høyden slik at begge avatarene ligger på samme nivå, og slå på “Lås føtter”.
+3. Vennen din peker på den ledige plassen rett ved siden av deg på den siden du valgte, og velger den på samme måte som en stol i VRChat. Vennen legger seg ved siden av deg i posituren du valgte.
+4. Hvis bildet rister for vennen din, ber du vennen reise seg før du justerer høyden.
 
 **Sleep Together på/av** · **Min liggehøyde** · **Gjestens liggehøyde**
 

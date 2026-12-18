@@ -1,8 +1,8 @@
 # Sleep Together
 
-3.0.0 · Dosud nevydáno
+2.0.0 · Dosud nevydáno
 
-Ve VRChat můžete nabídnout po jednom místě na každé straně svého avatara. Pro vašich 9 póz a 5 póz hostů na každé straně se používá celkem 13 animací. Hosté si nástroj instalovat nemusí.
+Ve VRChat si vedle vás mohou lehnout dva přátelé, z každé strany jeden. Pro vašich 9 póz a 5 póz hostů na každé straně se používá celkem 13 animací. Hosté si nástroj instalovat nemusí.
 
 ## Návod a historie změn
 

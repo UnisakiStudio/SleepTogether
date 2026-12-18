@@ -1,8 +1,8 @@
 # Sleep Together
 
-3.0.0 · Por publicar
+2.0.0 · Por publicar
 
-No VRChat pode oferecer um lugar de cada lado do seu avatar. As suas 9 poses e as 5 de cada lado para convidados partilham 13 animações. Os convidados podem participar sem instalar a ferramenta.
+No VRChat, até dois amigos podem deitar-se ao seu lado, um de cada lado. As suas 9 poses e as 5 de cada lado para convidados partilham 13 animações. Os convidados podem participar sem instalar a ferramenta.
 
 ## Manual e histórico de alterações
 

@@ -1,8 +1,8 @@
 # Sleep Together
 
-3.0.0 · Belum dirilis
+2.0.0 · Belum dirilis
 
-Di VRChat, Anda dapat menyediakan satu tempat di tiap sisi avatar. Ada 13 animasi yang digunakan bersama untuk 9 pose Anda dan 5 pose tamu di tiap sisi. Tamu dapat bergabung tanpa memasang alat ini.
+Di VRChat, dua teman bisa berbaring di samping Anda, satu di setiap sisi. Ada 13 animasi yang digunakan bersama untuk 9 pose Anda dan 5 pose tamu di tiap sisi. Tamu dapat bergabung tanpa memasang alat ini.
 
 - [Halaman produk BOOTH](https://yunisaki.booth.pm/items/3670993)
 - [Riwayat perubahan](CHANGELOG.md)
@@ -26,7 +26,10 @@ Persyaratan: Unity 2022.3, VRChat Avatars SDK 3.10.4 atau lebih baru, Modular Av
 
 ## Kontrol dasar dalam permainan
 
-Aktifkan Sleep Together di Expressions, lalu pilih tempat dan pose Anda. Pilih pose tamu di kedua sisi dan sesuaikan ketinggian Anda serta tamu. Aktifkan “Kunci kaki” sebelum mereka duduk. Jika tampilan mereka berguncang, minta mereka beranjak sebelum Anda melakukan penyesuaian.
+1. Aktifkan “Aktifkan Tidur Bersama” di Expressions. Di “Pengaturan Pose”, pilih posisi dan pose Anda, lalu pilih pose teman Anda di “Tamu Kanan” atau “Tamu Kiri”.
+2. Samakan ketinggian kedua avatar saat berbaring, lalu aktifkan “Kunci kaki”.
+3. Teman Anda mengarahkan penunjuk ke ruang kosong tepat di samping Anda pada sisi yang Anda tentukan, lalu memilihnya seperti saat menggunakan kursi di VRChat. Teman Anda akan berbaring di samping Anda dengan pose yang Anda pilih.
+4. Jika tampilan teman Anda bergoyang, mintalah teman Anda bangun sebelum Anda menyesuaikan ketinggian.
 
 **Aktifkan Tidur Bersama** · **Tinggi Tidur Saya** · **Tinggi Tidur Tamu**
 

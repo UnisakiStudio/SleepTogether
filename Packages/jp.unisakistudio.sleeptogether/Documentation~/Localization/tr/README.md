@@ -1,8 +1,8 @@
 # Sleep Together
 
-3.0.0 · Henüz yayımlanmadı
+2.0.0 · Henüz yayımlanmadı
 
-VRChat’te avatarınızın iki yanına birer oturma yeri ekleyebilirsiniz. Size ait 9 poz ile her iki yandaki konuklar için sunulan 5’er poz toplam 13 animasyonu paylaşır. Konukların aracı yüklemesi gerekmez.
+VRChat’te iki arkadaşınız yanınıza uzanabilir, biri sağınıza, diğeri solunuza. Size ait 9 poz ile her iki yandaki konuklar için sunulan 5’er poz toplam 13 animasyonu paylaşır. Konukların aracı yüklemesi gerekmez.
 
 - [BOOTH ürün sayfası](https://yunisaki.booth.pm/items/3670993)
 - [Değişiklik geçmişi](CHANGELOG.md)
@@ -26,7 +26,10 @@ Unity 2022.3, VRChat Avatars SDK 3.10.4 veya sonrası, Modular Avatar 1.x serisi
 
 ## Oyundaki temel kullanım
 
-Expressions menüsünden Sleep Together’ı açın, yerinizi ve pozunuzu seçin. İki yanınızdaki konukların pozlarını seçin, kendi yüksekliğinizi ve onlarınkini ayarlayın. Konuklar oturmadan önce “Ayakları kilitle” seçeneğini açın. Görüntüleri titriyorsa ayar yapmadan önce kalkmalarını isteyin.
+1. Expressions menüsünde “Sleep Together Aç/Kapat” seçeneğini açın. “Poz Ayarları” bölümünde kendi yerinizi ve pozunuzu, ardından “Sağdaki Misafir” veya “Soldaki Misafir” bölümünde arkadaşınızın pozunu seçin.
+2. İki avatarı aynı yüksekliğe getirin ve “Ayakları kilitle” seçeneğini açın.
+3. Arkadaşınız, seçtiğiniz tarafta hemen yanınızdaki boş alana işaretçiyi yöneltir ve VRChat’te bir sandalyeyi kullanırken yaptığı gibi bu alanı seçer. Böylece seçtiğiniz pozda yanınıza uzanır.
+4. Arkadaşınızın görüntüsü titriyorsa yüksekliği ayarlamadan önce kalkmasını isteyin.
 
 **Sleep Together Aç/Kapat** · **Yatma Yüksekliğim** · **Misafirin Yatma Yüksekliği**
 

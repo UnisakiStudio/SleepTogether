@@ -1,8 +1,8 @@
 # Sleep Together
 
-3.0.0 · Ikke udgivet endnu
+2.0.0 · Ikke udgivet endnu
 
-I VRChat kan du tilbyde en plads på hver side af din avatar. Dine 9 positurer og gæsternes 5 positurer på hver side deler 13 animationer. Gæsterne behøver ikke installere værktøjet.
+I VRChat kan to venner lægge sig ved siden af dig, én på hver side. Dine 9 positurer og gæsternes 5 positurer på hver side deler 13 animationer. Gæsterne behøver ikke installere værktøjet.
 
 ## Vejledning og ændringshistorik
 

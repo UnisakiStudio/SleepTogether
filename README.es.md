@@ -1,8 +1,8 @@
 # Sleep Together
 
-3.0.0 · Sin publicar
+2.0.0 · Sin publicar
 
-En VRChat puedes ofrecer un asiento a cada lado de tu avatar. Tus 9 poses y las 5 por lado para invitados comparten 13 animaciones. Los invitados pueden participar sin instalar la herramienta.
+En VRChat pueden tumbarse a tu lado hasta dos amigos, uno a cada lado. Tus 9 poses y las 5 por lado para invitados comparten 13 animaciones. Los invitados pueden participar sin instalar la herramienta.
 
 ## Manual e historial de cambios
 

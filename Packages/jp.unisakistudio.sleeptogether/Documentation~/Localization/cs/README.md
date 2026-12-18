@@ -1,8 +1,8 @@
 # Sleep Together
 
-3.0.0 · Dosud nevydáno
+2.0.0 · Dosud nevydáno
 
-Ve VRChat můžete nabídnout po jednom místě na každé straně svého avatara. Pro vašich 9 póz a 5 póz hostů na každé straně se používá celkem 13 animací. Hosté si nástroj instalovat nemusí.
+Ve VRChat si vedle vás mohou lehnout dva přátelé, z každé strany jeden. Pro vašich 9 póz a 5 póz hostů na každé straně se používá celkem 13 animací. Hosté si nástroj instalovat nemusí.
 
 - [Stránka produktu na BOOTH](https://yunisaki.booth.pm/items/3670993)
 - [Historie změn](CHANGELOG.md)
@@ -26,7 +26,10 @@ Požadováno je Unity 2022.3, VRChat Avatars SDK 3.10.4 nebo novější, Modular
 
 ## Základní ovládání ve hře
 
-V nabídce Expressions zapněte Sleep Together a vyberte si místo a pózu. Vyberte pózy pro hosty na obou stranách a upravte svou i jejich výšku. Než se posadí, zapněte “Zamknout nohy”. Pokud se jim obraz třese, požádejte je, aby před úpravami vstali.
+1. V nabídce Expressions zapněte “Zap./vyp. Sleep Together”. V části “Nastavení póz” vyberte své místo a pózu a poté v části “Host vpravo” nebo “Host vlevo” vyberte pózu pro přítele.
+2. Nastavte oba avatary do stejné výšky a zapněte “Zamknout nohy”.
+3. Přítel namíří ukazatel na volné místo vedle vás na zvolené straně a vybere ho stejně jako židli ve VRChat. Lehne si vedle vás do pózy, kterou jste vybrali.
+4. Pokud se příteli třese obraz, požádejte ho, aby před úpravou výšky vstal.
 
 **Zap./vyp. Sleep Together** · **Moje výška vleže** · **Výška hosta vleže**
 

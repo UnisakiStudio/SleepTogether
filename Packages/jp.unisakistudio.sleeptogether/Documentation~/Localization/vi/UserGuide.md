@@ -1,8 +1,8 @@
 # Sleep Together
 
-3.0.0 · Chưa phát hành
+2.0.0 · Chưa phát hành
 
-Trong VRChat, bạn có thể dành một chỗ ở mỗi bên avatar. Có 13 hoạt ảnh dùng chung cho 9 tư thế của bạn và 5 tư thế của khách ở mỗi bên. Khách không cần cài công cụ này.
+Trong VRChat, tối đa hai người bạn có thể nằm cạnh bạn, mỗi bên một người. Có 13 hoạt ảnh dùng chung cho 9 tư thế của bạn và 5 tư thế của khách ở mỗi bên. Khách không cần cài công cụ này.
 
 - [Trang sản phẩm BOOTH](https://yunisaki.booth.pm/items/3670993)
 - [Lịch sử thay đổi](CHANGELOG.md)
@@ -26,7 +26,10 @@ Yêu cầu Unity 2022.3, VRChat Avatars SDK 3.10.4 trở lên, Modular Avatar d�
 
 ## Điều khiển cơ bản trong trò chơi
 
-Bật Sleep Together trong Expressions rồi chọn vị trí và tư thế của bạn. Chọn tư thế cho khách ở hai bên rồi chỉnh độ cao của bạn và của khách. Bật “Khóa chân” trước khi khách ngồi. Nếu hình ảnh của họ bị rung, hãy nhờ họ rời chỗ trước khi điều chỉnh.
+1. Bật “Bật/tắt ngủ cạnh nhau” trong Expressions. Trong “Cài đặt tư thế”, chọn vị trí và tư thế của bạn, rồi chọn tư thế cho người nằm cạnh trong “Bạn bên phải” hoặc “Bạn bên trái”.
+2. Điều chỉnh độ cao để hai avatar nằm ngang bằng nhau, rồi bật “Khóa chân”.
+3. Người kia trỏ vào khoảng trống ngay cạnh bạn ở phía bạn đã chọn và chọn vị trí đó như khi dùng ghế trong VRChat. Họ sẽ nằm cạnh bạn theo tư thế bạn đã chọn.
+4. Nếu hình ảnh của họ bị rung, hãy nhờ họ đứng dậy trước khi bạn điều chỉnh độ cao.
 
 **Bật/tắt ngủ cạnh nhau** · **Độ cao khi tôi nằm** · **Độ cao khi bạn nằm**
 

@@ -1,8 +1,8 @@
 # Sleep Together
 
-3.0.0 · Noch nicht veröffentlicht
+2.0.0 · Noch nicht veröffentlicht
 
-In VRChat kannst du auf jeder Seite deines Avatars einen Platz anbieten. Deine 9 Posen und die 5 Posen pro Seite für Gäste nutzen zusammen 13 Animationen. Gäste brauchen das Werkzeug nicht zu installieren.
+In VRChat können sich bis zu zwei Freunde neben dich legen, einer auf jeder Seite. Deine 9 Posen und die 5 Posen pro Seite für Gäste nutzen zusammen 13 Animationen. Gäste brauchen das Werkzeug nicht zu installieren.
 
 - [BOOTH-Produktseite](https://yunisaki.booth.pm/items/3670993)
 - [Änderungsverlauf](CHANGELOG.md)
@@ -26,7 +26,10 @@ Benötigt werden Unity 2022.3, VRChat Avatars SDK ab 3.10.4, Modular Avatar 1.x 
 
 ## Grundlegende Bedienung im Spiel
 
-Schalte in Expressions Sleep Together ein und wähle deinen Platz und deine Pose. Wähle die Posen für Gäste links und rechts und passe deine und ihre Höhe an. Aktiviere “Füße fixieren”, bevor sie Platz nehmen. Wenn ihr Bild wackelt, bitte sie vor weiteren Anpassungen aufzustehen.
+1. Aktiviere “Sleep Together an/aus” in Expressions. Wähle in “Poseneinstellungen” deine Position und Pose und dann unter “Gast rechts” oder “Gast links” die Pose deines Gastes.
+2. Stimme die Liegehöhen beider Avatare aufeinander ab und aktiviere “Füße fixieren”.
+3. Dein Gast zeigt auf die freie Stelle direkt neben dir auf der gewählten Seite und wählt sie wie einen Stuhl in VRChat aus. Der Avatar legt sich in der von dir gewählten Pose neben dich.
+4. Wenn das Bild deines Gastes wackelt, bitte ihn, vor der Höhenanpassung aufzustehen.
 
 **Sleep Together an/aus** · **Meine Liegehöhe** · **Liegehöhe des Gasts**
 

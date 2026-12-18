@@ -37,11 +37,11 @@
       "product": "SleepTogether",
       "kind": "repository",
       "source": "SleepTogether/README.md",
-      "source_sha256": "126a1f7574ba64b3574e556177d3a223170c1ef28cf6838b99a4ab60a2301651",
+      "source_sha256": "9c5f0fb1ca8774a5028fa711887be02b5067893689981cec7ae6433552ebcedd",
       "blocks": [
         "d10b39be88a3892e",
-        "0ed3c0e3f44c0565",
-        "798f1665d3e02830",
+        "49891a267751e009",
+        "0ccecc1caefc617d",
         "8d1a87061e3c580f",
         "2d5955672b0acc3e",
         "c040aee682c09a53"
@@ -51,11 +51,11 @@
       "product": "SleepTogether",
       "kind": "readme",
       "source": "SleepTogether/Packages/jp.unisakistudio.sleeptogether/README.md",
-      "source_sha256": "00fad90d8644d425a5f11b312d0439ec20f8e259fccb7cf45565706f3b87d2b9",
+      "source_sha256": "efe38fdf2a411455283c9249bcbd64aff6d053bd7b1b5dabde4d8c7862fb13f6",
       "blocks": [
         "d10b39be88a3892e",
-        "0ed3c0e3f44c0565",
-        "798f1665d3e02830",
+        "49891a267751e009",
+        "0ccecc1caefc617d",
         "49ba294bb8278d25",
         "014aae827a3bded4",
         "f7e3e21c6d931dbf",
@@ -66,7 +66,7 @@
         "14b56d29fefe53f4",
         "d1bc753add231591",
         "db02fc0d045f480f",
-        "e9e4d72a2d55238e",
+        "5dc78491de64e864",
         "6a67514f509765f4",
         "dbf5535cb09a56d5",
         "8211f65260b7fc30",
@@ -115,10 +115,10 @@
       "product": "SleepTogether",
       "kind": "changelog",
       "source": "SleepTogether/Packages/jp.unisakistudio.sleeptogether/CHANGELOG.md",
-      "source_sha256": "7f432b2ad015c4354a3b879920d1bfd77e7652a54c28d603d8cea3ac3f4c58f3",
+      "source_sha256": "c9d1b3cd059a4a3b18dc2661e9aa91ff59d7c8ad5d059d5f90a8397aa92e41b4",
       "blocks": [
         "3e9e4ae5e303de21",
-        "caf8017ba08f7ce1",
+        "035ff73d93a3d21f",
         "5eb8e3a53a8cce59",
         "357f2cc62ca61e1c",
         "ea4f2e0697a8b4d4",
@@ -140,11 +140,11 @@
       "product": "SleepTogether",
       "kind": "guide",
       "source": "SleepTogether/Packages/jp.unisakistudio.sleeptogether/README.md",
-      "source_sha256": "00fad90d8644d425a5f11b312d0439ec20f8e259fccb7cf45565706f3b87d2b9",
+      "source_sha256": "efe38fdf2a411455283c9249bcbd64aff6d053bd7b1b5dabde4d8c7862fb13f6",
       "blocks": [
         "d10b39be88a3892e",
-        "0ed3c0e3f44c0565",
-        "798f1665d3e02830",
+        "49891a267751e009",
+        "0ccecc1caefc617d",
         "49ba294bb8278d25",
         "014aae827a3bded4",
         "f7e3e21c6d931dbf",
@@ -155,7 +155,7 @@
         "14b56d29fefe53f4",
         "d1bc753add231591",
         "db02fc0d045f480f",
-        "e9e4d72a2d55238e",
+        "5dc78491de64e864",
         "6a67514f509765f4",
         "dbf5535cb09a56d5",
         "8211f65260b7fc30",
@@ -212,9 +212,9 @@
         "SleepTogether/guide"
       ]
     },
-    "0ed3c0e3f44c0565": {
+    "49891a267751e009": {
       "language": "ja",
-      "text": "3.0.0 · 公開前",
+      "text": "2.0.0 · 公開前",
       "invariant": false,
       "contexts": [
         "SleepTogether/repository",
@@ -222,9 +222,9 @@
         "SleepTogether/guide"
       ]
     },
-    "798f1665d3e02830": {
+    "0ccecc1caefc617d": {
       "language": "ja",
-      "text": "VRChatで自分の左右に1席ずつ用意できます。本人用は9姿勢、隣の人用は左右各5姿勢で、合計13本のアニメーションを共有します。隣の人はツールを導入せずに利用できます。",
+      "text": "VRChatで自分の左右に1人ずつ、最大3人で並んで横になれます。自分用の9姿勢とお友達用の左右各5姿勢で、計13本のアニメーションを共有します。お友達はツールを導入せずに参加できます。",
       "invariant": false,
       "contexts": [
         "SleepTogether/repository",
@@ -346,9 +346,9 @@
         "SleepTogether/guide"
       ]
     },
-    "e9e4d72a2d55238e": {
+    "5dc78491de64e864": {
       "language": "ja",
-      "text": "Expressionsで添い寝をオンにし、自分の位置と姿勢を選びます。左右の相手の姿勢を選び、自分と隣の人の高さを合わせます。自分が「足固定」をオンにしてから相手に座ってもらいます。相手の視界が揺れる場合は、いったん席を離れてもらってから調整してください。",
+      "text": "1. Expressionsで「添い寝ON/OFF」をオンにします。「姿勢設定」で自分の寝る位置と姿勢を選び、「右隣の人の姿勢」または「左隣の人の姿勢」でお友達の姿勢を選びます。\n2. 自分とお友達の寝る高さを合わせ、「足固定」をオンにします。\n3. お友達は、あなたの右隣か左隣のうち、指定された側の空いている場所にポインターを合わせます。VRChatで椅子を使うときと同じ操作でその場所を選ぶと、あなたが選んだ姿勢で隣に横になれます。\n4. お友達の視界が揺れるときは、いったん起き上がってもらってから高さを調整してください。",
       "invariant": false,
       "contexts": [
         "SleepTogether/readme",
@@ -741,9 +741,9 @@
         "SleepTogether/changelog"
       ]
     },
-    "caf8017ba08f7ce1": {
+    "035ff73d93a3d21f": {
       "language": "ja",
-      "text": "## [3.0.0] - 公開前",
+      "text": "## [2.0.0] - 公開前",
       "invariant": false,
       "contexts": [
         "SleepTogether/changelog"
@@ -870,5 +870,5 @@
       ]
     }
   },
-  "source_sha256": "cf85bf315aa98f53abaa81a00d04b6d3aa61e2926e0c2be9b5a4ee07ee2ce580"
+  "source_sha256": "57c6814a4dc7dafe1671263bcdb319d274deeed4696695ef35b296ac8db7f088"
 }
