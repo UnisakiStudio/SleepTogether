@@ -1,6 +1,6 @@
 # Sleep Together
 
-2.0.0 · Non ancora pubblicata
+2.0.0 · 2026-12-18
 
 In VRChat, fino a due amici possono sdraiarsi accanto a te, uno per lato. Le tue 9 pose e le 5 per lato degli ospiti condividono 13 animazioni. Gli ospiti possono partecipare senza installare lo strumento.
 

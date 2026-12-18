@@ -1,6 +1,6 @@
 # Sleep Together
 
-2.0.0 · Noch nicht veröffentlicht
+2.0.0 · 2026-12-18
 
 In VRChat können sich bis zu zwei Freunde neben dich legen, einer auf jeder Seite. Deine 9 Posen und die 5 Posen pro Seite für Gäste nutzen zusammen 13 Animationen. Gäste brauchen das Werkzeug nicht zu installieren.
 

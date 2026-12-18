@@ -1,6 +1,6 @@
 # Changelog
 
-## [2.0.0] - Unreleased
+## [2.0.0] - 2026-12-18
 
 - Added support for VPM and Unisaki Posing System. The integration prefabs retain their GUIDs. The interface and guides are available in 30 languages.
 

@@ -1,6 +1,6 @@
 # Sleep Together
 
-2.0.0 · Nog niet uitgebracht
+2.0.0 · 2026-12-18
 
 In VRChat kunnen twee vrienden naast je komen liggen, één aan elke kant. Jouw 9 houdingen en de 5 houdingen per kant voor gasten gebruiken samen 13 animaties. Gasten hoeven het hulpmiddel niet te installeren.
 

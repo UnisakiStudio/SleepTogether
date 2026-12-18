@@ -37,10 +37,10 @@
       "product": "SleepTogether",
       "kind": "repository",
       "source": "SleepTogether/README.md",
-      "source_sha256": "9c5f0fb1ca8774a5028fa711887be02b5067893689981cec7ae6433552ebcedd",
+      "source_sha256": "8cf73eab0712f29bf79150172ce418c7f2d8dbfc6594119ed95f12c37c06dfb0",
       "blocks": [
         "d10b39be88a3892e",
-        "49891a267751e009",
+        "2098f463d2033f8f",
         "0ccecc1caefc617d",
         "8d1a87061e3c580f",
         "2d5955672b0acc3e",
@@ -51,10 +51,10 @@
       "product": "SleepTogether",
       "kind": "readme",
       "source": "SleepTogether/Packages/jp.unisakistudio.sleeptogether/README.md",
-      "source_sha256": "9a3c478ae242680cefc5aaacca95fa06f61eeae61598c302244df97eb78280e0",
+      "source_sha256": "0a08797c167b4303dcd00730a36589e619a5c88b9cf65f84e05bad106d4d6a54",
       "blocks": [
         "d10b39be88a3892e",
-        "49891a267751e009",
+        "2098f463d2033f8f",
         "0ccecc1caefc617d",
         "49ba294bb8278d25",
         "014aae827a3bded4",
@@ -115,10 +115,10 @@
       "product": "SleepTogether",
       "kind": "changelog",
       "source": "SleepTogether/Packages/jp.unisakistudio.sleeptogether/CHANGELOG.md",
-      "source_sha256": "c9d1b3cd059a4a3b18dc2661e9aa91ff59d7c8ad5d059d5f90a8397aa92e41b4",
+      "source_sha256": "a3b9b8a3ec88e681274b59bc76656890604ccf9edffce024ab80962b072e8d68",
       "blocks": [
         "3e9e4ae5e303de21",
-        "035ff73d93a3d21f",
+        "a7ecc1732a55fcea",
         "5eb8e3a53a8cce59",
         "357f2cc62ca61e1c",
         "ea4f2e0697a8b4d4",
@@ -140,10 +140,10 @@
       "product": "SleepTogether",
       "kind": "guide",
       "source": "SleepTogether/Packages/jp.unisakistudio.sleeptogether/README.md",
-      "source_sha256": "9a3c478ae242680cefc5aaacca95fa06f61eeae61598c302244df97eb78280e0",
+      "source_sha256": "0a08797c167b4303dcd00730a36589e619a5c88b9cf65f84e05bad106d4d6a54",
       "blocks": [
         "d10b39be88a3892e",
-        "49891a267751e009",
+        "2098f463d2033f8f",
         "0ccecc1caefc617d",
         "49ba294bb8278d25",
         "014aae827a3bded4",
@@ -212,9 +212,9 @@
         "SleepTogether/guide"
       ]
     },
-    "49891a267751e009": {
+    "2098f463d2033f8f": {
       "language": "ja",
-      "text": "2.0.0 · 公開前",
+      "text": "2.0.0 · 2026-12-18",
       "invariant": false,
       "contexts": [
         "SleepTogether/repository",
@@ -741,10 +741,10 @@
         "SleepTogether/changelog"
       ]
     },
-    "035ff73d93a3d21f": {
+    "a7ecc1732a55fcea": {
       "language": "ja",
-      "text": "## [2.0.0] - 公開前",
-      "invariant": false,
+      "text": "## [2.0.0] - 2026-12-18",
+      "invariant": true,
       "contexts": [
         "SleepTogether/changelog"
       ]
@@ -870,5 +870,5 @@
       ]
     }
   },
-  "source_sha256": "7cf2d5013c948027fef245c5a747582a030b06f5f4f406b3817d246ff678f41c"
+  "source_sha256": "521ccdab0c23ab5116ada4502480d2abd762083f04951b3acf4daef4489e0087"
 }

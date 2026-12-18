@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "source_sha256": "7cf2d5013c948027fef245c5a747582a030b06f5f4f406b3817d246ff678f41c",
+  "source_sha256": "521ccdab0c23ab5116ada4502480d2abd762083f04951b3acf4daef4489e0087",
   "translator": "AI contextual translation",
   "translations": {
     "d10b39be88a3892e": "# Sleep Together",
-    "49891a267751e009": "2.0.0 · ఇంకా విడుదల కాలేదు",
+    "2098f463d2033f8f": "2.0.0 · 2026-12-18",
     "0ccecc1caefc617d": "VRChatలో మీకు ఇరువైపులా ఒక్కో స్నేహితుడు మీ పక్కన పడుకోవచ్చు. మీ 9 భంగిమలకు, అతిథుల కోసం ఒక్కో వైపున ఉన్న 5 భంగిమలకు మొత్తం 13 యానిమేషన్‌లు ఉపయోగిస్తారు. అతిథులు ఈ సాధనాన్ని ఇన్‌స్టాల్ చేయాల్సిన అవసరం లేదు.",
     "8d1a87061e3c580f": "## వినియోగం, మార్పుల చరిత్ర",
     "2d5955672b0acc3e": "- [README: ఇన్‌స్టాలేషన్, నవీకరణ, సెట్టింగ్‌లు](Packages/jp.unisakistudio.sleeptogether/README.md)\n- [మార్పుల చరిత్ర](Packages/jp.unisakistudio.sleeptogether/CHANGELOG.md)\n- [BOOTH ఉత్పత్తి పేజీ](https://yunisaki.booth.pm/items/3670993)",
@@ -63,7 +63,6 @@
     "b84d4589ddb0d9eb": "VN3 లైసెన్స్‌తో రూపొందించిన వినియోగ నిబంధనలను అంగీకరించిన తర్వాతే ఈ ఉత్పత్తిని వాడండి.",
     "81a84c9b144974ac": "- [日本語 · PDF](Documents/%E6%B7%BB%E3%81%84%E5%AF%9D%E3%83%84%E3%83%BC%E3%83%AB%E5%88%A9%E7%94%A8%E8%A6%8F%E7%B4%84%EF%BC%88%E6%97%A5%E6%9C%AC%E8%AA%9E%E7%89%88%EF%BC%89.pdf)\n- [English · PDF](Documents/SleepTogetherTermsOfUse%28English%29.pdf)",
     "3e9e4ae5e303de21": "# మార్పుల చరిత్ర",
-    "035ff73d93a3d21f": "## [2.0.0] - ఇంకా విడుదల కాలేదు",
     "5eb8e3a53a8cce59": "- VPM, Unisaki Posing System మద్దతు జోడించాం. ఇంటిగ్రేషన్ ప్రీఫ్యాబ్‌ల GUIDలు అలాగే ఉన్నాయి. ఇంటర్‌ఫేస్, మార్గదర్శకాలు 30 భాషల్లో అందుబాటులో ఉన్నాయి.",
     "ea4f2e0697a8b4d4": "- VRChat నియమాలకు అనుగుణంగా సొంతంగా రూపొందించిన AnimatorControllerతో Base లేయర్‌ను మళ్లీ రూపొందించాం.",
     "bb09307896f0f409": "- సెట్టింగ్‌లను డైలాగ్‌కు తరలించి, Base లేయర్‌ను స్వయంచాలకంగా సరిచేసే సదుపాయాన్ని జోడించాం.",

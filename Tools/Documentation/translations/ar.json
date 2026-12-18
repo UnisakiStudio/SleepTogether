@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "source_sha256": "7cf2d5013c948027fef245c5a747582a030b06f5f4f406b3817d246ff678f41c",
+  "source_sha256": "521ccdab0c23ab5116ada4502480d2abd762083f04951b3acf4daef4489e0087",
   "translator": "AI contextual translation",
   "translations": {
     "d10b39be88a3892e": "# Sleep Together",
-    "49891a267751e009": "2.0.0 · لم يُنشر بعد",
+    "2098f463d2033f8f": "2.0.0 · 2026-12-18",
     "0ccecc1caefc617d": "في VRChat يمكن لصديقين الاستلقاء بجوارك، أحدهما عن يمينك والآخر عن يسارك. تتشارك وضعياتك التسع ووضعيات الضيوف الخمس على كل جانب 13 حركة. يمكن للضيوف المشاركة دون تثبيت الأداة.",
     "8d1a87061e3c580f": "## الاستخدام وسجل التغييرات",
     "2d5955672b0acc3e": "- [README: التثبيت والتحديث والإعدادات](Packages/jp.unisakistudio.sleeptogether/README.md)\n- [سجل التغييرات](Packages/jp.unisakistudio.sleeptogether/CHANGELOG.md)\n- [صفحة المنتج على BOOTH](https://yunisaki.booth.pm/items/3670993)",
@@ -63,7 +63,6 @@
     "b84d4589ddb0d9eb": "يُرجى استخدام هذا المنتج بعد الموافقة على شروط الاستخدام المُعدّة وفق ترخيص VN3.",
     "81a84c9b144974ac": "- [日本語 · PDF](Documents/%E6%B7%BB%E3%81%84%E5%AF%9D%E3%83%84%E3%83%BC%E3%83%AB%E5%88%A9%E7%94%A8%E8%A6%8F%E7%B4%84%EF%BC%88%E6%97%A5%E6%9C%AC%E8%AA%9E%E7%89%88%EF%BC%89.pdf)\n- [English · PDF](Documents/SleepTogetherTermsOfUse%28English%29.pdf)",
     "3e9e4ae5e303de21": "# سجل التغييرات",
-    "035ff73d93a3d21f": "## [2.0.0] - لم يُنشر بعد",
     "5eb8e3a53a8cce59": "- أُضيف دعم VPM وUnisaki Posing System. احتفظت قوالب التكامل بمعرّفات GUID. تتوفر الواجهة والأدلة بـ30 لغة.",
     "ea4f2e0697a8b4d4": "- أُعيد إنشاء طبقة Base باستخدام AnimatorController من تصميمنا للالتزام بقواعد VRChat.",
     "bb09307896f0f409": "- نُقلت الإعدادات إلى مربع حوار وأُضيف التصحيح التلقائي لطبقة Base.",

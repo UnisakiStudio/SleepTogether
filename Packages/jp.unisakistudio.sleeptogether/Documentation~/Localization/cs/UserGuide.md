@@ -1,6 +1,6 @@
 # Sleep Together
 
-2.0.0 · Dosud nevydáno
+2.0.0 · 2026-12-18
 
 Ve VRChat si vedle vás mohou lehnout dva přátelé, z každé strany jeden. Pro vašich 9 póz a 5 póz hostů na každé straně se používá celkem 13 animací. Hosté si nástroj instalovat nemusí.
 

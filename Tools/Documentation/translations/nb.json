@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "source_sha256": "7cf2d5013c948027fef245c5a747582a030b06f5f4f406b3817d246ff678f41c",
+  "source_sha256": "521ccdab0c23ab5116ada4502480d2abd762083f04951b3acf4daef4489e0087",
   "translator": "AI contextual translation",
   "translations": {
     "d10b39be88a3892e": "# Sleep Together",
-    "49891a267751e009": "2.0.0 · Ikke utgitt ennå",
+    "2098f463d2033f8f": "2.0.0 · 2026-12-18",
     "0ccecc1caefc617d": "I VRChat kan to venner legge seg ved siden av deg, én på hver side. Dine 9 positurer og gjestenes 5 positurer på hver side bruker til sammen 13 animasjoner. Gjestene trenger ikke å installere verktøyet.",
     "8d1a87061e3c580f": "## Brukerveiledning og endringslogg",
     "2d5955672b0acc3e": "- [README: installasjon, oppdatering og innstillinger](Packages/jp.unisakistudio.sleeptogether/README.md)\n- [Endringslogg](Packages/jp.unisakistudio.sleeptogether/CHANGELOG.md)\n- [Produktside på BOOTH](https://yunisaki.booth.pm/items/3670993)",
@@ -63,7 +63,6 @@
     "b84d4589ddb0d9eb": "Bruk dette produktet først etter at du har godtatt bruksvilkårene, som er utarbeidet med VN3-lisensen.",
     "81a84c9b144974ac": "- [日本語 · PDF](Documents/%E6%B7%BB%E3%81%84%E5%AF%9D%E3%83%84%E3%83%BC%E3%83%AB%E5%88%A9%E7%94%A8%E8%A6%8F%E7%B4%84%EF%BC%88%E6%97%A5%E6%9C%AC%E8%AA%9E%E7%89%88%EF%BC%89.pdf)\n- [English · PDF](Documents/SleepTogetherTermsOfUse%28English%29.pdf)",
     "3e9e4ae5e303de21": "# Endringslogg",
-    "035ff73d93a3d21f": "## [2.0.0] - Ikke utgitt ennå",
     "5eb8e3a53a8cce59": "- Støtte for VPM og Unisaki Posing System er lagt til. Integrasjonsprefabene beholder GUID-ene sine. Grensesnitt og veiledninger er tilgjengelige på 30 språk.",
     "ea4f2e0697a8b4d4": "- Base-laget ble bygd på nytt med en egen AnimatorController for å følge reglene i VRChat.",
     "bb09307896f0f409": "- Innstillingene ble flyttet til en dialogboks, og automatisk korrigering av Base-laget ble lagt til.",

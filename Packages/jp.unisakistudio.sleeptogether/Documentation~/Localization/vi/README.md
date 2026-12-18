@@ -1,6 +1,6 @@
 # Sleep Together
 
-2.0.0 · Chưa phát hành
+2.0.0 · 2026-12-18
 
 Trong VRChat, tối đa hai người bạn có thể nằm cạnh bạn, mỗi bên một người. Có 13 hoạt ảnh dùng chung cho 9 tư thế của bạn và 5 tư thế của khách ở mỗi bên. Khách không cần cài công cụ này.
 

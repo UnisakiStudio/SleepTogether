@@ -1,6 +1,6 @@
 # Sleep Together
 
-2.0.0 · Henüz yayımlanmadı
+2.0.0 · 2026-12-18
 
 VRChat’te iki arkadaşınız yanınıza uzanabilir, biri sağınıza, diğeri solunuza. Size ait 9 poz ile her iki yandaki konuklar için sunulan 5’er poz toplam 13 animasyonu paylaşır. Konukların aracı yüklemesi gerekmez.
 

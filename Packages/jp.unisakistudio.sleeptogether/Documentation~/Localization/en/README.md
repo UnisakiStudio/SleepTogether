@@ -1,6 +1,6 @@
 # Sleep Together
 
-2.0.0 · Unreleased
+2.0.0 · 2026-12-18
 
 In VRChat, up to two friends can lie down beside you, one on each side. The 9 poses for you and 5 per side for guests share 13 animations. Guests can join without installing the tool.
 

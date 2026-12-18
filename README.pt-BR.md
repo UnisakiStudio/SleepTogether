@@ -1,6 +1,6 @@
 # Sleep Together
 
-2.0.0 · Ainda não lançado
+2.0.0 · 2026-12-18
 
 No VRChat, até dois amigos podem se deitar ao seu lado, um de cada lado. Suas 9 poses e as 5 de cada lado para os convidados compartilham 13 animações. Os convidados podem participar sem instalar a ferramenta.
 

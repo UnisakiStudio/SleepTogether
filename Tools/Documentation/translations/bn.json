@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "source_sha256": "7cf2d5013c948027fef245c5a747582a030b06f5f4f406b3817d246ff678f41c",
+  "source_sha256": "521ccdab0c23ab5116ada4502480d2abd762083f04951b3acf4daef4489e0087",
   "translator": "AI contextual translation",
   "translations": {
     "d10b39be88a3892e": "# Sleep Together",
-    "49891a267751e009": "2.0.0 · এখনও প্রকাশিত হয়নি",
+    "2098f463d2033f8f": "2.0.0 · 2026-12-18",
     "0ccecc1caefc617d": "VRChat-এ আপনার দুই পাশে একজন করে বন্ধু শুতে পারেন। আপনার 9টি ও অতিথিদের প্রতি পাশের 5টি ভঙ্গির জন্য মোট 13টি অ্যানিমেশন ব্যবহার করা হয়। অতিথিদের টুলটি ইনস্টল করতে হয় না।",
     "8d1a87061e3c580f": "## ব্যবহার ও পরিবর্তনের ইতিহাস",
     "2d5955672b0acc3e": "- [README: ইনস্টল, হালনাগাদ ও সেটিংস](Packages/jp.unisakistudio.sleeptogether/README.md)\n- [পরিবর্তনের ইতিহাস](Packages/jp.unisakistudio.sleeptogether/CHANGELOG.md)\n- [BOOTH পণ্যের পৃষ্ঠা](https://yunisaki.booth.pm/items/3670993)",
@@ -63,7 +63,6 @@
     "b84d4589ddb0d9eb": "VN3 লাইসেন্স দিয়ে তৈরি ব্যবহারের শর্তে সম্মত হয়ে তবেই এই পণ্য ব্যবহার করুন।",
     "81a84c9b144974ac": "- [日本語 · PDF](Documents/%E6%B7%BB%E3%81%84%E5%AF%9D%E3%83%84%E3%83%BC%E3%83%AB%E5%88%A9%E7%94%A8%E8%A6%8F%E7%B4%84%EF%BC%88%E6%97%A5%E6%9C%AC%E8%AA%9E%E7%89%88%EF%BC%89.pdf)\n- [English · PDF](Documents/SleepTogetherTermsOfUse%28English%29.pdf)",
     "3e9e4ae5e303de21": "# পরিবর্তনের ইতিহাস",
-    "035ff73d93a3d21f": "## [2.0.0] - এখনও প্রকাশিত হয়নি",
     "5eb8e3a53a8cce59": "- VPM ও Unisaki Posing System-এর সমর্থন যোগ করা হয়েছে। ইন্টিগ্রেশন প্রিফ্যাবের GUID একই রাখা হয়েছে। ইন্টারফেস ও নির্দেশিকা 30টি ভাষায় রয়েছে।",
     "ea4f2e0697a8b4d4": "- VRChat-এর নিয়ম মেনে নিজস্ব AnimatorController দিয়ে Base লেয়ারটি নতুন করে তৈরি করা হয়েছে।",
     "bb09307896f0f409": "- সেটিংস একটি ডায়ালগে সরিয়ে নেওয়া হয়েছে এবং Base লেয়ার স্বয়ংক্রিয়ভাবে ঠিক করার সুবিধা যোগ করা হয়েছে।",

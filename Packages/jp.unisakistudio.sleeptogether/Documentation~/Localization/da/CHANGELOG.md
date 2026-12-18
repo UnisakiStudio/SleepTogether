@@ -1,6 +1,6 @@
 # Ændringshistorik
 
-## [2.0.0] - Ikke udgivet endnu
+## [2.0.0] - 2026-12-18
 
 - Der er tilføjet understøttelse af VPM og Unisaki Posing System. Integrationsprefabs beholder deres GUID'er. Brugerfladen og vejledningerne findes på 30 sprog.
 

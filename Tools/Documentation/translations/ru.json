@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "source_sha256": "7cf2d5013c948027fef245c5a747582a030b06f5f4f406b3817d246ff678f41c",
+  "source_sha256": "521ccdab0c23ab5116ada4502480d2abd762083f04951b3acf4daef4489e0087",
   "translator": "AI contextual translation",
   "translations": {
     "d10b39be88a3892e": "# Sleep Together",
-    "49891a267751e009": "2.0.0 · Готовится к выпуску",
+    "2098f463d2033f8f": "2.0.0 · 2026-12-18",
     "0ccecc1caefc617d": "В VRChat рядом с вами могут лечь двое друзей, по одному с каждой стороны. Для ваших 9 поз и 5 поз для гостей с каждой стороны используются 13 анимаций. Гостям не требуется установка инструмента.",
     "8d1a87061e3c580f": "## Руководство и история изменений",
     "2d5955672b0acc3e": "- [README: установка, обновление и настройка](Packages/jp.unisakistudio.sleeptogether/README.md)\n- [История изменений](Packages/jp.unisakistudio.sleeptogether/CHANGELOG.md)\n- [Страница товара на BOOTH](https://yunisaki.booth.pm/items/3670993)",
@@ -63,7 +63,6 @@
     "b84d4589ddb0d9eb": "Используйте этот товар только после принятия условий использования, составленных на основе лицензии VN3.",
     "81a84c9b144974ac": "- [日本語 · PDF](Documents/%E6%B7%BB%E3%81%84%E5%AF%9D%E3%83%84%E3%83%BC%E3%83%AB%E5%88%A9%E7%94%A8%E8%A6%8F%E7%B4%84%EF%BC%88%E6%97%A5%E6%9C%AC%E8%AA%9E%E7%89%88%EF%BC%89.pdf)\n- [English · PDF](Documents/SleepTogetherTermsOfUse%28English%29.pdf)",
     "3e9e4ae5e303de21": "# История изменений",
-    "035ff73d93a3d21f": "## [2.0.0] - Готовится к выпуску",
     "5eb8e3a53a8cce59": "- Добавлена поддержка VPM и Unisaki Posing System. GUID префабов интеграции сохранены. Интерфейс и руководства доступны на 30 языках.",
     "ea4f2e0697a8b4d4": "- Слой Base создан заново на основе собственного AnimatorController в соответствии с правилами VRChat.",
     "bb09307896f0f409": "- Настройки перенесены в диалоговое окно. Добавлено автоматическое исправление слоя Base.",

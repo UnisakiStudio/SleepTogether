@@ -1,6 +1,6 @@
 # Sleep Together
 
-2.0.0 · Non publié
+2.0.0 · 2026-12-18
 
 Dans VRChat, deux amis peuvent s’allonger à vos côtés, un de chaque côté. Vos 9 poses et les 5 poses de chaque côté pour vos invités utilisent 13 animations. Vos invités peuvent vous rejoindre sans installer l’outil.
 

@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "source_sha256": "7cf2d5013c948027fef245c5a747582a030b06f5f4f406b3817d246ff678f41c",
+  "source_sha256": "521ccdab0c23ab5116ada4502480d2abd762083f04951b3acf4daef4489e0087",
   "translator": "AI contextual translation",
   "translations": {
     "d10b39be88a3892e": "# Sleep Together",
-    "49891a267751e009": "2.0.0 · Nog niet uitgebracht",
+    "2098f463d2033f8f": "2.0.0 · 2026-12-18",
     "0ccecc1caefc617d": "In VRChat kunnen twee vrienden naast je komen liggen, één aan elke kant. Jouw 9 houdingen en de 5 houdingen per kant voor gasten gebruiken samen 13 animaties. Gasten hoeven het hulpmiddel niet te installeren.",
     "8d1a87061e3c580f": "## Handleiding en wijzigingsgeschiedenis",
     "2d5955672b0acc3e": "- [README: installatie, bijwerken en instellingen](Packages/jp.unisakistudio.sleeptogether/README.md)\n- [Wijzigingsgeschiedenis](Packages/jp.unisakistudio.sleeptogether/CHANGELOG.md)\n- [BOOTH-productpagina](https://yunisaki.booth.pm/items/3670993)",
@@ -63,7 +63,6 @@
     "b84d4589ddb0d9eb": "Gebruik dit product alleen als je akkoord gaat met de gebruiksvoorwaarden, die met de VN3-licentie zijn opgesteld.",
     "81a84c9b144974ac": "- [日本語 · PDF](Documents/%E6%B7%BB%E3%81%84%E5%AF%9D%E3%83%84%E3%83%BC%E3%83%AB%E5%88%A9%E7%94%A8%E8%A6%8F%E7%B4%84%EF%BC%88%E6%97%A5%E6%9C%AC%E8%AA%9E%E7%89%88%EF%BC%89.pdf)\n- [English · PDF](Documents/SleepTogetherTermsOfUse%28English%29.pdf)",
     "3e9e4ae5e303de21": "# Wijzigingsgeschiedenis",
-    "035ff73d93a3d21f": "## [2.0.0] - Nog niet uitgebracht",
     "5eb8e3a53a8cce59": "- Ondersteuning voor VPM en Unisaki Posing System toegevoegd. De integratieprefabs behouden hun GUID's. De interface en handleidingen zijn beschikbaar in 30 talen.",
     "ea4f2e0697a8b4d4": "- De Base-laag is opnieuw opgebouwd met een eigen AnimatorController volgens de regels van VRChat.",
     "bb09307896f0f409": "- De instellingen staan in een dialoogvenster. De Base-laag kan automatisch worden gecorrigeerd.",

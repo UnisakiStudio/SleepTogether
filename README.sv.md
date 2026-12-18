@@ -1,6 +1,6 @@
 # Sleep Together
 
-2.0.0 · Ännu inte utgiven
+2.0.0 · 2026-12-18
 
 I VRChat kan två vänner lägga sig bredvid dig, en på varje sida. Dina 9 poser och gästernas 5 poser per sida delar på 13 animationer. Gästerna behöver inte installera verktyget.
 

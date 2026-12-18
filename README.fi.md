@@ -1,6 +1,6 @@
 # Sleep Together
 
-2.0.0 · Ei vielä julkaistu
+2.0.0 · 2026-12-18
 
 VRChatissa viereesi voi asettua makuulle kaksi ystävää, yksi kummallekin puolelle. Omat 9 asentoasi ja vieraiden 5 asentoa kummallakin puolella käyttävät yhteensä 13 animaatiota. Vieraiden ei tarvitse asentaa työkalua.
 

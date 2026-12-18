@@ -1,10 +1,10 @@
 {
   "schema": 1,
-  "source_sha256": "7cf2d5013c948027fef245c5a747582a030b06f5f4f406b3817d246ff678f41c",
+  "source_sha256": "521ccdab0c23ab5116ada4502480d2abd762083f04951b3acf4daef4489e0087",
   "translator": "AI contextual translation",
   "translations": {
     "d10b39be88a3892e": "# Sleep Together",
-    "49891a267751e009": "2.0.0 · 尚未发布",
+    "2098f463d2033f8f": "2.0.0 · 2026-12-18",
     "0ccecc1caefc617d": "在 VRChat 中，你的左右两侧可以各躺一位朋友。你可以为自己选择 9 种睡姿，为左右两侧的朋友各选择 5 种睡姿，共用 13 个动画。朋友无需安装本工具。",
     "8d1a87061e3c580f": "## 使用说明与更新记录",
     "2d5955672b0acc3e": "- [README：安装、更新与设置](Packages/jp.unisakistudio.sleeptogether/README.md)\n- [更新记录](Packages/jp.unisakistudio.sleeptogether/CHANGELOG.md)\n- [BOOTH商品页面](https://yunisaki.booth.pm/items/3670993)",
@@ -63,7 +63,6 @@
     "b84d4589ddb0d9eb": "请在同意使用VN3许可证模板制定的使用条款后，再使用本商品。",
     "81a84c9b144974ac": "- [日本語 · PDF](Documents/%E6%B7%BB%E3%81%84%E5%AF%9D%E3%83%84%E3%83%BC%E3%83%AB%E5%88%A9%E7%94%A8%E8%A6%8F%E7%B4%84%EF%BC%88%E6%97%A5%E6%9C%AC%E8%AA%9E%E7%89%88%EF%BC%89.pdf)\n- [English · PDF](Documents/SleepTogetherTermsOfUse%28English%29.pdf)",
     "3e9e4ae5e303de21": "# 更新记录",
-    "035ff73d93a3d21f": "## [2.0.0] - 尚未发布",
     "5eb8e3a53a8cce59": "- 新增对 VPM 和 Unisaki Posing System 的支持。联动预制件沿用原 GUID。界面和说明书支持 30 种语言。",
     "ea4f2e0697a8b4d4": "- 为遵守 VRChat 的规定，使用原创 AnimatorController 重建了 Base 层。",
     "bb09307896f0f409": "- 改用对话框进行设置，新增自动修复 Base 层的功能。",

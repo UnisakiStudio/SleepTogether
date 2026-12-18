@@ -1,6 +1,6 @@
 # Sleep Together
 
-2.0.0 · Belum dirilis
+2.0.0 · 2026-12-18
 
 Di VRChat, dua teman bisa berbaring di samping Anda, satu di setiap sisi. Ada 13 animasi yang digunakan bersama untuk 9 pose Anda dan 5 pose tamu di tiap sisi. Tamu dapat bergabung tanpa memasang alat ini.
 
