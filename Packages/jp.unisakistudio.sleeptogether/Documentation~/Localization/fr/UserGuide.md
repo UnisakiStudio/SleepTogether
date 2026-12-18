@@ -12,8 +12,8 @@ Dans VRChat, deux amis peuvent s’allonger à vos côtés, un de chaque côté.
 1. Sauvegardez tout le projet Unity et travaillez sur une copie.
 2. Si vous avez ajouté l’outil directement dans l’ancienne fenêtre de configuration, retirez les anciens réglages de l’avatar et enregistrez la scène. Si vous avez utilisé le prefab d’intégration, laissez-le en place.
 3. Si vous utilisez Kawaii Posing, mettez-le d’abord à jour vers la version 3.2.1 ou ultérieure avec ALCOM ou VCC.
-4. Importez le programme d’installation comme indiqué ci-dessous. S’il détecte l’ancienne version, vérifiez le dossier `Assets/UniSakiStudio/SleepTogether` et le fichier `SleepTogether.meta` situé à côté. La présence de fichiers personnels ou modifiés bloque le déplacement.
-5. Avec votre accord, le programme met `UserGeneratedData` à l’abri dans `Assets/UniSakiStudio/SleepTogether_UserGeneratedData` si ce dossier existe. Il déplace ensuite l’ancien dossier et son fichier .meta dans la Corbeille, puis ajoute la nouvelle version. Si vous annulez, les anciennes données restent intactes.
+4. Importez le programme d’installation comme indiqué ci-dessous. Dans « Migration depuis l’ancienne version », vérifiez le nom du produit et, le cas échéant, la destination des données de votre avatar. La migration s’arrête si des fichiers ajoutés ou modifiés sont détectés.
+5. Avec votre accord, le programme met `UserGeneratedData` à l’abri dans `Assets/UniSakiStudio/SleepTogether_UserGeneratedData` si ce dossier existe. Il déplace ensuite l’ancien dossier `Assets/UniSakiStudio/SleepTogether` et son fichier `SleepTogether.meta` dans la Corbeille, puis ajoute la nouvelle version. Si vous annulez, les anciennes données restent intactes.
 
 Le prefab d’intégration et son remplaçant partagent le même GUID. Des références peuvent être temporairement rompues. N’écrasez ni les scènes ni les prefabs tant que l’installation n’est pas terminée et que les emplacements et les références d’origine ne sont pas rétablis. Inutile d’ajouter à nouveau un prefab déjà en place.
 

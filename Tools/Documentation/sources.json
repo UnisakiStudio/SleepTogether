@@ -51,14 +51,14 @@
       "product": "SleepTogether",
       "kind": "readme",
       "source": "SleepTogether/Packages/jp.unisakistudio.sleeptogether/README.md",
-      "source_sha256": "7a0eac3c9a9a00f8a200e623c7cdc722232be85f613cd4924e39cca7f75632b5",
+      "source_sha256": "9a3c478ae242680cefc5aaacca95fa06f61eeae61598c302244df97eb78280e0",
       "blocks": [
         "d10b39be88a3892e",
         "49891a267751e009",
         "0ccecc1caefc617d",
         "49ba294bb8278d25",
         "014aae827a3bded4",
-        "91328f777d08b48f",
+        "bba5585903b90cf2",
         "5eca4cad00ccf3ce",
         "e365c0379b008026",
         "1d987fab7f6dec69",
@@ -140,14 +140,14 @@
       "product": "SleepTogether",
       "kind": "guide",
       "source": "SleepTogether/Packages/jp.unisakistudio.sleeptogether/README.md",
-      "source_sha256": "7a0eac3c9a9a00f8a200e623c7cdc722232be85f613cd4924e39cca7f75632b5",
+      "source_sha256": "9a3c478ae242680cefc5aaacca95fa06f61eeae61598c302244df97eb78280e0",
       "blocks": [
         "d10b39be88a3892e",
         "49891a267751e009",
         "0ccecc1caefc617d",
         "49ba294bb8278d25",
         "014aae827a3bded4",
-        "91328f777d08b48f",
+        "bba5585903b90cf2",
         "5eca4cad00ccf3ce",
         "e365c0379b008026",
         "1d987fab7f6dec69",
@@ -274,9 +274,9 @@
         "SleepTogether/guide"
       ]
     },
-    "91328f777d08b48f": {
+    "bba5585903b90cf2": {
       "language": "ja",
-      "text": "1. Unityプロジェクト全体をバックアップし、コピーで作業します。\n2. 旧版の設定画面から直接導入した場合は、アバターから旧設定を外してシーンを保存します。連携用Prefabを配置した場合は、元の配置を残します。\n3. 可愛いポーズツールを併用する場合は、ALCOMまたはVCCで先に3.2.1以降に更新します。\n4. 下の導入手順でパッケージの追加を承認し、「旧版の移行」が表示されたら、旧フォルダー`Assets/UniSakiStudio/SleepTogether`と隣の`SleepTogether.meta`を確認します。自作ファイルや変更されたファイルが見つかると、移動は中止されます。\n5. 「ごみ箱へ移動」を選ぶと、旧フォルダー内の`UserGeneratedData`は先に`Assets/UniSakiStudio/SleepTogether_UserGeneratedData`に移され、アバターからの参照が保たれます。その後、旧フォルダーと.metaがごみ箱に移され、新版の追加が始まります。「キャンセル」を選ぶと旧データを残して中止します。",
+      "text": "1. Unityプロジェクト全体をバックアップし、コピーで作業します。\n2. 旧版の設定画面から直接導入した場合は、アバターから旧設定を外してシーンを保存します。連携用Prefabを配置した場合は、元の配置を残します。\n3. 可愛いポーズツールを併用する場合は、ALCOMまたはVCCで先に3.2.1以降に更新します。\n4. 下の手順でパッケージの追加を承認します。「旧版の移行」が表示されたら、商品名を確認します。アバター用のデータがある場合は移動先も確認します。追加・変更したファイルが見つかると、移行は中止されます。\n5. 「ごみ箱へ移動」を選ぶと、旧フォルダー内に`UserGeneratedData`がある場合は、先に`Assets/UniSakiStudio/SleepTogether_UserGeneratedData`に移され、アバターからの参照が保たれます。その後、旧フォルダー`Assets/UniSakiStudio/SleepTogether`と`SleepTogether.meta`がごみ箱に移され、新版の追加が始まります。「キャンセル」を選ぶと旧データを残して中止します。",
       "invariant": false,
       "contexts": [
         "SleepTogether/readme",
@@ -870,5 +870,5 @@
       ]
     }
   },
-  "source_sha256": "0e05573278c2d2a4cbb201142d821d77219011720eee10c316707c17cc13aa75"
+  "source_sha256": "7cf2d5013c948027fef245c5a747582a030b06f5f4f406b3817d246ff678f41c"
 }

@@ -12,8 +12,8 @@ In VRChat kunnen twee vrienden naast je komen liggen, één aan elke kant. Jouw 
 1. Maak een back-up van het hele Unity-project en werk in een kopie.
 2. Heb je de tool rechtstreeks via het oude instellingenvenster toegevoegd, verwijder dan de oude instellingen van de avatar en sla de scène op. Laat een eerder geplaatste integratieprefab staan.
 3. Gebruik je Kawaii Posing, werk dit dan eerst via ALCOM of VCC bij naar versie 3.2.1 of hoger.
-4. Importeer het installatieprogramma zoals hieronder beschreven. Als het de oude versie herkent, controleer je de map `Assets/UniSakiStudio/SleepTogether` en het bestand `SleepTogether.meta` ernaast. Eigen of gewijzigde bestanden blokkeren de verplaatsing.
-5. Alleen met jouw toestemming verplaatst het programma de map `UserGeneratedData`, als die bestaat, naar `Assets/UniSakiStudio/SleepTogether_UserGeneratedData` om de gegevens te bewaren. Vervolgens verplaatst het de oude map en het bijbehorende .meta-bestand naar de Prullenbak en voegt het de nieuwe versie toe. Bij annuleren blijven de oude gegevens intact.
+4. Importeer het installatieprogramma zoals hieronder beschreven. Controleer in ‘Migreren van de vorige versie’ de productnaam en, als er avatargegevens zijn, ook de doelmap. De migratie stopt als er toegevoegde of gewijzigde bestanden worden gevonden.
+5. Alleen met jouw toestemming verplaatst het programma de map `UserGeneratedData`, als die bestaat, naar `Assets/UniSakiStudio/SleepTogether_UserGeneratedData` om de gegevens te bewaren. Vervolgens verplaatst het de oude map `Assets/UniSakiStudio/SleepTogether` en het bijbehorende bestand `SleepTogether.meta` naar de Prullenbak en voegt het de nieuwe versie toe. Bij annuleren blijven de oude gegevens intact.
 
 De oude integratieprefab en de nieuwe prefab hebben dezelfde GUID. Verwijzingen kunnen tijdelijk wegvallen. Overschrijf geen scènes of prefabs totdat de installatie klaar is en de oorspronkelijke plaatsing en verwijzingen zijn hersteld. Voeg een al geplaatste prefab niet opnieuw toe.
 

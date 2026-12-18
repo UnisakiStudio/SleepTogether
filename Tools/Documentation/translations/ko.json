@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "source_sha256": "0e05573278c2d2a4cbb201142d821d77219011720eee10c316707c17cc13aa75",
+  "source_sha256": "7cf2d5013c948027fef245c5a747582a030b06f5f4f406b3817d246ff678f41c",
   "translator": "AI contextual translation",
   "translations": {
     "d10b39be88a3892e": "# Sleep Together",
@@ -11,7 +11,7 @@
     "c040aee682c09a53": "Unity에서 포즈 도구를 선택하면 Inspector 상단에서 설치된 버전을 확인할 수 있습니다. 사용 방법은 패키지의 README에 정리되어 있습니다.",
     "49ba294bb8278d25": "- [BOOTH 상품 페이지](https://yunisaki.booth.pm/items/3670993)\n- [변경 내역](CHANGELOG.md)",
     "014aae827a3bded4": "## 이전 버전에서 업데이트할 때",
-    "91328f777d08b48f": "1. Unity 프로젝트 전체를 백업하고 복사본에서 작업합니다.\n2. 이전 버전의 설정 창에서 직접 도구를 추가했다면 아바타에서 이전 설정을 제거하고 씬을 저장합니다. 연동용 프리팹을 사용했다면 기존 배치를 유지합니다.\n3. Kawaii Posing도 사용한다면 먼저 ALCOM 또는 VCC에서 3.2.1 이상으로 업데이트합니다.\n4. 아래 절차에 따라 설치 프로그램을 임포트합니다. 이전 버전이 감지되면 기존 폴더 `Assets/UniSakiStudio/SleepTogether`와 그 옆의 `SleepTogether.meta` 파일을 확인합니다. 직접 만든 파일이나 수정된 파일이 발견되면 이동이 중단됩니다.\n5. 동의한 경우에만 설치 프로그램이 `UserGeneratedData` 폴더가 있으면 `Assets/UniSakiStudio/SleepTogether_UserGeneratedData`로 옮겨 보호합니다. 그다음 기존 폴더와 .meta 파일을 휴지통으로 옮기고 새 버전을 추가합니다. 취소하면 기존 데이터가 그대로 유지됩니다.",
+    "bba5585903b90cf2": "1. Unity 프로젝트 전체를 백업하고 복사본에서 작업합니다.\n2. 이전 버전의 설정 창에서 직접 도구를 추가했다면 아바타에서 이전 설정을 제거하고 씬을 저장합니다. 연동용 프리팹을 사용했다면 기존 배치를 유지합니다.\n3. Kawaii Posing도 사용한다면 먼저 ALCOM 또는 VCC에서 3.2.1 이상으로 업데이트합니다.\n4. 아래 절차에 따라 설치 프로그램을 임포트합니다. ‘이전 버전에서 마이그레이션’ 창이 나타나면 상품명을 확인합니다. 아바타용 데이터가 있으면 옮길 위치도 확인합니다. 추가하거나 수정한 파일이 발견되면 이전 작업이 중단됩니다.\n5. 동의한 경우에만 설치 프로그램이 `UserGeneratedData` 폴더가 있으면 `Assets/UniSakiStudio/SleepTogether_UserGeneratedData`로 옮겨 보호합니다. 그다음 기존 폴더 `Assets/UniSakiStudio/SleepTogether`와 파일 `SleepTogether.meta`를 휴지통으로 옮기고 새 버전을 추가합니다. 취소하면 기존 데이터가 그대로 유지됩니다.",
     "5eca4cad00ccf3ce": "기존 연동용 프리팹과 새 프리팹은 GUID가 같아 이전 중에 참조가 일시적으로 끊길 수 있습니다. 설치가 완료되고 원래 배치와 참조가 복구될 때까지 씬이나 프리팹을 덮어쓰지 마세요. 이미 배치한 프리팹은 다시 추가할 필요가 없습니다.",
     "e365c0379b008026": "## 설치 방법",
     "1d987fab7f6dec69": "1. 구매한 ZIP 파일을 풀고 `添い寝ツール.unitypackage` 파일을 Unity로 가져옵니다. 안내에 따라 라이선스와 패키지를 설정합니다.\n2. Hierarchy에서 아바타를 마우스 오른쪽 버튼으로 클릭하고 “Unisaki Studio”에서 “Sleep Together 추가”를 선택합니다. Inspector에서 자세를 미리 본 다음 아바타를 업로드합니다.",

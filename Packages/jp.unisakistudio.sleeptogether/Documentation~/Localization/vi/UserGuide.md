@@ -12,8 +12,8 @@ Trong VRChat, tối đa hai người bạn có thể nằm cạnh bạn, mỗi b
 1. Sao lưu toàn bộ dự án Unity và làm việc trên bản sao.
 2. Nếu bạn đã thêm công cụ trực tiếp qua cửa sổ thiết lập cũ, hãy gỡ thiết lập cũ khỏi avatar rồi lưu cảnh. Nếu đã dùng prefab tích hợp, hãy giữ nguyên vị trí của prefab đó.
 3. Nếu bạn dùng Kawaii Posing, trước tiên hãy cập nhật lên phiên bản 3.2.1 trở lên qua ALCOM hoặc VCC.
-4. Nhập trình cài đặt theo hướng dẫn bên dưới. Nếu phát hiện phiên bản cũ, hãy kiểm tra thư mục `Assets/UniSakiStudio/SleepTogether` và tệp `SleepTogether.meta` bên cạnh. Khi phát hiện tệp tự tạo hoặc đã sửa đổi, trình cài đặt sẽ dừng việc di chuyển.
-5. Chỉ khi bạn đồng ý, trình cài đặt mới chuyển `UserGeneratedData`, nếu có, đến `Assets/UniSakiStudio/SleepTogether_UserGeneratedData` để bảo vệ dữ liệu. Sau đó, thư mục cũ và tệp .meta được chuyển vào Thùng rác trước khi thêm phiên bản mới. Nếu bạn hủy, dữ liệu cũ sẽ được giữ nguyên.
+4. Nhập trình cài đặt theo hướng dẫn bên dưới. Trong cửa sổ “Chuyển từ phiên bản cũ”, hãy kiểm tra tên sản phẩm. Nếu có dữ liệu avatar, hãy kiểm tra cả nơi dữ liệu sẽ được chuyển đến. Quá trình chuyển sẽ dừng nếu phát hiện tệp đã thêm hoặc chỉnh sửa.
+5. Chỉ khi bạn đồng ý, trình cài đặt mới chuyển `UserGeneratedData`, nếu có, đến `Assets/UniSakiStudio/SleepTogether_UserGeneratedData` để bảo vệ dữ liệu. Sau đó, thư mục cũ `Assets/UniSakiStudio/SleepTogether` và tệp `SleepTogether.meta` được chuyển vào Thùng rác trước khi thêm phiên bản mới. Nếu bạn hủy, dữ liệu cũ sẽ được giữ nguyên.
 
 Prefab tích hợp cũ và prefab mới dùng chung GUID nên các tham chiếu có thể tạm thời bị ngắt. Không lưu đè cảnh hoặc prefab cho đến khi cài đặt xong và các vị trí cùng tham chiếu ban đầu được khôi phục. Không thêm lại prefab đã có.
 

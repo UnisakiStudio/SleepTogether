@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "source_sha256": "0e05573278c2d2a4cbb201142d821d77219011720eee10c316707c17cc13aa75",
+  "source_sha256": "7cf2d5013c948027fef245c5a747582a030b06f5f4f406b3817d246ff678f41c",
   "translator": "AI contextual translation",
   "translations": {
     "d10b39be88a3892e": "# Sleep Together",
@@ -11,7 +11,7 @@
     "c040aee682c09a53": "Installerad version visas överst i Inspector när poseverktyget väljs i Unity. Användningen beskrivs i paketets README.",
     "49ba294bb8278d25": "- [Produktsida på BOOTH](https://yunisaki.booth.pm/items/3670993)\n- [Ändringshistorik](CHANGELOG.md)",
     "014aae827a3bded4": "## Uppdatering från tidigare versioner",
-    "91328f777d08b48f": "1. Säkerhetskopiera hela Unity-projektet och arbeta i en kopia.\n2. Om du lade till verktyget direkt via det gamla inställningsfönstret tar du bort de gamla inställningarna från avataren och sparar scenen. Låt en redan placerad integrationsprefab stå kvar.\n3. Om du använder Kawaii Posing uppdaterar du det först till 3.2.1 eller senare i ALCOM eller VCC.\n4. Importera installationsprogrammet enligt nedan. Om det hittar den gamla versionen granskar du mappen `Assets/UniSakiStudio/SleepTogether` och filen `SleepTogether.meta` intill mappen. Egna eller ändrade filer stoppar flytten.\n5. Först när du godkänner flytten sparas `UserGeneratedData`, om den finns, på `Assets/UniSakiStudio/SleepTogether_UserGeneratedData`. Därefter flyttas den gamla mappen och dess .meta-fil till papperskorgen och den nya versionen läggs till. Om du avbryter lämnas dina gamla data oförändrade.",
+    "bba5585903b90cf2": "1. Säkerhetskopiera hela Unity-projektet och arbeta i en kopia.\n2. Om du lade till verktyget direkt via det gamla inställningsfönstret tar du bort de gamla inställningarna från avataren och sparar scenen. Låt en redan placerad integrationsprefab stå kvar.\n3. Om du använder Kawaii Posing uppdaterar du det först till 3.2.1 eller senare i ALCOM eller VCC.\n4. Importera installationsprogrammet enligt nedan. Kontrollera produktnamnet i ”Migrera från föregående version”. Om det finns avatardata kontrollerar du även vart de ska flyttas. Migreringen avbryts om programmet hittar tillagda eller ändrade filer.\n5. Först när du godkänner flytten sparas `UserGeneratedData`, om den finns, på `Assets/UniSakiStudio/SleepTogether_UserGeneratedData`. Därefter flyttas den gamla mappen `Assets/UniSakiStudio/SleepTogether` och filen `SleepTogether.meta` till papperskorgen och den nya versionen läggs till. Om du avbryter lämnas dina gamla data oförändrade.",
     "5eca4cad00ccf3ce": "Den gamla integrationsprefaben och den nya har samma GUID. Referenser kan tillfälligt sluta fungera. Skriv inte över scener eller prefaber förrän installationen är klar och ursprungliga placeringar och referenser har återställts. Lägg inte till en redan placerad prefab igen.",
     "e365c0379b008026": "## Installation",
     "1d987fab7f6dec69": "1. Packa upp ZIP-filen du köpt och importera `添い寝ツール.unitypackage` i Unity. Följ anvisningarna för att konfigurera licens och paket.\n2. Högerklicka på avataren i Hierarchy och välj “Lägg till Sleep Together” under “Unisaki Studio”. Förhandsgranska poserna i Inspector innan du laddar upp avataren.",

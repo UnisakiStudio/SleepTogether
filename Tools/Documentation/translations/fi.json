@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "source_sha256": "0e05573278c2d2a4cbb201142d821d77219011720eee10c316707c17cc13aa75",
+  "source_sha256": "7cf2d5013c948027fef245c5a747582a030b06f5f4f406b3817d246ff678f41c",
   "translator": "AI contextual translation",
   "translations": {
     "d10b39be88a3892e": "# Sleep Together",
@@ -11,7 +11,7 @@
     "c040aee682c09a53": "Asennetun version näet Inspectorin yläosasta, kun valitset asentotyökalun Unityssa. Käyttöohjeet ovat paketin README-tiedostossa.",
     "49ba294bb8278d25": "- [BOOTH-tuotesivu](https://yunisaki.booth.pm/items/3670993)\n- [Muutosloki](CHANGELOG.md)",
     "014aae827a3bded4": "## Päivittäminen vanhemmasta versiosta",
-    "91328f777d08b48f": "1. Varmuuskopioi koko Unity-projekti ja työskentele kopiossa.\n2. Jos lisäsit työkalun suoraan vanhan asetusikkunan kautta, poista avatarista vanhat asetukset ja tallenna kohtaus. Jos käytit integraatioprefabia, jätä se paikalleen.\n3. Jos käytät Kawaii Posingia, päivitä se ensin ALCOMissa tai VCC:ssä versioon 3.2.1 tai uudempaan.\n4. Tuo asennusohjelma alla kuvatulla tavalla. Jos se löytää vanhan version, tarkista kansio `Assets/UniSakiStudio/SleepTogether` ja sen vieressä oleva tiedosto `SleepTogether.meta`. Omat tai muokatut tiedostot estävät siirron.\n5. Vain luvallasi asennusohjelma siirtää kansion `UserGeneratedData`, jos se on olemassa, talteen sijaintiin `Assets/UniSakiStudio/SleepTogether_UserGeneratedData`. Sen jälkeen se siirtää vanhan kansion ja sen .meta-tiedoston roskakoriin ja lisää uuden version. Jos peruutat, vanhat tiedot säilyvät ennallaan.",
+    "bba5585903b90cf2": "1. Varmuuskopioi koko Unity-projekti ja työskentele kopiossa.\n2. Jos lisäsit työkalun suoraan vanhan asetusikkunan kautta, poista avatarista vanhat asetukset ja tallenna kohtaus. Jos käytit integraatioprefabia, jätä se paikalleen.\n3. Jos käytät Kawaii Posingia, päivitä se ensin ALCOMissa tai VCC:ssä versioon 3.2.1 tai uudempaan.\n4. Tuo asennusohjelma alla kuvatulla tavalla. Tarkista tuotteen nimi ikkunassa ”Siirtyminen aiemmasta versiosta”. Jos avatarin tietoja on, tarkista myös niiden kohdekansio. Siirto keskeytyy, jos ohjelma löytää lisättyjä tai muokattuja tiedostoja.\n5. Vain luvallasi asennusohjelma siirtää kansion `UserGeneratedData`, jos se on olemassa, talteen sijaintiin `Assets/UniSakiStudio/SleepTogether_UserGeneratedData`. Sen jälkeen se siirtää vanhan kansion `Assets/UniSakiStudio/SleepTogether` ja tiedoston `SleepTogether.meta` roskakoriin ja lisää uuden version. Jos peruutat, vanhat tiedot säilyvät ennallaan.",
     "5eca4cad00ccf3ce": "Vanhan integraatioprefabin ja uuden prefabin GUID on sama. Viittaukset voivat tilapäisesti katketa. Älä korvaa kohtauksia tai prefabeja ennen kuin asennus on valmis ja alkuperäiset sijainnit ja viittaukset ovat palautuneet. Älä lisää jo paikallaan olevaa prefabia uudelleen.",
     "e365c0379b008026": "## Asennus",
     "1d987fab7f6dec69": "1. Pura ostamasi ZIP-tiedosto ja tuo `添い寝ツール.unitypackage` Unityyn. Määritä lisenssi ja paketit ohjeiden mukaan.\n2. Napsauta avataria hiiren kakkospainikkeella Hierarchy-ikkunassa. Valitse kohdasta “Unisaki Studio” toiminto “Lisää Sleep Together”. Esikatsele asennot Inspectorissa ennen avatarin lataamista palveluun.",

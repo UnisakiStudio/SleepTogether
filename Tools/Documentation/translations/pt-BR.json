@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "source_sha256": "0e05573278c2d2a4cbb201142d821d77219011720eee10c316707c17cc13aa75",
+  "source_sha256": "7cf2d5013c948027fef245c5a747582a030b06f5f4f406b3817d246ff678f41c",
   "translator": "AI contextual translation",
   "translations": {
     "d10b39be88a3892e": "# Sleep Together",
@@ -11,7 +11,7 @@
     "c040aee682c09a53": "A versão instalada aparece no topo do Inspector ao selecionar a ferramenta de poses no Unity. As instruções estão reunidas no README do pacote.",
     "49ba294bb8278d25": "- [Página do produto na BOOTH](https://yunisaki.booth.pm/items/3670993)\n- [Histórico de alterações](CHANGELOG.md)",
     "014aae827a3bded4": "## Atualizar versões anteriores",
-    "91328f777d08b48f": "1. Faça um backup de todo o projeto do Unity e trabalhe em uma cópia.\n2. Se você adicionou a ferramenta diretamente pela antiga janela de configuração, remova as configurações antigas do avatar e salve a cena. Se usou o prefab de integração, deixe-o no lugar.\n3. Se usar o Kawaii Posing, atualize-o primeiro para a versão 3.2.1 ou posterior pelo ALCOM ou VCC.\n4. Importe o instalador conforme indicado abaixo. Se ele detectar a versão antiga, confira a pasta `Assets/UniSakiStudio/SleepTogether` e o arquivo `SleepTogether.meta` ao lado dela. Se encontrar arquivos próprios ou modificados, o instalador interromperá a transferência.\n5. Somente com a sua autorização o instalador move `UserGeneratedData`, se existir, para `Assets/UniSakiStudio/SleepTogether_UserGeneratedData` para proteger os dados. Em seguida, move a pasta antiga e o arquivo .meta para a Lixeira e adiciona a nova versão. Se você cancelar, os dados antigos permanecerão intactos.",
+    "bba5585903b90cf2": "1. Faça um backup de todo o projeto do Unity e trabalhe em uma cópia.\n2. Se você adicionou a ferramenta diretamente pela antiga janela de configuração, remova as configurações antigas do avatar e salve a cena. Se usou o prefab de integração, deixe-o no lugar.\n3. Se usar o Kawaii Posing, atualize-o primeiro para a versão 3.2.1 ou posterior pelo ALCOM ou VCC.\n4. Importe o instalador conforme indicado abaixo. Em “Migrar da versão anterior”, confira o nome do produto e, se houver dados do avatar, o destino deles. A migração será interrompida se forem detectados arquivos adicionados ou modificados.\n5. Somente com a sua autorização o instalador move `UserGeneratedData`, se existir, para `Assets/UniSakiStudio/SleepTogether_UserGeneratedData` para proteger os dados. Em seguida, move a pasta antiga `Assets/UniSakiStudio/SleepTogether` e o arquivo `SleepTogether.meta` para a Lixeira e adiciona a nova versão. Se você cancelar, os dados antigos permanecerão intactos.",
     "5eca4cad00ccf3ce": "O prefab de integração antigo e o novo têm o mesmo GUID. As referências podem ficar indisponíveis temporariamente. Não sobrescreva cenas ou prefabs até que a instalação termine e as posições e referências originais sejam restauradas. Não adicione novamente um prefab já posicionado.",
     "e365c0379b008026": "## Instalação",
     "1d987fab7f6dec69": "1. Extraia o ZIP adquirido e importe `添い寝ツール.unitypackage` no Unity. Siga as instruções para configurar a licença e os pacotes.\n2. Em Hierarchy, clique com o botão direito no avatar e selecione “Adicionar Sleep Together” em “Unisaki Studio”. Confira a prévia das poses no Inspector antes de enviar o avatar.",

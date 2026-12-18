@@ -12,8 +12,8 @@ In VRChat können sich bis zu zwei Freunde neben dich legen, einer auf jeder Sei
 1. Sichere dein gesamtes Unity-Projekt und arbeite mit einer Kopie.
 2. Hast du das Tool direkt über das alte Einrichtungsfenster hinzugefügt, entferne die alten Einstellungen vom Avatar und speichere die Szene. Lass ein bereits platziertes Integrations-Prefab an seinem Platz.
 3. Falls du Kawaii Posing nutzt, aktualisiere es zuerst in ALCOM oder VCC auf 3.2.1 oder höher.
-4. Importiere das Installationsprogramm wie unten beschrieben. Erkennt es die alte Version, prüfe den Ordner `Assets/UniSakiStudio/SleepTogether` und die danebenliegende Datei `SleepTogether.meta`. Bei selbst erstellten oder geänderten Dateien wird der Vorgang gestoppt.
-5. Nur mit deiner Zustimmung wird `UserGeneratedData`, falls vorhanden, zur Sicherung nach `Assets/UniSakiStudio/SleepTogether_UserGeneratedData` verschoben. Anschließend verschiebt das Installationsprogramm den alten Ordner und die .meta-Datei in den Papierkorb und fügt die neue Version hinzu. Beim Abbrechen bleiben die alten Daten erhalten.
+4. Importiere das Installationsprogramm wie unten beschrieben. Prüfe im Dialog „Migration von der Vorversion“ den Produktnamen und bei vorhandenen Avatardaten auch deren Zielordner. Die Migration stoppt, wenn hinzugefügte oder geänderte Dateien gefunden werden.
+5. Nur mit deiner Zustimmung wird `UserGeneratedData`, falls vorhanden, zur Sicherung nach `Assets/UniSakiStudio/SleepTogether_UserGeneratedData` verschoben. Anschließend verschiebt das Installationsprogramm den alten Ordner `Assets/UniSakiStudio/SleepTogether` und die Datei `SleepTogether.meta` in den Papierkorb und fügt die neue Version hinzu. Beim Abbrechen bleiben die alten Daten erhalten.
 
 Das bisherige Integrations-Prefab und das neue Prefab haben dieselbe GUID. Verweise können vorübergehend fehlen. Überschreibe Szenen oder Prefabs erst, wenn die Installation abgeschlossen ist und die ursprüngliche Platzierung und alle Verweise wiederhergestellt sind. Füge vorhandene Prefabs nicht erneut hinzu.
 

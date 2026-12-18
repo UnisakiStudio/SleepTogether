@@ -1,6 +1,6 @@
 {
   "schema": 1,
-  "source_sha256": "0e05573278c2d2a4cbb201142d821d77219011720eee10c316707c17cc13aa75",
+  "source_sha256": "7cf2d5013c948027fef245c5a747582a030b06f5f4f406b3817d246ff678f41c",
   "translator": "AI contextual translation",
   "translations": {
     "d10b39be88a3892e": "# Sleep Together",
@@ -11,7 +11,7 @@
     "c040aee682c09a53": "To check the installed version, select the posing tool in Unity and look at the top of its Inspector. Instructions are in the package README.",
     "49ba294bb8278d25": "- [BOOTH product page](https://yunisaki.booth.pm/items/3670993)\n- [Changelog](CHANGELOG.md)",
     "014aae827a3bded4": "## Updating from an earlier version",
-    "91328f777d08b48f": "1. Back up your entire Unity project and work on a copy.\n2. If you added the tool directly through the old setup window, remove the old settings from the avatar and save the scene. If you used the integration prefab, leave it in place.\n3. If you use Kawaii Posing, update it to 3.2.1 or later in ALCOM or VCC first.\n4. Import the installer as described below. If it detects the old version, check the folder `Assets/UniSakiStudio/SleepTogether` and the adjacent file `SleepTogether.meta`. If the installer finds custom or modified files, it stops the move.\n5. Only with your approval does the installer move `UserGeneratedData`, if present, to `Assets/UniSakiStudio/SleepTogether_UserGeneratedData` for safekeeping. It then moves the old folder and its .meta file to the Recycle Bin before adding the new version. Cancel to leave the old data in place.",
+    "bba5585903b90cf2": "1. Back up your entire Unity project and work on a copy.\n2. If you added the tool directly through the old setup window, remove the old settings from the avatar and save the scene. If you used the integration prefab, leave it in place.\n3. If you use Kawaii Posing, update it to 3.2.1 or later in ALCOM or VCC first.\n4. Import the installer as described below. When “Migrate from the previous version” appears, check the product name and, if you have avatar data, its destination. Migration stops if the installer finds files you’ve added or modified.\n5. Select “Move to Recycle Bin”. If `UserGeneratedData` exists, the installer moves it to `Assets/UniSakiStudio/SleepTogether_UserGeneratedData` first to preserve your avatar’s references. It then moves the old folder `Assets/UniSakiStudio/SleepTogether` and its accompanying file `SleepTogether.meta` to the Recycle Bin and installs the new version. Select “Cancel” to leave the old data in place.",
     "5eca4cad00ccf3ce": "The old integration prefab and its replacement share a GUID. References may temporarily break during migration. Do not overwrite scenes or prefabs until installation is complete and the original placement and references are restored. Skip adding any prefab already in place.",
     "e365c0379b008026": "## Installation",
     "1d987fab7f6dec69": "1. Extract your purchase ZIP and import `添い寝ツール.unitypackage` into Unity. Follow the prompts to set up the license and packages.\n2. Right-click the avatar in the Hierarchy. Under “Unisaki Studio”, select “Add Sleep Together”. Preview the poses in the Inspector before uploading your avatar.",

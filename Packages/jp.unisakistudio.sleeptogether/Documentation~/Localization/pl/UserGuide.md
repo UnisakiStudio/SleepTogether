@@ -12,8 +12,8 @@ W VRChat mogą się obok ciebie położyć dwie osoby, po jednej z każdej stron
 1. Utwórz kopię zapasową całego projektu Unity i pracuj na kopii.
 2. Jeśli narzędzie dodano bezpośrednio przez stare okno konfiguracji, usuń stare ustawienia z awatara i zapisz scenę. Jeśli użyto prefabu integracyjnego, pozostaw go na miejscu.
 3. Jeśli używasz Kawaii Posing, najpierw zaktualizuj je do wersji 3.2.1 lub nowszej przez ALCOM lub VCC.
-4. Zaimportuj instalator zgodnie z poniższą instrukcją. Jeśli wykryje starą wersję, sprawdź folder `Assets/UniSakiStudio/SleepTogether` i znajdujący się obok plik `SleepTogether.meta`. Jeśli znajdzie własne lub zmodyfikowane pliki, wstrzyma przenoszenie.
-5. Tylko za twoją zgodą instalator przeniesie folder `UserGeneratedData`, jeśli istnieje, do `Assets/UniSakiStudio/SleepTogether_UserGeneratedData`, aby zachować dane. Następnie przeniesie stary folder i jego plik .meta do Kosza i doda nową wersję. Anulowanie pozostawi stare dane bez zmian.
+4. Zaimportuj instalator zgodnie z poniższą instrukcją. W oknie „Migracja z poprzedniej wersji” sprawdź nazwę produktu oraz folder docelowy danych awatara, jeśli takie dane istnieją. Wykrycie dodanych lub zmienionych plików zatrzymuje migrację.
+5. Tylko za twoją zgodą instalator przeniesie folder `UserGeneratedData`, jeśli istnieje, do `Assets/UniSakiStudio/SleepTogether_UserGeneratedData`, aby zachować dane. Następnie przeniesie stary folder `Assets/UniSakiStudio/SleepTogether` i plik `SleepTogether.meta` do Kosza i doda nową wersję. Anulowanie pozostawi stare dane bez zmian.
 
 Prefab integracyjny i jego następca mają ten sam GUID. Odwołania mogą tymczasowo nie działać. Nie nadpisuj scen ani prefabów do czasu zakończenia instalacji i przywrócenia pierwotnego rozmieszczenia oraz odwołań. Nie dodawaj ponownie już umieszczonego prefabu.
 
